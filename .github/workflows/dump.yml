@@ -1,0 +1,16 @@
+name: Dump nitter page head
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dump
+        run: |
+          curl -sS -L --max-time 25 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" "https://nitter.net/unusual_whales" -o page.html
+          echo "=== first 1200 bytes ==="
+          head -c 1200 page.html
+          echo ""
+          echo "=== grep signals ==="
+          grep -oiE "error|cloudflare|rate.limit|tweet|timeline|unusual" page.html | sort | uniq -c | head -12
