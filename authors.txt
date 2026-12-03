@@ -2,4 +2,3 @@
 # 通过本地网站的「作者设置」修改，改动会同步到 GitHub 并自动重新抓取
 unusual_whales
 DeItaone
-elonmusk
