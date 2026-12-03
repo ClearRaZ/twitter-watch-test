@@ -1,0 +1,17 @@
+name: Probe nitter content
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch nitter net timeline
+        run: |
+          curl -sS -L --max-time 25 -A "Mozilla/5.0" "https://nitter.net/unusual_whales" -o page.html
+          echo "SIZE=$(wc -c < page.html)"
+          grep -o 'tweet-content[^>]*>[^<]*' page.html | head -5
+          echo "--- RSS ---"
+          curl -sS -L --max-time 25 -A "Mozilla/5.0" "https://nitter.net/unusual_whales/rss" -o feed.xml
+          echo "RSS_SIZE=$(wc -c < feed.xml)"
+          head -c 500 feed.xml
