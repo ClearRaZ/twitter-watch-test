@@ -1,322 +1,330 @@
 {
-  "generated_at": "2026-12-03T12:23:29.547845+00:00",
+  "generated_at": "2026-12-03T13:28:13.098255+00:00",
   "sources": {
-    "unusual_whales": "https://nitter.mie.foundation",
-    "DeItaone": "https://nitter.mie.foundation"
+    "EBvek1": "https://nitter.mie.foundation",
+    "cc235169": "https://nitter.mie.foundation"
   },
-  "count": 39,
+  "count": 40,
   "tweets": [
     {
-      "id": "2127070330414051331",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Our Trading Journal is live, and it's the biggest thing we've built this year.\n\nLink your broker in a minute (read-only) and get every trade graded, a P&L calendar, live positions, your Trade Rank against verified traders, and top traders' moves in real time. unusualwhales.com/trading-jo…",
-      "created_at": "Nov 29, 2026 · 4:01 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127070330414051331"
+      "id": "2128253748061352028",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’ve made my living for many years off of $SOXL using my Core Position Trading strategy.  \n\nThis is my livelihood, I don’t have the flexibility to mess around and try new strategies just because they sound fun and interesting.\n\nI have been working on my LS strategy for a long time. When I closed all my other positions October 19th, I kept the majority in cash for core position $SOXL buys and put an aggressive amount into my LS strategy, which had its first trade the next day on the 20th.\n\nI believe LS has the capacity to replace my core position strategy.\n\nI’ve mentioned before, but the challenge with core position as an income is that it can go through significant periods of time without producing income, it tends to be boom and bust. I have, in the past, counteracted that income imbalance by adding differently correlated tickers to keep income flowing consistently. It works pretty well. $SOXL as a ticker though, has incredible volatility characteristics and if I’m able to capture both sides, the up and down, that would far outperform my Core Position strategy in both return and consistency.\n\nCore position trading takes advantage of downtrends by buying low to later sell high. LS however, is designed to capture and directly compound movement in both directions using $SOXL and $SOXS . That daily compound opportunity, is what helps set LS apart, and, if I’m correct, the gains will be exponential.\n\nLS should, and has, since inception, wildly outperformed both $SOXL as a simple buy and hold, as well as my core position strategy. It’s an extremely small time frame for comparison and not yet enough to fully commit.\n\nToday, in the morning update, I included the output from the 6am predictive engine run. Tomorrow I will try and add the 915 update as a post as well. It’s a sub engine of the 6am run and is designed to tighten both the predicted daily ranges and the final close price prediction after any morning data and premarket moves  before market open.\n\nHere’s today’s rundown:\n\nMy LS strategy:\n This is my long/short system. It trades once a day at 3:50 and can hold $SOXL , $SOXS , $UGL , $TMF or cash. The options overlay is in it as well, just has not triggered yet.\n Today it added a little $SOXL into the pullback but remained cautious.\n Now holding: 23% $SOXL , 8% $UGL , 69% cash. \nSince Oct 20, LS strategy +0.18%, $SOXL -56%.\n\nMy Core Position updated Price Targets:\n Next sell: $48.72 Next buy: $25.68\n\nHere are the results from my 3 predictive engines:\n\nThe 1st engine predicts where SOXL will be at 3:50 tomorrow at today’s market close. It started yesterday. It predicted $45.30 for 3:50 today, and SOXL was $43.37, off by 4.3%. It was right on direction. Record: 1 of 1 on direction.\n Tomorrow’s Call: Up Predicted price: $44.00 (+1.5%)\n\nRationale: SOXL gave back about 5% today after a +15% day, which is a normal pullback inside a four-day rebound. VIX eased from 19.3 to 18.2, which supports a bounce.\n The 2nd engine runs its prediction at 6am for same day close. It started Nov 18. This morning it predicted $40.80 for today's close, and SOXL closed at $42.11, off by 3.2%. It was right on direction. Record: 9 of 10 on direction. \n\nSimply following the morning gap is also 9 of 10 over the same period so no proven edge yet.\n The 3rd engine is the final update for the day and tunes the 6am run and tightens up the call at 9:15 am. It started today. It predicted $42.70 for today's close, and SOXL closed at $42.11, off by 1.4%. It was right on direction.\n\nAs always, I’ll do my best to answer any questions you may have. I appreciate everyone’s support!",
+      "created_at": "Dec 2, 2026 · 10:23 PM UTC",
+      "url": "https://x.com/EBvek1/status/2128253748061352028"
     },
     {
-      "id": "2128463509591626049",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Nearly 80% of young Canadians don't feel financially secure, per a TD survey. \n\nThat's 79% of Gen Z and 76% of Millennials.",
-      "created_at": "Dec 3, 2026 · 12:17 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2128463509591626049"
+      "id": "2128451821949567051",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Good morning! Here is my premarket prediction engine. This is not a signal engine. I use this as a data collection overlay to help guide my LS and core position engines. \n\nThis is the output: $SOXL is up just 1.3% premarket, a small bounce after yesterday's 7.8% drop. $NVDA is lower ahead of Jensen Huang's Senate hearing today.\n\nToday's call: Up Most likely close: $42.68 (+1.3%) Range: $41.63 to $43.73 \nWhy: Most chips are up about 1% ( $MU +1.9%, $AMD +1.5%, $TSM +0.9%). Korea chips rose 3.2% and Taiwan chips 1.9% overnight. $NVDA is down 1 to 3% ahead of Jensen Huang's Senate hearing today. Nasdaq futures are about flat (-0.1%). Jobless claims at 8:30 and ISM services at 10:00 could swing it either way.\n\nYesterday's call: Down was right, and the $42.11 close landed inside the range. Record: direction 9 of 10, range 2 of 10.\n\n9:15 update to follow if it changes.",
+      "created_at": "Dec 3, 2026 · 11:30 AM UTC",
+      "url": "https://x.com/EBvek1/status/2128451821949567051"
     },
     {
-      "id": "2127914182360313962",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Legendary investor Warren Buffett has died at 96",
-      "created_at": "Dec 1, 2026 · 11:54 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127914182360313962"
+      "id": "2128093231732646048",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Below is my premarket predictive $SOXL engine. This is not a signal. It is relatively new, and is designed to be a data collection effort to enhance both my Core Position Trading engine and my LS engine. \n\nIts goal is to predict market close, on a directional basis either positive or negative, to give a likely range, and settle on a close price. \n\nThe data collected and decisions it makes are fed into my core position engine and my LS engine. Right now, the impact and weighting of this engine on those orders and allocations is very low, but not 0. As confidence grows, the data will have a larger impact.\n\nCall: Down Most likely close: $40.80  Range: $39.32–$42.29. Day type: pullback in an uptrend\n\nAfter yesterday's +15% day, chips are giving some back. Marvell is down about 8% premarket even though it beat and raised, on worries about its Lumentum deal. \n\nAI hardware is down about 4% on average ( $NVDA −2.5%, $AMD −3.8%, $MU −3.4%), $SOXX is down about 3.3%, and Nasdaq futures are down 1.1%. $SOXL was about $40.82 premarket at 5:13 AM (−10.6%), though trading is thin. Asia was mixed: KOSPI +1.2%, Taiex −0.7%. The 10-year is still at 5.05% after yesterday's 13bp jump, and the Fed is in its quiet period before the Dec 8–9 meeting. \n\nGaps have kept going further in their direction more often than they faded (5 of 9 days), so I centered the guess at the premarket price, not partway back.\n\nYesterday: the 6 AM Up call was right, but the close missed the range. $SOXL closed at $45.67 (+15.3%), $2.92 above the called  $42.75 top. It opened at $42.25, inside the range, so the miss came during the session, not overnight. The most-likely price was off by 9.3%. There was no 9:15 update to score.\n\nRunning record: direction 8/9 (89%), and simply following the premarket gap is also 8/9. Every call has matched the gap so far, so there's no edge over it yet. \n\nIn range 6am call 1/9.",
+      "created_at": "Dec 2, 2026 · 11:45 AM UTC",
+      "url": "https://x.com/EBvek1/status/2128093231732646048"
     },
     {
-      "id": "2128383230181355593",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Warren Buffett died on Tuesday at age 96 in Omaha, and Berkshire Hathaway said Greg Abel will keep leading the company he took over as CEO at the start of the year.\n\nRead more: unusualwhales.com/news/warre…",
-      "created_at": "Dec 3, 2026 · 6:58 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128383230181355593"
+      "id": "2127902366288556470",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I have traded $SOXL , almost exclusively, for roughly 14 years. I make my living trading this ticker. \n\nI’m one of the few people who traded $SOXL before it became super popular, and will be trading it long after the meme culture dies down. \n\nI joke around a lot, but not about trading and not about my strategy. I have opinions and what I think will happen based on many years of trading $SOXL experience. Those same thoughts are what told me to close every other position on October 19th for this pullback. I haven’t seen a single other account that has done the same.\n\nThat decision was one of the few times in my life I traded my opinion and not my system. It happens, but it happens rarely. The reason why I’ve been so consistently profitable for so long is because I stick to my system. \n\nWhile I do comment, and make posts about what I think, those opinions are not, usually, how I trade and not, usually, have and continue to  make my living.\n\nSometimes I will introduce something new I’m working on.\n\nTonight, in addition to orders and allocation update, I’m introducing 2 new $SOXL engines that I’m running to build data. One has been running for just over a week and another started today. I’m also going to try and better format the updates so they are easier to read and follow.\n\nThese are prediction engines, not signals, they are to new to be reliable. They are designed to be an enhancement to both my core position and LS engines.\n\nOne engine is set to offer a prediction during the day around close, about what will happen tomorrow. The second engine is premarket and is designed to give a secondary update on direction and price action.\n\nToday, $SOXL closed up 15.4%. Here's what my systems did:\n\nMy LS strategy:\n This is my long/short system. It trades once a day at 3:50 and can hold $SOXL , $SOXS , $UGL , $TMF or cash. The options overlay is in it as well, just has not triggered yet.\n Today it sold most of my position into the rally to lock in profit. I see this as a bounce in a downtrend, not a recovery yet.\n Now holding: 16% $SOXL , 8% $UGL , 76% cash. \nSince Oct 20, LS strategy +0.82%, $SOXL -53.50%.\n\nMy Core Position updated Price Targets:\n Next sell: $49.02 Next buy: $24.50\n\nI put a lot more work into my $SOXL trades and strategy than I lead on. A lot of new people think this is an easy product to handle. It’s not, it takes a lot of experience to be able to manage both the mental and financial states. \n\nBelow is the first prediction engine, the second will be an updated post tomorrow morning.\n\nThe 3:50 engine job is to predict where $SOXL will be at 3:50 tomorrow. It started today. \nCall: Down\nMost likely: $45.30 (−1.4%)\nRange: $43.65–$46.95\n\nRationale:\nIt's day four of a rebound, from $32.02 up to almost $46. Price has gone flat since about 3:00, which often points to a pullback. The 10-year yield is at 5.05% and the dollar is a little firmer, which works against a rally that has leaned on falling VIX (19.3). Marvell reports after the close tonight, a binary risk right after a +16% day. Volatility is extreme.\n\nAs always, I’ll do my best to answer any questions you may have. I appreciate everyone’s support!",
+      "created_at": "Dec 1, 2026 · 11:07 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127902366288556470"
     },
     {
-      "id": "2127930245357727999",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Commerce Secretary Howard Lutnick is refusing to appear for a planned hearing before the Senate Banking Committee, per Bloomberg.",
-      "created_at": "Dec 2, 2026 · 12:58 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2127930245357727999"
+      "id": "2127804678062702922",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "For this $SOXL idea, @soybuiles has been super helpful. He has a great strategy and I wanted to take some elements of his and combine them with mine and see if a hybrid system would be an upgrade.",
+      "created_at": "Dec 1, 2026 · 4:39 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127804678062702922"
     },
     {
-      "id": "2128376435526308319",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Commerce Secretary Howard Lutnick will not appear at the December 10 Senate Banking hearing on Nvidia chip exports, and one senator says he will vote to subpoena him.\n\nRead more: unusualwhales.com/news/lutni…",
-      "created_at": "Dec 3, 2026 · 6:31 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128376435526308319"
+      "id": "2127801241246044437",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’ve been trading $SOXL for a long time, many years. I’ve never seen interest like this before. It is normally a quiet crowd on X vs other stocks. It has, at this point, effectively become a meme!\n\nHowever, I’ve received some really great feedback in the comments and one of the ideas that I really like, and think is a natural fit, is to combine options CSP, covered calls, the wheel strategy with core position trading. \n\nThere are a few ways I’m looking at this. The 1st is that starting from all cash, do CSPs until assigned then run cc until called away like the wheel. If $SOXL goes down too much to make cc worth it, add the share count and start core position trading with them until they are averaged low enough to run CC with. Can either use the buy targets the core position algo gives and run csp at those levels, or actually buy the shares at those levels and then it should be averaged down enough that can run CC from that point forward.\n\nThe other idea, for my current Core Position setup is that I could just run a handful of contracts and cc at the sell price and csp at the buy prices. I have several thousand shares so running 5 or 10 contracts won’t really impact much.\n\nI’m going to start a test and run it starting off cash and do csp to get premium until assignment. Then I’ll try the cc until called away. If I get assigned, I’ll use a synthetic core position setup to give me the price to pick for further csp as well as price for cc. I’m going to try this manually just to get a feel for how it could work. \n\nI’m very new to options, from what I understand, premiums for csp are better when the ticker is negative. But if I’m building a position, do I really care? I’d like to do a small test with just 10 contracts to start.\n\nI have no idea if I should do 1 contract a day csp until assignment, or just do all 10 today or some combination and do a couple each day of the week? Does anyone have any thoughts or advice? Today for example is green, I know most premium seekers would wait for red, but does it matter?\n\nAny thoughts and advice is appreciated. Thanks!",
+      "created_at": "Dec 1, 2026 · 4:25 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127801241246044437"
     },
     {
-      "id": "2127843171677950206",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Nvidia, $NVDA , and SpaceX, $SPCX , have unveiled Kyber Galaxy, a supercomputer built for data centers in space.\n\nThe half-ton system packs 72 Vera Rubin GPUs and is set to launch on SpaceX's first Starmind satellites in 2027.",
-      "created_at": "Dec 1, 2026 · 7:12 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127843171677950206"
+      "id": "2127725168743133494",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL futures are positive and we are closer to my first Core Position sell target. My LS engine switching to $SOXL seems to have been the right move, will see how the day ends.\n\nIf you want to try a core position order and see what it would look like, you can go to volt-terminal.com . \n\nEnter any ticker you’d like into the ticker box, then the total current value of your position in the next box (not cost basis). Then select either buy the dip to get the buy order, or sell the pop to get the sell order.",
+      "created_at": "Dec 1, 2026 · 11:23 AM UTC",
+      "url": "https://x.com/EBvek1/status/2127725168743133494"
     },
     {
-      "id": "2128368130867236966",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Nvidia and SpaceX built a supercomputer designed to run data centers in orbit, and the first ones are set to launch on SpaceX satellites in 2027.\n\nRead more: unusualwhales.com/news/nvidi…",
-      "created_at": "Dec 3, 2026 · 5:58 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128368130867236966"
+      "id": "2127529317684982019",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL ended the day positive!!\n\nMy LS strategy switched from $SOXS to $SOXL this afternoon. It went 33% $SOXL , 8% $UGL and 59% cash. $SOXL ran almost 12% today, and the model's trend and volatility layers flipped back to long after Friday's short lean. It's sizing in cautiously, with gold as a partial hedge and most of the book still in cash until the bounce proves itself.\n\nBecause the grok @bot messed up my trade, it actually worked out for me and I am currently down since October 20th by -3.64% vs $SOXL down -59.20% over the same time period for LS strategy. My algo, had it traded properly on Friday, would be down -22.85%.\n\nMy Core Position Strategy, however, I don’t like the new trades. It’s showing the updated $SOXL sell at $49.05 and the new buy limit at $24.38.\n\nAs I’ve mentioned before, my price limit orders are orders and not targets, they update daily and usually the delta is small but sometimes it’s larger and more meaningful. \n\nA move in buy target this large has, in the past, typically meant lower. Not always, but often.",
+      "created_at": "Nov 30, 2026 · 10:24 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127529317684982019"
     },
     {
-      "id": "2128364859750560071",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Cloudflare CEO Matthew Prince says his company was briefed on a major encryption threat and is urging everyone to switch to post-quantum encryption now.\n\n\"Yes, it's a big deal. No, we can't give you all the details yet,\" he said. Asked if RSA-2048 had been cracked: \"There are things worse than that.\"",
-      "created_at": "Dec 3, 2026 · 5:45 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128364859750560071"
+      "id": "2127473059418272103",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Grok @bot is honestly garbage for what it costs to run. The number of times it says to me, “You’re right, that’s on me”, followed by a usage charge is unbelievable. Or the number of times it says “One correction” immediately after telling me it did something is again just garbage.\n\nI’m just a small account with limited reach. If anyone is having similar experiences or knows @elonmusk or any members on the grok @bot team and can help out by forwarding or sharing it would I think help many people who want this to work but are instead being billed to death with a poorly performing platform. Very frustrating.",
+      "created_at": "Nov 30, 2026 · 6:41 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127473059418272103"
     },
     {
-      "id": "2127833436136317268",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Southern California home buying has slowed to a pace worse than the Great Recession, per the Southern California News Group’s Jonathan Lansner.\n\nOf the 25 slowest months for home sales since 2005, 17 have come since 2023. Only seven happened during the 2007–08 financial crisis.",
-      "created_at": "Dec 1, 2026 · 6:33 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127833436136317268"
+      "id": "2127468654359187785",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m giving Claude for Business a try this week. I have been using grok @bot but it is extremely expensive and constantly making errors that are ridiculous for how much it costs. \n\nI would agree with @elonmusk that it’s worth the price if the agents were actually more capable but the amount of slop and the cost is just a joke. I’m hoping Claude can do better. I’m happy to pay the cost for capable models, but this is nonsense. \n\nMy $SOXL LS strategy is being run via grok @bot and that’s the first thing I’m going to try and switch to Claude. I’m looking for professional results and so far grok @bot just isn’t there and is ridiculously expensive for poor quality work.",
+      "created_at": "Nov 30, 2026 · 6:23 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127468654359187785"
     },
     {
-      "id": "2128353031309939165",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Home sales in Southern California are running slower than they did during the worst of the 2008 housing crash, even though prices are still near record highs.\n\nRead more: unusualwhales.com/news/south…",
-      "created_at": "Dec 3, 2026 · 4:58 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128353031309939165"
+      "id": "2127409274699547126",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "My entry price this morning premarket for $SOXS was $48.91.",
+      "created_at": "Nov 30, 2026 · 2:27 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127409274699547126"
     },
     {
-      "id": "2127803409944228205",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Michael Burry says he's shorting Apple, Coca-Cola, JPMorgan and Costco, calling them \"priced for perfection\" with \"measly\" returns ahead, per BI.\n\nHe's also betting against Morgan Stanley, GE Aerospace and Apollo, and expects the AI bubble to pop.",
-      "created_at": "Dec 1, 2026 · 4:34 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127803409944228205"
+      "id": "2127387606602178871",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "My LS engine did not make the proper trade Friday afternoon according to its algo. It stayed long $SOXL into the weekend instead of switching into $SOXS .\n\nIt worked out because premarket is positive. I just closed my $SOXL position and swapped into 45% $SOXS manually and 55% cash. It wanted a higher $SOXS percentage but it’ll get itself back on track this afternoon.",
+      "created_at": "Nov 30, 2026 · 1:01 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127387606602178871"
     },
     {
-      "id": "2128346236659105948",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Michael Burry says he is betting against Apple, Coca-Cola, JPMorgan and Costco because he thinks even the safest big stocks are too expensive.\n\nRead more: unusualwhales.com/news/micha…",
-      "created_at": "Dec 3, 2026 · 4:31 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128346236659105948"
+      "id": "2127363848722149441",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL premarket is still green!!\n\nMakes me happy my LS engine messed up and didn’t go into $SOXS for today!\n\nMy Core position strategy is focused on cash production. It makes its money via buying low and selling high. \n\nThis strategy has 2 parts. Both are necessary but feel different in execution. Selling high always feels better than buying low. This is what I mean by round trips. Just opening a position and hoping it goes up is not a strategy.\n\nEqually not a strategy is opening a position and not selling to take money off the table. Fear and greed will kill your returns. \n\nBecause I am focused on cash production, my buys and sells are set up as asymmetric bands. I tilt favorably towards sells and further out for buys.\n\nA clear math simple example, let’s use $5000 in $SOXL and $5000 in cash. If the stock position goes up in value 10% and is worth $5500, I would take $500 cash sale. If it goes to $4500, I would do nothing. But if it falls closer to $3750, I would add $500 from my cash position to bring it to $4250. However, I would not sell until it crosses back above $5000, this way I am mechanically ensuring that I buy low and sell high. This is not quick, it takes patience and time.",
+      "created_at": "Nov 30, 2026 · 11:27 AM UTC",
+      "url": "https://x.com/EBvek1/status/2127363848722149441"
     },
     {
-      "id": "2128345460545098233",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Fort Hood shooter Nidal Hasan's execution by firing squad has been moved to Saturday, Dec. 5 at 1pm CT. It was originally scheduled for Dec. 3, per FOX",
-      "created_at": "Dec 3, 2026 · 4:27 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128345460545098233"
+      "id": "2127207623502041144",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL looking good with futures!! Let’s see if it holds!\n\nI’d love the opportunity to share more actionable advice on my strategy with you. My strategy works pretty much with any ticker, $SOXL just happens to be my favorite.\n\nThere are so many intelligent people working very hard on $SOXL strategies and I think that as a community we could build a better mouse trap. It would be an incredible opportunity for us to put our collective heads together to make everyone more profitable!\n\nMy strategy is not an edge. It is volatility harvesting, more people doing this does not take away from anyone, in fact, I think, it would increase the opportunities. \n\nIf you would be willing to help me, by picking a post you enjoyed and found useful, and think others might enjoy and find useful, and can repost it and share it to help get it out there I would greatly appreciate it. I want to put it out there as much as possible because I am sure other, larger, x accounts will likely try and take my work and claim it as their own.\n\nI’ll be making more detailed and actionable posts throughout the week. \n\nAs always, I’ll do my absolute best to answer all of your comments.\n\nThank you!",
+      "created_at": "Nov 30, 2026 · 1:06 AM UTC",
+      "url": "https://x.com/EBvek1/status/2127207623502041144"
     },
     {
-      "id": "2128342318931693737",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement urging organizations to switch to quantum-proof encryption \"as soon as possible.\"\n\nIt backs new US guidance. The NSA says AI is not an immediate threat to today's encryption.",
-      "created_at": "Dec 3, 2026 · 4:15 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128342318931693737"
+      "id": "2127150357184696383",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "So many inexperienced accounts are pumping out $SOXL trading systems now that the ticker is so popular. \n\nI saw an account for example, use moving average trend indicator with a basic rebalance system. The issue with a trend filter that blocks buys, is those buys have the highest returns. You basically miss a big part of the volatility harvesting this way and decay will destroy ability to recover because you aren’t buying enough at lower levels. They are essentially buying most at the tops, and least at the lows. $SOXL is not easy to trade. I would be very cautious following some of them, especially new ones claiming easy wins.",
+      "created_at": "Nov 29, 2026 · 9:19 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127150357184696383"
     },
     {
-      "id": "2127790072611156387",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Nvidia, $NVDA , has announced a number of new open-weight models, including Nemotron 4, its latest frontier model for coding and agents.",
-      "created_at": "Dec 1, 2026 · 3:41 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127790072611156387"
+      "id": "2127118596711108692",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Allow me to share some thoughts based on my many years of experience trading $SOXL for a living.\n\nLots of people are looking for the bottom for $SOXL as well as the market in general.\n\nMy impression is that people are trying to call the bottom, because, they are trying to figure out when they can throw a bunch of capital in and get a great return.\n\nOver leveraging, when everyone, including history, is on the side of expected recovery and sure about the outcome of recovery, is I think how you get into trouble in the first place.\n\nHistory tells us that we can buy here and hold and do well in a year. You can easily back test the data. \n\nHowever, history doesn’t account for the emotional trauma that comes from being over leveraged, forced into a position of selling if it goes lower than expected, and not making it through the year to become profitable.\n\nI have an idea of where the bottom could be based on deviations, but my livelihood and income do not depend on that being correct. I have an idea of where the price will be within a year higher, based on history, but my livelihood does not depend on $SOXL making new highs either.\n\nI hope and think $SOXL will be much higher a year from now than it is today.\n\nHowever, hope and think, do not pay the bills. Buying low and selling high pay the bills, and much more.\n\n2 years ago I took my family to Japan and last year we went to South Korea and Taiwan. This summer I’m looking at going to Singapore, the North of Japan and 1 other country in proximity, still figuring out the itinerary so not sure yet. I absolutely love being over there and I cannot wait to go back. $SOXL is what makes it possible for me to take my family to these incredible destinations. \n\nI maintain a cash allocation, always, because $SOXL can and will go lower than I think it will and I need the capacity to buy low. I Core position trade $SOXL because this way I don’t have to call the tops or the bottoms, I focus instead on buying low and selling high.\n\nPeople who have commented that my prices are too low for buys, or to high for sells, do not understand that trading $SOXL consistently profitably takes a long term outlook. \n\nPure grid trading, as some have correctly noted, will fail. Trading $SOXL requires patience and flexibility in both mindset and algorithm. My buy orders aren’t designed to grab every oscillation, or pick up the bottom. They are designed to systematically buy low and sell high and protect my operating cash.\n\nI sold $SOXL all the way up to $300 and have been buying all the way down to my last buy of $29.94. \n\nSimple grid trading structure would fail, you would run out of capital very quickly. I have seen several people working on new systems and it’s great to see people exploring and building. I would be cautious looking at some of these systems. Not many structures can/have withstand 90% drawdowns.\n\nI hope this helps better communicate my mindset trading $SOXL . This is a different type of post than my typical, I’m happy to share more like this as well if there’s continued interest.",
+      "created_at": "Nov 29, 2026 · 7:12 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127118596711108692"
     },
     {
-      "id": "2128337931714916487",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "Nvidia announced a new family of open models called Nemotron 4, built for AI agents that handle coding and office work over long stretches.\n\nRead more: unusualwhales.com/news/nvidi…",
-      "created_at": "Dec 3, 2026 · 3:58 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128337931714916487"
+      "id": "2126458980591358026",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I forgot to give you my updated $SOXL numbers!!\n\nFor my Core position, my updated sell order is $49.29 and my updated buy is $16.53.\n\nMy LS strategy engine was supposed to close my $SOXL and go 93% $SOXS and 7% $TMF . I made a mistake when coding and it didn’t execute the trade because it had an error with half day timing. I was out with family and didn’t catch it in time to make the trade manually so I’m still long with $SOXL in this strategy.",
+      "created_at": "Nov 27, 2026 · 11:31 PM UTC",
+      "url": "https://x.com/EBvek1/status/2126458980591358026"
     },
     {
-      "id": "2127787607367340378",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: OpenAI is struggling to close its funding round, even after scaling it back, per FT.\n\nIt cut the target from $30 billion to $20 billion and the valuation from $1.4 trillion to $1.25 trillion. Investors are worried about its $13.5 billion quarterly loss.",
-      "created_at": "Dec 1, 2026 · 3:31 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127787607367340378"
+      "id": "2126446155210834392",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I have for many years made my living off of trading $SOXL . $SOXL has not always been my largest position or only position, but over time it has proven itself and earned that status. \n\nThe challenge I face with $SOXL and income production is that it is neither consistent nor predictable, it is cyclical.\n\nIt goes through periods of significant production and then periods of quiet. These periods can, and have, lasted many months on both ends.\n\nIn an attempt to smooth out my income distribution I built a portfolio of differently correlated tickers such as $LABU and $ERX and $NUGT and $NAIL etc. I later changed some of those to the 3x versions.\n\nIf you scroll down, you can find where I used to share my broker statements after each trade.\n\nThis portfolio had a sale virtually every single week, producing consistent income.\n\nDuring weeks of war for example, $ERX and $NRGU would produce sales while other tickers would be buying low. The capital rotation from one sector into another is the volatility I would harvest and it produced consistent income.\n\nI always maintained a tech heavy allocation, meaning the income nominal value was not consistent, just that income was consistent. \n\nI planned to continue doing this and continually increase the size of my position in all of the tickers to continue building these income streams.\n\nFor a reason I cannot explain, on October 19th, my brain started screaming at me to close everything but $SOXL . I thought this could be the big pullback opportunity so I closed all my other tickers to raise additional cash for larger buys during the expected drop. That is what my experience brings to the table. \n\nI did this because even though I would be sacrificing an even income distribution, the gain opportunity for $SOXL during these historic pullbacks is tremendous. \n\nThese are the opportunities that can, and do, if managed properly, set you up for the next several years.\n\nI am not a short term trader. I earn a living trading $SOXL because I have a long term outlook and strategy.\n\nTypically, when I trade a position, I have a baseline and use that baseline as my core position size. I then enter my buy and sell orders around that position.\n\nThis is an opportunity to do this a bit differently. What I’m going to do is artificially inflate my baseline as recovery eventually takes hold. This will have the impact of increasing both my buy and sell position sizes. It will also mean I have fewer, smaller sells initially as I’m waiting for a specific dollar target to hit $120, before I pause the inflation and then resume my standard buy low and sell high methodology. \n\nI’m happy to share more details along the way. It’s an entirely other post to explain my line in the sand $120 dollar target and why that number is important.\n\nAs always, I’ll do my best to respond to everyone. I have family in town and I might be a bit slower, but will do my best to respond.",
+      "created_at": "Nov 27, 2026 · 10:40 PM UTC",
+      "url": "https://x.com/EBvek1/status/2126446155210834392"
     },
     {
-      "id": "2128331137437327690",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "OpenAI cut its fundraising goal from $30 billion to $20 billion and lowered its asking valuation, and investors are still taking their time, according to the FT.\n\nRead more: unusualwhales.com/news/opena…",
-      "created_at": "Dec 3, 2026 · 3:31 AM UTC",
-      "url": "https://x.com/unusual_whales/status/2128331137437327690"
+      "id": "2126314009951412568",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Premarket for $SOXL is pumping and looking good!! Who knows if this will hold, it seems thin. I have $SOXL and some $UGL that my LS put in me in on Wednesday. \n\nI’ve had so many great comments and questions in the responses, thank you!! \n\nI’m working on some write ups to help answer them. I’ll do my best to get a post together for tomorrow morning. Still have a bunch of family and friends in town for the holiday so not sure yet, but I will do my best for you!",
+      "created_at": "Nov 27, 2026 · 1:55 PM UTC",
+      "url": "https://x.com/EBvek1/status/2126314009951412568"
     },
     {
-      "id": "2127777677331538300",
-      "author": "unusual_whales",
-      "display_name": "unusual_whales",
-      "text": "BREAKING: Nvidia, $NVDA , CEO Jensen Huang has said that he did not believe Megaspeed executive Alice Huang was a Chinese spy and did not believe he ever gave her sensitive or confidential information",
-      "created_at": "Dec 1, 2026 · 2:51 PM UTC",
-      "url": "https://x.com/unusual_whales/status/2127777677331538300"
+      "id": "2126009305346580743",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I replied to this, but I agree that I’m seeing $SOXL everywhere now. I think it’s popular and trending maybe so people are jumping on the bandwagon. \n\nI’ve traded $SOXL for about 14 years. I think most accounts you’re seeing now are likely looking for engagement and don’t have any or just very limited actual experience. \n\nI’ve seen a bunch of accounts posting about $SOXL lately as well, but very few have been posting for any reasonable amount of time and virtually none have shown any actual account trades like I have, so I think it’s mostly engagement.\n\nI am sure however, that there are many other great accounts of people who do genuinely trade and have experience with $SOXL as well as me.\n\nI would be extremely cautious about taking advice from any account, myself included. With so many accounts jumping on the bandwagon, scroll through their posts, see if they are legit. I’d imagine you find some great accounts and some not so great accounts. Either way, be careful, nobody knows what will happen.",
+      "created_at": "Nov 26, 2026 · 5:44 PM UTC",
+      "url": "https://x.com/EBvek1/status/2126009305346580743"
     },
     {
-      "id": "2128463326363725993",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - NVIDIA SHARES EXTEND LOSSES; LAST DOWN 3.5% PREMARKET",
-      "created_at": "Dec 3, 2026 · 12:16 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128463326363725993"
+      "id": "2126836739968753801",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "来来来 本周总结来啦\n\n应粉丝推荐第一次在币圈交易所开户带单，初始资金为2600USDT目前5400+，恭喜mikasa的小账户成功翻倍！\n\n11.19时候mikasa就说过本轮低点会出现在578-610果然插针最低到了606，这里不要太过乐观因为更大级别的下跌还没开始。在此之前本轮的修复幅度和时间会强于前一轮，也就是会给到W底前小高点之上的机会，之后mikasa会带领粉丝累计空单迎接大级别下跌，包括吃到这波反弹的收益。\n\n10.28时候mikasa的帖子还鲜少有人关注，GooG长线布局的低点一定不会出现在当时大暴跌的270甚至更高，而是最终要到达我们的255-267，本周给到了260的低点是现货的合理区间。但mikasa还是要说，这货要整理很长时间的，你甚至不如直接买指数。\n\n11.26出现了有意思的事情，收盘前mikasa发现了明显的上行动力和突破拉升。马上发文与粉丝一起做多QQQ而后在亚盘找到小高点分批出货，而后被嘲讽说操作搞笑应该重仓拿住。mikasa发文提醒大家这里并不是做多可以格局的时候，次日早上大跌，我们提前出货并且拿到了更便宜的筹码。\n\n在mikasa看来，本次反弹的路径是十分清晰的，即以本周的交易指导为纲，做反弹的同时累计下一个大级别的空单。思路如有变，随时会发在推特。\n\n期待小账户的下一次新高Ovo",
+      "created_at": "Nov 29, 2026 · 12:32 AM UTC",
+      "url": "https://x.com/cc235169/status/2126836739968753801"
     },
     {
-      "id": "2128463054627115334",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "*BITCOIN PLUNGES 13.07% TO $51,161.23 $MSTR - *STRATEGY SHARES PLUNGE 18.86% IN PREMARKET TRADING",
-      "created_at": "Dec 3, 2026 · 12:15 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128463054627115334"
+      "id": "2128345151525540084",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "$ANT 114绝对不是这次上攻的终点。散户把做空的筹码全压在这个虚假的【前高】，那它就一定会破掉而且是大破特破，拭目以待。",
+      "created_at": "Dec 3, 2026 · 4:26 AM UTC",
+      "url": "https://x.com/cc235169/status/2128345151525540084"
     },
     {
-      "id": "2128458566801502563",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - TOP REPUBLICAN SAYS NVIDIA-CHINA SCANDAL EXTENDS INTO TRUMP ADMINISTRATION\n\nRep. Brian Mast told Axios that the Nvidia-China controversy goes far beyond CEO Jensen Huang's personal relationship, alleging years of involvement in computing projects linked to Beijing.\n\nMast accused Commerce Department official Jeff Kessler of providing favorable treatment to Nvidia, framing the matter as a national security concern.\n\nSeparately, Rep. Gregory Meeks said Nvidia's general counsel testified that Alice Huang, a Megaspeed executive suspected of Chinese intelligence ties, sought a government relations job at Nvidia.\n\nMeeks also raised concerns about reported administration contact with Nvidia ahead of congressional testimony.\n\nThe allegations remain under congressional scrutiny and have not been established as wrongdoing.",
-      "created_at": "Dec 3, 2026 · 11:57 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128458566801502563"
+      "id": "2128344607381754273",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "我们仍然在确定这轮反弹的时间和高点，纳指比起周初没那么有力气了，其他标的还没发力。最后一次上攻将是多数风险资产的总攻：黄金、比特币、ANT和外围市场的全面联动。",
+      "created_at": "Dec 3, 2026 · 4:24 AM UTC",
+      "url": "https://x.com/cc235169/status/2128344607381754273"
     },
     {
-      "id": "2128458399708770756",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "bitcoin:native - QUANTUM AND CYBERSECURITY STOCKS SURGE AS CRYPTO SELLS OFF\n\nQuantum computing and cybersecurity stocks rallied in premarket trading following a U.S. warning about AI-related encryption risks.\n\n🔸 Quantum: $IBM +6%, $RGTI +8.2%, $QBTS +8.9%, $IONQ +8.7%, $QUBT +4.9%\n\n🔸 Cybersecurity: $PANW +9%, $CRWD +7.1%, $FTNT +5.7%\n\n🔸 Crypto: $MSTR -15%, $COIN -12.9%, $CRCL -11.5%\n\nBitcoin plunged approximately 10% to just above $53,000, its lowest level in over two years.\n\nThe NSA and CISA urged organizations to adopt stronger encryption standards following disclosures of potential AI-related cryptographic vulnerabilities.",
-      "created_at": "Dec 3, 2026 · 11:56 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128458399708770756"
+      "id": "2128344134410703153",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "熊市里的反弹就是这样：吓得你看空、吓得你踏空、吓得你做空，就是不敢开仓做多。他就这样静悄悄慢吞吞的，回到让你按耐不住手要买入做多的时候。",
+      "created_at": "Dec 3, 2026 · 4:22 AM UTC",
+      "url": "https://x.com/cc235169/status/2128344134410703153"
     },
     {
-      "id": "2128448523586662608",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "U.S. S&P 500 E-MINI FUTURES DOWN 0.72%, NASDAQ FUTURES DOWN 0.6%, DOW FUTURES DOWN 0.74%",
-      "created_at": "Dec 3, 2026 · 11:17 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128448523586662608"
+      "id": "2128307778909278690",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "小仓位的好处就在这里，当你不确定的时候打进头仓，涨跌不影响心情和判断，同时还能帮你保持盘感在交易指标成立时候追单进去或失败时候反手进去。\n\n至于盘后下跌，吓吓你们的。没被吓跑吧mikasa的粉丝们",
+      "created_at": "Dec 3, 2026 · 1:58 AM UTC",
+      "url": "https://x.com/cc235169/status/2128307778909278690"
     },
     {
-      "id": "2128447360959475786",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$MSTR - *STRATEGY SHARES PLUNGE 15.99% IN PREMARKET TRADING",
-      "created_at": "Dec 3, 2026 · 11:12 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128447360959475786"
+      "id": "2128278077029388795",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "这条帖子记住哈",
+      "created_at": "Dec 3, 2026 · 12:00 AM UTC",
+      "url": "https://x.com/cc235169/status/2128278077029388795"
     },
     {
-      "id": "2128446906707619905",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "U.S. JOB CUT ANNOUNCEMENTS HIT FOUR-YEAR NOVEMBER HIGH\n\nU.S. employers announced 75,321 job cuts in November, up 5.6% year over year, according to Challenger, Gray & Christmas.\n\nIt marks the highest November total since 2022 and the first annual increase in six months.\n\nEconomic conditions, corporate restructuring and AI-driven automation were cited as key factors.\n\nDespite the increase, year-to-date job cut announcements remain 41% below 2025 levels.",
-      "created_at": "Dec 3, 2026 · 11:11 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128446906707619905"
+      "id": "2128276735238013296",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "10%撤啥一共浮亏10刀多点 还有90%的cash随时等待做多/做空呢\n而且这是二次进入，昨晚和粉丝们已经全部撤走了",
+      "created_at": "Dec 2, 2026 · 11:54 PM UTC",
+      "url": "https://x.com/cc235169/status/2128276735238013296"
     },
     {
-      "id": "2128445964293751288",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "bitcoin:native  - BITCOIN FALLS ON U.S. ENCRYPTION WARNING\n\nBitcoin and other cryptocurrencies fell Thursday after the NSA and CISA urged a shift to post-quantum encryption amid emerging AI-related security concerns.\n\nCISA said there is no immediate, widespread threat to existing encryption.",
-      "created_at": "Dec 3, 2026 · 11:07 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128445964293751288"
+      "id": "2128234483132596650",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "IWM在277.52卖掉了\n目前只有QQQ哦",
+      "created_at": "Dec 2, 2026 · 9:06 PM UTC",
+      "url": "https://x.com/cc235169/status/2128234483132596650"
     },
     {
-      "id": "2128445292974309629",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - NVIDIA CHIPS LINKED TO AI SATELLITE USED IN IRANIAN ATTACKS ON U.S. BASES\n\nNvidia A800 chips were used to train AI for a Chinese satellite network linked to Iranian attacks on U.S. military bases, according to documents reviewed by CNBC.\n\nA Chinese research paper shows that 16 A800 chips trained an AI model designed to identify targets in satellite imagery.\n\nThe U.S. sanctioned satellite operator Chang Guang in May over imagery allegedly used to support Iranian strikes.\n\nNvidia says the chips were sold in compliance with U.S. export rules and that it has not sold the A800 since 2023.\n\nIt remains unclear when the chips were purchased or whether Nvidia knew of their eventual use.",
-      "created_at": "Dec 3, 2026 · 11:04 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128445292974309629"
+      "id": "2128225664700403990",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "$ANT 一直在对115测试摸到又打下来。全市场连最普通的散户都知道在114-115这个前高开空，你猜华尔街会让你安安心心的空进去大赚一笔吗",
+      "created_at": "Dec 2, 2026 · 8:31 PM UTC",
+      "url": "https://x.com/cc235169/status/2128225664700403990"
     },
     {
-      "id": "2128424774632169520",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "U.S. WARNS OF AI-DRIVEN ENCRYPTION RISKS\n\nApple, Anthropic, Google, Microsoft, OpenAI and other tech giants have joined U.S. cybersecurity agencies in urging an accelerated shift to post-quantum encryption.\n\nThe warning follows AI discoveries affecting the security of certain cryptographic methods, including research by Anthropic.\n\nCloudflare CEO Matthew Prince called the situation urgent, confirming that companies had received confidential briefings.\n\nCISA emphasized that there is no immediate, widespread threat to existing encryption, while technical details remain limited.",
-      "created_at": "Dec 3, 2026 · 9:43 AM UTC",
-      "url": "https://x.com/DeItaone/status/2128424774632169520"
+      "id": "2128210803870294454",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "天呐挂了277.45的止盈现在成庄家了",
+      "created_at": "Dec 2, 2026 · 7:32 PM UTC",
+      "url": "https://x.com/cc235169/status/2128210803870294454"
     },
     {
-      "id": "2128241498785501694",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - SENATE DEMOCRATS DEMAND ANSWERS ON SINGAPORE REVENUE DISCLOSURES\n\nSenators Elizabeth Warren and Ron Wyden are pressing Nvidia over changes to its reporting of revenue from Singapore-based entities, according to Bloomberg.\n\nThe lawmakers questioned whether the changes obscured Nvidia’s ties to Megaspeed International, which faces scrutiny over potential chip diversion to China.\n\nThey are seeking details of Nvidia’s contacts with the Commerce and Justice departments, tax disclosures and export-control compliance.\n\nThe senators also demanded that Nvidia preserve relevant records as they consider potential legislation on export controls and corporate tax reporting.",
-      "created_at": "Dec 2, 2026 · 9:34 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128241498785501694"
+      "id": "2128207764128497724",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "书接上文市场继续在预期内走单边上涨，一个日线阴线都不会给散户，就是要让你在不相信中空仓中甚至做空中踏空这波行情，直到你“恍然大悟”：哇原来牛市来了、哇原来美股这么强、哇我就说纳指永远新高。在那个时候就是这波反弹的顶点，而后将是大级别的对于QQQ600以下的破位下杀。\n\n许多外围标的和避险板块都在底部且都有回抽的需求，这里面最强的是纳指，它们会在纳指的带领下缓慢回抽高点。这里面除了指数之外的比较强的还有ANT存在爆空的需求，最后的最后ANT会和QQQ一起到达高点而后烟花。\n\n反映到我们的交易计划上这个阶段就是小仓位摸多追涨，不去猜高点在哪、高点在什么时候（虽然这个点位mikasa现在已经有了一个小小的答案但把握并不大就不发出来以免误导大家了），而是做确定性的交易，在观察市场情绪充足的时候进去吃到多单并且时刻记住现在是熊市里的反弹大背景不会改变了，对于vagas3的穿刺一定会到来。",
+      "created_at": "Dec 2, 2026 · 7:20 PM UTC",
+      "url": "https://x.com/cc235169/status/2128207764128497724"
     },
     {
-      "id": "2128119493679329644",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "LONG OR SHORT ANTHROPIC? TRADERS USED BOTH IN WEEK ONE $ANUU : 2x Long Anthropic $ANDD : 2x Short Anthropic\n\nTwo daily ETFs. Either direction.\n\nBuilt for short-term trading, not buy-and-hold.\n\nAccess full risk disclosures at leverageshares.com/us .",
-      "created_at": "Dec 2, 2026 · 1:30 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128119493679329644"
+      "id": "2128205215568461884",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "更新一下目前仓位 $QQQ 10% 成本665.4 $IWM 15% 成本277.41\n稍后捋一下思路",
+      "created_at": "Dec 2, 2026 · 7:10 PM UTC",
+      "url": "https://x.com/cc235169/status/2128205215568461884"
     },
     {
-      "id": "2128212527347843334",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "TRUMP DEMANDS $1.5 TRILLION IN U.S. MILITARY FUNDING, CITING CHINA\n\nPresident Trump urged Congress to approve a $1.5 trillion military funding request, claiming China is spending more than $4 trillion on its military, including subsidies.\n\nTrump warned that reducing the request would put U.S. national security at risk, insisting that the $1.5 trillion figure cannot be cut.\n\nThe claim about China's military spending was not independently verified.",
-      "created_at": "Dec 2, 2026 · 7:39 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128212527347843334"
+      "id": "2128161276799205394",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "今天会是震荡没有大单边行情哦，大家国内时区困了就先睡觉好好休息哦",
+      "created_at": "Dec 2, 2026 · 4:16 PM UTC",
+      "url": "https://x.com/cc235169/status/2128161276799205394"
     },
     {
-      "id": "2128211726479004141",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "TRUMP URGES CONGRESS TO APPROVE $1.5 TRILLION MILITARY FUNDING REQUEST\n\nPresident Trump called on the House and Senate to approve a $1.5 trillion military funding request, saying the amount is essential to U.S. national security.\n\nTrump warned that cutting the request would leave the country in a “very precarious position” and insisted that the $1.5 trillion figure cannot be reduced.\n\nHe said the funding would ensure the U.S. military remains ahead of its competitors.",
-      "created_at": "Dec 2, 2026 · 7:36 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128211726479004141"
+      "id": "2128151849207509457",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "$QQQ 进了头仓10% 合约成本665.4 $IWM 是好标的但mikasa进之前没发现币安的合约盘面居然这么薄，失算了。。没走，后面找机会换仓",
+      "created_at": "Dec 2, 2026 · 3:38 PM UTC",
+      "url": "https://x.com/cc235169/status/2128151849207509457"
     },
     {
-      "id": "2128206910658609334",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$XOM - EXXON INSPECTS MAJOR VENEZUELAN OIL PROJECT IN POTENTIAL RETURN\n\nExxonMobil inspected Venezuela's Petromonagas heavy-oil project this week, according to Reuters, advancing discussions about a potential return to the country.\n\nThe visit follows a memorandum of understanding covering seven development areas, including oil fields and exploration opportunities.\n\nThe project, partly owned by Russia's Roszarubezhneft, has an upgrader currently processing approximately 63,000 barrels per day.\n\nRussia's future involvement remains uncertain, and no final investment agreement has been announced.",
-      "created_at": "Dec 2, 2026 · 7:17 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128206910658609334"
+      "id": "2128149522010529892",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "币安IWM的合约盘面也太薄了几百刀开个大杠杆进去成庄家了。我还在评估自己要不要换仓其他指数，你们还是正常哈，头仓要小，别把我们昨晚换回来的现金又一股脑全打进去了，那不白跑了吗",
+      "created_at": "Dec 2, 2026 · 3:29 PM UTC",
+      "url": "https://x.com/cc235169/status/2128149522010529892"
     },
     {
-      "id": "2128204379610132755",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "*META NEARS MULTIBILLION-DOLLAR DEAL TO LEASE CHIPS FROM CRUX AI",
-      "created_at": "Dec 2, 2026 · 7:07 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128204379610132755"
+      "id": "2128144750444208192",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "为什么昨天清仓做多而今天又进去了呢？昨天亚盘QQQ的表现并不好没有持续上涨也就是动能减弱了，筹码们在疑惑下一步动作：是涨是跌是横盘？那我们手里有持仓的交易员的不确定性就上升了，mikasa不愿意承担不确定性特别是公开了单子之后。所以清仓是为了给自己更好的机动性，无论是涨是跌手里都有筹码。涨了无非少赚个一两个点再进去就是了，跌了不需要扛单更可以反手空进去",
+      "created_at": "Dec 2, 2026 · 3:10 PM UTC",
+      "url": "https://x.com/cc235169/status/2128144750444208192"
     },
     {
-      "id": "2128204349507588187",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - CLOSED-DOOR LUTNICK BRIEFING SPARKS BIPARTISAN BACKLASH\n\nCommerce Secretary Howard Lutnick is scheduled to testify under oath behind closed doors on December 17 before the Senate Banking Committee, according to the WSJ.\n\nRepublican and Democratic senators are demanding a public hearing over the Commerce Department's handling of Nvidia chip exports and alleged diversion involving Megaspeed.\n\nSome lawmakers have raised the possibility of subpoenaing Lutnick for public testimony.\n\nThe Commerce Department says it has been investigating chip diversion schemes involving Megaspeed since late 2024.",
-      "created_at": "Dec 2, 2026 · 7:07 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128204349507588187"
+      "id": "2128143887440990422",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "分享一个小技巧：在mikasa的体感中IWM:SPY:QQQ:SOXX=1:2:4:8，谁脱钩了谁就是更强/弱。只是一种体感的小技巧哈不一定正确，是今天做IWM而不是QQQ的依据的一种",
+      "created_at": "Dec 2, 2026 · 3:06 PM UTC",
+      "url": "https://x.com/cc235169/status/2128143887440990422"
     },
     {
-      "id": "2128198904332042287",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - RUBIO VOWS ACCOUNTABILITY OVER POSSIBLE CHIP DIVERSION TO CHINA\n\nU.S. Secretary of State Marco Rubio said the Trump administration will thoroughly investigate whether Nvidia chips were illegally diverted to China.\n\nSpeaking in Brussels on Wednesday, Rubio pledged to hold those responsible accountable if the investigation confirms violations.\n\nNo findings of wrongdoing were announced.",
-      "created_at": "Dec 2, 2026 · 6:45 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128198904332042287"
+      "id": "2128141614270833014",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "每天默念一遍ANT圣经",
+      "created_at": "Dec 2, 2026 · 2:57 PM UTC",
+      "url": "https://x.com/cc235169/status/2128141614270833014"
     },
     {
-      "id": "2128189691841462398",
-      "author": "DeItaone",
-      "display_name": "*Walter Bloomberg",
-      "text": "$NVDA - DAN IVES MAINTAINS $250 PRICE TARGET DESPITE CONGRESSIONAL SCRUTINY\n\nYorkville's Dan Ives reiterated his Outperform rating on Nvidia with a $250 price target, despite mounting questions following CEO Jensen Huang's 11-hour congressional testimony.\n\nLawmakers raised concerns about AI chip diversion to China, export-control compliance and Nvidia's dealings with Megaspeed.\n\nIves acknowledged that significant questions remain but maintained his bullish outlook, noting that Nvidia's Q4 2027 guidance already assumes zero China data-center compute revenue.\n\nAttention now turns to Huang's public Senate testimony, while Ives argues that Nvidia's broader AI infrastructure growth thesis remains intact.",
-      "created_at": "Dec 2, 2026 · 6:08 PM UTC",
-      "url": "https://x.com/DeItaone/status/2128189691841462398"
+      "id": "2128140801356292508",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "QQQ没上车的 挂单到现货价格665.5 合约自己换算一下哦",
+      "created_at": "Dec 2, 2026 · 2:54 PM UTC",
+      "url": "https://x.com/cc235169/status/2128140801356292508"
+    },
+    {
+      "id": "2128140260756574363",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "开仓IWM 成本277.25 杠杆可以大于做QQQ时候\n\nQQQ、SPY、SOXX可以同步开单",
+      "created_at": "Dec 2, 2026 · 2:52 PM UTC",
+      "url": "https://x.com/cc235169/status/2128140260756574363"
     }
   ]
 }
