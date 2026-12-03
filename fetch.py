@@ -73,14 +73,19 @@ def parse_timeline(html: str, author: str) -> list[dict]:
                 created = time_el.get("datetime", "") or time_el.get("title", "")
 
         real_author = author
+        display_name = author
         user_el = item.select_one(".username")
         if user_el:
             real_author = user_el.get_text(strip=True).lstrip("@") or author
+        name_el = item.select_one(".fullname")
+        if name_el:
+            display_name = name_el.get_text(" ", strip=True) or author
 
         tweets.append(
             {
                 "id": tweet_id,
                 "author": real_author,
+                "display_name": display_name,
                 "text": text,
                 "created_at": created,
                 "url": f"https://x.com/{real_author}/status/{tweet_id}" if tweet_id else "",
