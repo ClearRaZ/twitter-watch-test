@@ -1,0 +1,43 @@
+name: Fetch X timeline
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-feed
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -q -r requirements.txt
+
+      - name: Fetch timelines
+        run: python fetch.py
+
+      - name: Commit feed
+        run: |
+          git config user.name "twitter-watch-bot"
+          git config user.email "bot@localhost"
+          git add feed.json
+          if git diff --staged --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: update feed $(date -u +%Y%m%d%H%M)"
+            git push
+          fi
