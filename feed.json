@@ -1,10 +1,451 @@
 {
-  "generated_at": "2026-12-04T04:57:56.949153+00:00",
+  "generated_at": "2026-12-04T05:55:42.433498+00:00",
   "sources": {
-    "EBvek1": "none",
-    "cc235169": "none",
-    "NeoLeebandaoti": "none"
+    "EBvek1": "https://nitter.mie.foundation",
+    "cc235169": "https://nitter.mie.foundation",
+    "NeoLeebandaoti": "https://nitter.mie.foundation"
   },
-  "count": 0,
-  "tweets": []
+  "count": 55,
+  "tweets": [
+    {
+      "id": "2128610752739307810",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I think because of my experience with $SOXL people have confused my account with that ticker as my focus. \n\nIt’s not, my focus is making as much money as possible, as consistently as possible, and as fast as possible. $SOXL is the product I use to do this.\n\nMy LS strategy, I believe, will make more money, faster, than any other system so far. It does this by using $SOXL and $SOXS and compounding daily.\n\nThe performance of my LS system has been better than I expected. It has done an incredible job of protecting my money while simultaneously outperforming my Core Position Strategy, outperforming $SOXL and outperforming $VTI over the same time period.\n\nLS did all this while starting at literally the most volatility based time in $SOXL history, with the largest single day drops it’s ever had, multiple times. \n\nThat’s one hell of a test to throw at a new system.\n\nIn an effort to make my posts both shorter and easier to follow, I used AI to help make cards that I will use for my updates on both my strategies and predictive engines. The cards are a work in progress and I’ll get them dialed in over the next week.\n\nMy LS strategy kept the same ratios as yesterday, meaning it sold some $SOXL and $UGL for gains and moved the gains  to cash to make the correct allocation.",
+      "created_at": "Dec 3, 2026 · 10:02 PM UTC",
+      "url": "https://x.com/EBvek1/status/2128610752739307810"
+    },
+    {
+      "id": "2128493820928991729",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Below is the 915 $SOXL predictive engine run update.\n\nI’m aware of other accounts that are trying to copy my system and claim it as their own to take credit for my work. I encourage people to build.\n\nIf, however, you think that someone who just got into $SOXL and built a trading system for clicks based on my work will be successful, you are an idiot.\n\nHere are 2 pictures, this is my trade log I emailed to myself 5/31/13. I’ve been doing this and refining it for a long time.\n 915 engine update:\n\nIt started yesterday. It predicted $42.70 for yesterday's close, and $SOXL closed at $42.11, off by 1.4%. It was right on direction. Record: 1 of 1 on direction. \nToday’s Call: Down Predicted close price: $41.70 (−1.0%)\n\nRationale: SOXL is $42.13 premarket at 9:01 AM ET, about flat versus yesterday's $42.11 close, and down from $42.68 at 5:45. The tape got worse after 6 AM: Nasdaq futures went from about −0.15% to about −1.2%, Nvidia is down 3–4% ahead of Huang's Senate testimony, and VIX is at 20.15, up 9.6%. The 10-year yield is at 5.05%.",
+      "created_at": "Dec 3, 2026 · 2:17 PM UTC",
+      "url": "https://x.com/EBvek1/status/2128493820928991729"
+    },
+    {
+      "id": "2128451821949567051",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Good morning! Here is my premarket prediction engine. This is not a signal engine. I use this as a data collection overlay to help guide my LS and core position engines. \n\nThis is the output: $SOXL is up just 1.3% premarket, a small bounce after yesterday's 7.8% drop. $NVDA is lower ahead of Jensen Huang's Senate hearing today.\n\nToday's call: Up Most likely close: $42.68 (+1.3%) Range: $41.63 to $43.73 \nWhy: Most chips are up about 1% ( $MU +1.9%, $AMD +1.5%, $TSM +0.9%). Korea chips rose 3.2% and Taiwan chips 1.9% overnight. $NVDA is down 1 to 3% ahead of Jensen Huang's Senate hearing today. Nasdaq futures are about flat (-0.1%). Jobless claims at 8:30 and ISM services at 10:00 could swing it either way.\n\nYesterday's call: Down was right, and the $42.11 close landed inside the range. Record: direction 9 of 10, range 2 of 10.\n\n9:15 update to follow if it changes.",
+      "created_at": "Dec 3, 2026 · 11:30 AM UTC",
+      "url": "https://x.com/EBvek1/status/2128451821949567051"
+    },
+    {
+      "id": "2128253748061352028",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’ve made my living for many years off of $SOXL using my Core Position Trading strategy.  \n\nThis is my livelihood, I don’t have the flexibility to mess around and try new strategies just because they sound fun and interesting.\n\nI have been working on my LS strategy for a long time. When I closed all my other positions October 19th, I kept the majority in cash for core position $SOXL buys and put an aggressive amount into my LS strategy, which had its first trade the next day on the 20th.\n\nI believe LS has the capacity to replace my core position strategy.\n\nI’ve mentioned before, but the challenge with core position as an income is that it can go through significant periods of time without producing income, it tends to be boom and bust. I have, in the past, counteracted that income imbalance by adding differently correlated tickers to keep income flowing consistently. It works pretty well. $SOXL as a ticker though, has incredible volatility characteristics and if I’m able to capture both sides, the up and down, that would far outperform my Core Position strategy in both return and consistency.\n\nCore position trading takes advantage of downtrends by buying low to later sell high. LS however, is designed to capture and directly compound movement in both directions using $SOXL and $SOXS . That daily compound opportunity, is what helps set LS apart, and, if I’m correct, the gains will be exponential.\n\nLS should, and has, since inception, wildly outperformed both $SOXL as a simple buy and hold, as well as my core position strategy. It’s an extremely small time frame for comparison and not yet enough to fully commit.\n\nToday, in the morning update, I included the output from the 6am predictive engine run. Tomorrow I will try and add the 915 update as a post as well. It’s a sub engine of the 6am run and is designed to tighten both the predicted daily ranges and the final close price prediction after any morning data and premarket moves  before market open.\n\nHere’s today’s rundown:\n\nMy LS strategy:\n This is my long/short system. It trades once a day at 3:50 and can hold $SOXL , $SOXS , $UGL , $TMF or cash. The options overlay is in it as well, just has not triggered yet.\n Today it added a little $SOXL into the pullback but remained cautious.\n Now holding: 23% $SOXL , 8% $UGL , 69% cash. \nSince Oct 20, LS strategy +0.18%, $SOXL -56%.\n\nMy Core Position updated Price Targets:\n Next sell: $48.72 Next buy: $25.68\n\nHere are the results from my 3 predictive engines:\n\nThe 1st engine predicts where SOXL will be at 3:50 tomorrow at today’s market close. It started yesterday. It predicted $45.30 for 3:50 today, and SOXL was $43.37, off by 4.3%. It was right on direction. Record: 1 of 1 on direction.\n Tomorrow’s Call: Up Predicted price: $44.00 (+1.5%)\n\nRationale: SOXL gave back about 5% today after a +15% day, which is a normal pullback inside a four-day rebound. VIX eased from 19.3 to 18.2, which supports a bounce.\n The 2nd engine runs its prediction at 6am for same day close. It started Nov 18. This morning it predicted $40.80 for today's close, and SOXL closed at $42.11, off by 3.2%. It was right on direction. Record: 9 of 10 on direction. \n\nSimply following the morning gap is also 9 of 10 over the same period so no proven edge yet.\n The 3rd engine is the final update for the day and tunes the 6am run and tightens up the call at 9:15 am. It started today. It predicted $42.70 for today's close, and SOXL closed at $42.11, off by 1.4%. It was right on direction.\n\nAs always, I’ll do my best to answer any questions you may have. I appreciate everyone’s support!",
+      "created_at": "Dec 2, 2026 · 10:23 PM UTC",
+      "url": "https://x.com/EBvek1/status/2128253748061352028"
+    },
+    {
+      "id": "2128093231732646048",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Below is my premarket predictive $SOXL engine. This is not a signal. It is relatively new, and is designed to be a data collection effort to enhance both my Core Position Trading engine and my LS engine. \n\nIts goal is to predict market close, on a directional basis either positive or negative, to give a likely range, and settle on a close price. \n\nThe data collected and decisions it makes are fed into my core position engine and my LS engine. Right now, the impact and weighting of this engine on those orders and allocations is very low, but not 0. As confidence grows, the data will have a larger impact.\n\nCall: Down Most likely close: $40.80  Range: $39.32–$42.29. Day type: pullback in an uptrend\n\nAfter yesterday's +15% day, chips are giving some back. Marvell is down about 8% premarket even though it beat and raised, on worries about its Lumentum deal. \n\nAI hardware is down about 4% on average ( $NVDA −2.5%, $AMD −3.8%, $MU −3.4%), $SOXX is down about 3.3%, and Nasdaq futures are down 1.1%. $SOXL was about $40.82 premarket at 5:13 AM (−10.6%), though trading is thin. Asia was mixed: KOSPI +1.2%, Taiex −0.7%. The 10-year is still at 5.05% after yesterday's 13bp jump, and the Fed is in its quiet period before the Dec 8–9 meeting. \n\nGaps have kept going further in their direction more often than they faded (5 of 9 days), so I centered the guess at the premarket price, not partway back.\n\nYesterday: the 6 AM Up call was right, but the close missed the range. $SOXL closed at $45.67 (+15.3%), $2.92 above the called  $42.75 top. It opened at $42.25, inside the range, so the miss came during the session, not overnight. The most-likely price was off by 9.3%. There was no 9:15 update to score.\n\nRunning record: direction 8/9 (89%), and simply following the premarket gap is also 8/9. Every call has matched the gap so far, so there's no edge over it yet. \n\nIn range 6am call 1/9.",
+      "created_at": "Dec 2, 2026 · 11:45 AM UTC",
+      "url": "https://x.com/EBvek1/status/2128093231732646048"
+    },
+    {
+      "id": "2127902366288556470",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I have traded $SOXL , almost exclusively, for roughly 14 years. I make my living trading this ticker. \n\nI’m one of the few people who traded $SOXL before it became super popular, and will be trading it long after the meme culture dies down. \n\nI joke around a lot, but not about trading and not about my strategy. I have opinions and what I think will happen based on many years of trading $SOXL experience. Those same thoughts are what told me to close every other position on October 19th for this pullback. I haven’t seen a single other account that has done the same.\n\nThat decision was one of the few times in my life I traded my opinion and not my system. It happens, but it happens rarely. The reason why I’ve been so consistently profitable for so long is because I stick to my system. \n\nWhile I do comment, and make posts about what I think, those opinions are not, usually, how I trade and not, usually, have and continue to  make my living.\n\nSometimes I will introduce something new I’m working on.\n\nTonight, in addition to orders and allocation update, I’m introducing 2 new $SOXL engines that I’m running to build data. One has been running for just over a week and another started today. I’m also going to try and better format the updates so they are easier to read and follow.\n\nThese are prediction engines, not signals, they are to new to be reliable. They are designed to be an enhancement to both my core position and LS engines.\n\nOne engine is set to offer a prediction during the day around close, about what will happen tomorrow. The second engine is premarket and is designed to give a secondary update on direction and price action.\n\nToday, $SOXL closed up 15.4%. Here's what my systems did:\n\nMy LS strategy:\n This is my long/short system. It trades once a day at 3:50 and can hold $SOXL , $SOXS , $UGL , $TMF or cash. The options overlay is in it as well, just has not triggered yet.\n Today it sold most of my position into the rally to lock in profit. I see this as a bounce in a downtrend, not a recovery yet.\n Now holding: 16% $SOXL , 8% $UGL , 76% cash. \nSince Oct 20, LS strategy +0.82%, $SOXL -53.50%.\n\nMy Core Position updated Price Targets:\n Next sell: $49.02 Next buy: $24.50\n\nI put a lot more work into my $SOXL trades and strategy than I lead on. A lot of new people think this is an easy product to handle. It’s not, it takes a lot of experience to be able to manage both the mental and financial states. \n\nBelow is the first prediction engine, the second will be an updated post tomorrow morning.\n\nThe 3:50 engine job is to predict where $SOXL will be at 3:50 tomorrow. It started today. \nCall: Down\nMost likely: $45.30 (−1.4%)\nRange: $43.65–$46.95\n\nRationale:\nIt's day four of a rebound, from $32.02 up to almost $46. Price has gone flat since about 3:00, which often points to a pullback. The 10-year yield is at 5.05% and the dollar is a little firmer, which works against a rally that has leaned on falling VIX (19.3). Marvell reports after the close tonight, a binary risk right after a +16% day. Volatility is extreme.\n\nAs always, I’ll do my best to answer any questions you may have. I appreciate everyone’s support!",
+      "created_at": "Dec 1, 2026 · 11:07 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127902366288556470"
+    },
+    {
+      "id": "2127804678062702922",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "For this $SOXL idea, @soybuiles has been super helpful. He has a great strategy and I wanted to take some elements of his and combine them with mine and see if a hybrid system would be an upgrade.",
+      "created_at": "Dec 1, 2026 · 4:39 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127804678062702922"
+    },
+    {
+      "id": "2127801241246044437",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’ve been trading $SOXL for a long time, many years. I’ve never seen interest like this before. It is normally a quiet crowd on X vs other stocks. It has, at this point, effectively become a meme!\n\nHowever, I’ve received some really great feedback in the comments and one of the ideas that I really like, and think is a natural fit, is to combine options CSP, covered calls, the wheel strategy with core position trading. \n\nThere are a few ways I’m looking at this. The 1st is that starting from all cash, do CSPs until assigned then run cc until called away like the wheel. If $SOXL goes down too much to make cc worth it, add the share count and start core position trading with them until they are averaged low enough to run CC with. Can either use the buy targets the core position algo gives and run csp at those levels, or actually buy the shares at those levels and then it should be averaged down enough that can run CC from that point forward.\n\nThe other idea, for my current Core Position setup is that I could just run a handful of contracts and cc at the sell price and csp at the buy prices. I have several thousand shares so running 5 or 10 contracts won’t really impact much.\n\nI’m going to start a test and run it starting off cash and do csp to get premium until assignment. Then I’ll try the cc until called away. If I get assigned, I’ll use a synthetic core position setup to give me the price to pick for further csp as well as price for cc. I’m going to try this manually just to get a feel for how it could work. \n\nI’m very new to options, from what I understand, premiums for csp are better when the ticker is negative. But if I’m building a position, do I really care? I’d like to do a small test with just 10 contracts to start.\n\nI have no idea if I should do 1 contract a day csp until assignment, or just do all 10 today or some combination and do a couple each day of the week? Does anyone have any thoughts or advice? Today for example is green, I know most premium seekers would wait for red, but does it matter?\n\nAny thoughts and advice is appreciated. Thanks!",
+      "created_at": "Dec 1, 2026 · 4:25 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127801241246044437"
+    },
+    {
+      "id": "2127725168743133494",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL futures are positive and we are closer to my first Core Position sell target. My LS engine switching to $SOXL seems to have been the right move, will see how the day ends.\n\nIf you want to try a core position order and see what it would look like, you can go to volt-terminal.com . \n\nEnter any ticker you’d like into the ticker box, then the total current value of your position in the next box (not cost basis). Then select either buy the dip to get the buy order, or sell the pop to get the sell order.",
+      "created_at": "Dec 1, 2026 · 11:23 AM UTC",
+      "url": "https://x.com/EBvek1/status/2127725168743133494"
+    },
+    {
+      "id": "2127529317684982019",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL ended the day positive!!\n\nMy LS strategy switched from $SOXS to $SOXL this afternoon. It went 33% $SOXL , 8% $UGL and 59% cash. $SOXL ran almost 12% today, and the model's trend and volatility layers flipped back to long after Friday's short lean. It's sizing in cautiously, with gold as a partial hedge and most of the book still in cash until the bounce proves itself.\n\nBecause the grok @bot messed up my trade, it actually worked out for me and I am currently down since October 20th by -3.64% vs $SOXL down -59.20% over the same time period for LS strategy. My algo, had it traded properly on Friday, would be down -22.85%.\n\nMy Core Position Strategy, however, I don’t like the new trades. It’s showing the updated $SOXL sell at $49.05 and the new buy limit at $24.38.\n\nAs I’ve mentioned before, my price limit orders are orders and not targets, they update daily and usually the delta is small but sometimes it’s larger and more meaningful. \n\nA move in buy target this large has, in the past, typically meant lower. Not always, but often.",
+      "created_at": "Nov 30, 2026 · 10:24 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127529317684982019"
+    },
+    {
+      "id": "2127473059418272103",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Grok @bot is honestly garbage for what it costs to run. The number of times it says to me, “You’re right, that’s on me”, followed by a usage charge is unbelievable. Or the number of times it says “One correction” immediately after telling me it did something is again just garbage.\n\nI’m just a small account with limited reach. If anyone is having similar experiences or knows @elonmusk or any members on the grok @bot team and can help out by forwarding or sharing it would I think help many people who want this to work but are instead being billed to death with a poorly performing platform. Very frustrating.",
+      "created_at": "Nov 30, 2026 · 6:41 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127473059418272103"
+    },
+    {
+      "id": "2127468654359187785",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m giving Claude for Business a try this week. I have been using grok @bot but it is extremely expensive and constantly making errors that are ridiculous for how much it costs. \n\nI would agree with @elonmusk that it’s worth the price if the agents were actually more capable but the amount of slop and the cost is just a joke. I’m hoping Claude can do better. I’m happy to pay the cost for capable models, but this is nonsense. \n\nMy $SOXL LS strategy is being run via grok @bot and that’s the first thing I’m going to try and switch to Claude. I’m looking for professional results and so far grok @bot just isn’t there and is ridiculously expensive for poor quality work.",
+      "created_at": "Nov 30, 2026 · 6:23 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127468654359187785"
+    },
+    {
+      "id": "2127409274699547126",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "My entry price this morning premarket for $SOXS was $48.91.",
+      "created_at": "Nov 30, 2026 · 2:27 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127409274699547126"
+    },
+    {
+      "id": "2127387606602178871",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "My LS engine did not make the proper trade Friday afternoon according to its algo. It stayed long $SOXL into the weekend instead of switching into $SOXS .\n\nIt worked out because premarket is positive. I just closed my $SOXL position and swapped into 45% $SOXS manually and 55% cash. It wanted a higher $SOXS percentage but it’ll get itself back on track this afternoon.",
+      "created_at": "Nov 30, 2026 · 1:01 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127387606602178871"
+    },
+    {
+      "id": "2127363848722149441",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL premarket is still green!!\n\nMakes me happy my LS engine messed up and didn’t go into $SOXS for today!\n\nMy Core position strategy is focused on cash production. It makes its money via buying low and selling high. \n\nThis strategy has 2 parts. Both are necessary but feel different in execution. Selling high always feels better than buying low. This is what I mean by round trips. Just opening a position and hoping it goes up is not a strategy.\n\nEqually not a strategy is opening a position and not selling to take money off the table. Fear and greed will kill your returns. \n\nBecause I am focused on cash production, my buys and sells are set up as asymmetric bands. I tilt favorably towards sells and further out for buys.\n\nA clear math simple example, let’s use $5000 in $SOXL and $5000 in cash. If the stock position goes up in value 10% and is worth $5500, I would take $500 cash sale. If it goes to $4500, I would do nothing. But if it falls closer to $3750, I would add $500 from my cash position to bring it to $4250. However, I would not sell until it crosses back above $5000, this way I am mechanically ensuring that I buy low and sell high. This is not quick, it takes patience and time.",
+      "created_at": "Nov 30, 2026 · 11:27 AM UTC",
+      "url": "https://x.com/EBvek1/status/2127363848722149441"
+    },
+    {
+      "id": "2127207623502041144",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL looking good with futures!! Let’s see if it holds!\n\nI’d love the opportunity to share more actionable advice on my strategy with you. My strategy works pretty much with any ticker, $SOXL just happens to be my favorite.\n\nThere are so many intelligent people working very hard on $SOXL strategies and I think that as a community we could build a better mouse trap. It would be an incredible opportunity for us to put our collective heads together to make everyone more profitable!\n\nMy strategy is not an edge. It is volatility harvesting, more people doing this does not take away from anyone, in fact, I think, it would increase the opportunities. \n\nIf you would be willing to help me, by picking a post you enjoyed and found useful, and think others might enjoy and find useful, and can repost it and share it to help get it out there I would greatly appreciate it. I want to put it out there as much as possible because I am sure other, larger, x accounts will likely try and take my work and claim it as their own.\n\nI’ll be making more detailed and actionable posts throughout the week. \n\nAs always, I’ll do my absolute best to answer all of your comments.\n\nThank you!",
+      "created_at": "Nov 30, 2026 · 1:06 AM UTC",
+      "url": "https://x.com/EBvek1/status/2127207623502041144"
+    },
+    {
+      "id": "2127150357184696383",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "So many inexperienced accounts are pumping out $SOXL trading systems now that the ticker is so popular. \n\nI saw an account for example, use moving average trend indicator with a basic rebalance system. The issue with a trend filter that blocks buys, is those buys have the highest returns. You basically miss a big part of the volatility harvesting this way and decay will destroy ability to recover because you aren’t buying enough at lower levels. They are essentially buying most at the tops, and least at the lows. $SOXL is not easy to trade. I would be very cautious following some of them, especially new ones claiming easy wins.",
+      "created_at": "Nov 29, 2026 · 9:19 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127150357184696383"
+    },
+    {
+      "id": "2127118596711108692",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Allow me to share some thoughts based on my many years of experience trading $SOXL for a living.\n\nLots of people are looking for the bottom for $SOXL as well as the market in general.\n\nMy impression is that people are trying to call the bottom, because, they are trying to figure out when they can throw a bunch of capital in and get a great return.\n\nOver leveraging, when everyone, including history, is on the side of expected recovery and sure about the outcome of recovery, is I think how you get into trouble in the first place.\n\nHistory tells us that we can buy here and hold and do well in a year. You can easily back test the data. \n\nHowever, history doesn’t account for the emotional trauma that comes from being over leveraged, forced into a position of selling if it goes lower than expected, and not making it through the year to become profitable.\n\nI have an idea of where the bottom could be based on deviations, but my livelihood and income do not depend on that being correct. I have an idea of where the price will be within a year higher, based on history, but my livelihood does not depend on $SOXL making new highs either.\n\nI hope and think $SOXL will be much higher a year from now than it is today.\n\nHowever, hope and think, do not pay the bills. Buying low and selling high pay the bills, and much more.\n\n2 years ago I took my family to Japan and last year we went to South Korea and Taiwan. This summer I’m looking at going to Singapore, the North of Japan and 1 other country in proximity, still figuring out the itinerary so not sure yet. I absolutely love being over there and I cannot wait to go back. $SOXL is what makes it possible for me to take my family to these incredible destinations. \n\nI maintain a cash allocation, always, because $SOXL can and will go lower than I think it will and I need the capacity to buy low. I Core position trade $SOXL because this way I don’t have to call the tops or the bottoms, I focus instead on buying low and selling high.\n\nPeople who have commented that my prices are too low for buys, or to high for sells, do not understand that trading $SOXL consistently profitably takes a long term outlook. \n\nPure grid trading, as some have correctly noted, will fail. Trading $SOXL requires patience and flexibility in both mindset and algorithm. My buy orders aren’t designed to grab every oscillation, or pick up the bottom. They are designed to systematically buy low and sell high and protect my operating cash.\n\nI sold $SOXL all the way up to $300 and have been buying all the way down to my last buy of $29.94. \n\nSimple grid trading structure would fail, you would run out of capital very quickly. I have seen several people working on new systems and it’s great to see people exploring and building. I would be cautious looking at some of these systems. Not many structures can/have withstand 90% drawdowns.\n\nI hope this helps better communicate my mindset trading $SOXL . This is a different type of post than my typical, I’m happy to share more like this as well if there’s continued interest.",
+      "created_at": "Nov 29, 2026 · 7:12 PM UTC",
+      "url": "https://x.com/EBvek1/status/2127118596711108692"
+    },
+    {
+      "id": "2126458980591358026",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I forgot to give you my updated $SOXL numbers!!\n\nFor my Core position, my updated sell order is $49.29 and my updated buy is $16.53.\n\nMy LS strategy engine was supposed to close my $SOXL and go 93% $SOXS and 7% $TMF . I made a mistake when coding and it didn’t execute the trade because it had an error with half day timing. I was out with family and didn’t catch it in time to make the trade manually so I’m still long with $SOXL in this strategy.",
+      "created_at": "Nov 27, 2026 · 11:31 PM UTC",
+      "url": "https://x.com/EBvek1/status/2126458980591358026"
+    },
+    {
+      "id": "2126446155210834392",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I have for many years made my living off of trading $SOXL . $SOXL has not always been my largest position or only position, but over time it has proven itself and earned that status. \n\nThe challenge I face with $SOXL and income production is that it is neither consistent nor predictable, it is cyclical.\n\nIt goes through periods of significant production and then periods of quiet. These periods can, and have, lasted many months on both ends.\n\nIn an attempt to smooth out my income distribution I built a portfolio of differently correlated tickers such as $LABU and $ERX and $NUGT and $NAIL etc. I later changed some of those to the 3x versions.\n\nIf you scroll down, you can find where I used to share my broker statements after each trade.\n\nThis portfolio had a sale virtually every single week, producing consistent income.\n\nDuring weeks of war for example, $ERX and $NRGU would produce sales while other tickers would be buying low. The capital rotation from one sector into another is the volatility I would harvest and it produced consistent income.\n\nI always maintained a tech heavy allocation, meaning the income nominal value was not consistent, just that income was consistent. \n\nI planned to continue doing this and continually increase the size of my position in all of the tickers to continue building these income streams.\n\nFor a reason I cannot explain, on October 19th, my brain started screaming at me to close everything but $SOXL . I thought this could be the big pullback opportunity so I closed all my other tickers to raise additional cash for larger buys during the expected drop. That is what my experience brings to the table. \n\nI did this because even though I would be sacrificing an even income distribution, the gain opportunity for $SOXL during these historic pullbacks is tremendous. \n\nThese are the opportunities that can, and do, if managed properly, set you up for the next several years.\n\nI am not a short term trader. I earn a living trading $SOXL because I have a long term outlook and strategy.\n\nTypically, when I trade a position, I have a baseline and use that baseline as my core position size. I then enter my buy and sell orders around that position.\n\nThis is an opportunity to do this a bit differently. What I’m going to do is artificially inflate my baseline as recovery eventually takes hold. This will have the impact of increasing both my buy and sell position sizes. It will also mean I have fewer, smaller sells initially as I’m waiting for a specific dollar target to hit $120, before I pause the inflation and then resume my standard buy low and sell high methodology. \n\nI’m happy to share more details along the way. It’s an entirely other post to explain my line in the sand $120 dollar target and why that number is important.\n\nAs always, I’ll do my best to respond to everyone. I have family in town and I might be a bit slower, but will do my best to respond.",
+      "created_at": "Nov 27, 2026 · 10:40 PM UTC",
+      "url": "https://x.com/EBvek1/status/2126446155210834392"
+    },
+    {
+      "id": "2126836739968753801",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "来来来 本周总结来啦\n\n应粉丝推荐第一次在币圈交易所开户带单，初始资金为2600USDT目前5400+，恭喜mikasa的小账户成功翻倍！\n\n11.19时候mikasa就说过本轮低点会出现在578-610果然插针最低到了606，这里不要太过乐观因为更大级别的下跌还没开始。在此之前本轮的修复幅度和时间会强于前一轮，也就是会给到W底前小高点之上的机会，之后mikasa会带领粉丝累计空单迎接大级别下跌，包括吃到这波反弹的收益。\n\n10.28时候mikasa的帖子还鲜少有人关注，GooG长线布局的低点一定不会出现在当时大暴跌的270甚至更高，而是最终要到达我们的255-267，本周给到了260的低点是现货的合理区间。但mikasa还是要说，这货要整理很长时间的，你甚至不如直接买指数。\n\n11.26出现了有意思的事情，收盘前mikasa发现了明显的上行动力和突破拉升。马上发文与粉丝一起做多QQQ而后在亚盘找到小高点分批出货，而后被嘲讽说操作搞笑应该重仓拿住。mikasa发文提醒大家这里并不是做多可以格局的时候，次日早上大跌，我们提前出货并且拿到了更便宜的筹码。\n\n在mikasa看来，本次反弹的路径是十分清晰的，即以本周的交易指导为纲，做反弹的同时累计下一个大级别的空单。思路如有变，随时会发在推特。\n\n期待小账户的下一次新高Ovo",
+      "created_at": "Nov 29, 2026 · 12:32 AM UTC",
+      "url": "https://x.com/cc235169/status/2126836739968753801"
+    },
+    {
+      "id": "2128709915359207689",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "看不懂行情时候就管住手啊粉丝宝宝们，今天这里多一下明天那里空一下，你真的会消失的",
+      "created_at": "Dec 4, 2026 · 4:36 AM UTC",
+      "url": "https://x.com/cc235169/status/2128709915359207689"
+    },
+    {
+      "id": "2128707934561452373",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "其实大家都只是在配合 $GLD 黄金演戏",
+      "created_at": "Dec 4, 2026 · 4:28 AM UTC",
+      "url": "https://x.com/cc235169/status/2128707934561452373"
+    },
+    {
+      "id": "2128691370067956221",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "没懂，幅度不够大吗",
+      "created_at": "Dec 4, 2026 · 3:22 AM UTC",
+      "url": "https://x.com/cc235169/status/2128691370067956221"
+    },
+    {
+      "id": "2128678341775606248",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "这不就来啦",
+      "created_at": "Dec 4, 2026 · 2:30 AM UTC",
+      "url": "https://x.com/cc235169/status/2128678341775606248"
+    },
+    {
+      "id": "2128594378398617798",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "哎说这种事情时候特别紧张，写出来的话也是在胡言乱语。\n\n简单来说就是，粉丝们是否同意mikasa开一个拉新链接（具体的交易所还在选）\n\n通过专属拉新链接注册的用户和mikasa可以一起分到交易所十几U的分红，这部分粉丝mikasa会单独拉一个更优质的小群在里面分享空单。\n\n如此一来，粉丝们得到了一个高质量的分享小群和一些返佣，mikasa也能拿到一些些奖励。",
+      "created_at": "Dec 3, 2026 · 8:57 PM UTC",
+      "url": "https://x.com/cc235169/status/2128594378398617798"
+    },
+    {
+      "id": "2128593004743061864",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "这波上涨调头之前最多还有三到十个交易日，这样规模的反弹一定会在顶部（注意不是最顶部而是次顶）磨一段时间的，而后进行我们认可的大规模下跌。\n\n11.19大跌做空被骂的前车之鉴让mikasa不是很愿意在推特公开空单特别是精准点位和操作路径，评论区也会影响mikasa的操作和形态（以后做多还会继续发，环境明显好很多）。\n\n维护社群和筛选粉丝群体也需要成本，但这部分mikasa并不想让粉丝出钱这会改变带单性质。所以我在想要不要接一些广告或者拉新活动：比如粉丝注册一下某一二线交易所入金个100U（给粉丝自己账号不是给mikasa，U还在你自己账号里），然后给这部分粉丝开放小群，如此一来有了门槛群里的环境也更好些，也不会恰粉丝的钱而是和粉丝一起撸交易所的拉新费用Ovo",
+      "created_at": "Dec 3, 2026 · 8:51 PM UTC",
+      "url": "https://x.com/cc235169/status/2128593004743061864"
+    },
+    {
+      "id": "2128572678684491790",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "mikasa刚才吃饭去啦，在思考超短单要不要继续发：是这样的呀，47.6那一单进的逻辑是吃下一阶段的反弹，如果变弱就拿一点利润迅速抛掉，开单的基础是有更低价筹码的利润作为保护，所以这个地方是追高可以裸开不行。\n\n在发现动能不足时候就要马上走掉而不是要拿住拿利润什么的，评论区的宝宝学会了吗？",
+      "created_at": "Dec 3, 2026 · 7:30 PM UTC",
+      "url": "https://x.com/cc235169/status/2128572678684491790"
+    },
+    {
+      "id": "2128573148647809480",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "也不是要教学大家啦，只是分享当时的想法和思路，因为mikasa自己也是个菜b",
+      "created_at": "Dec 3, 2026 · 7:32 PM UTC",
+      "url": "https://x.com/cc235169/status/2128573148647809480"
+    },
+    {
+      "id": "2128553596497039550",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "评论区慢慢出现了要mikasa长持多头 多拿获得利润的声音 这很有意思 在这里他们说的是对的 但mikasa每次吃这种鱼尾行情时候都会小心再小心不会长持\n\n希望粉丝们可以读懂这段话里的意思 为什么不直接说出来呢 因为怕挨骂",
+      "created_at": "Dec 3, 2026 · 6:14 PM UTC",
+      "url": "https://x.com/cc235169/status/2128553596497039550"
+    },
+    {
+      "id": "2128534197665218792",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "指数在本周可能会有一个回调不会大，mikasa说这种话不是让你们去逆势做空，而是让粉丝们心里有这个回调的预期不至于被吓跑。",
+      "created_at": "Dec 3, 2026 · 4:57 PM UTC",
+      "url": "https://x.com/cc235169/status/2128534197665218792"
+    },
+    {
+      "id": "2128533468070007213",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "这部分在48.26走掉",
+      "created_at": "Dec 3, 2026 · 4:54 PM UTC",
+      "url": "https://x.com/cc235169/status/2128533468070007213"
+    },
+    {
+      "id": "2128527135727927308",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "听证会能找几个有水平的来提问吗？车轱辘话嚼过来嚼过去像小学生吵架。",
+      "created_at": "Dec 3, 2026 · 4:29 PM UTC",
+      "url": "https://x.com/cc235169/status/2128527135727927308"
+    },
+    {
+      "id": "2128522072091492856",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "mikasa在前天买了乐园门票和旅行团花掉了大概五百多刀，今天美美赚回来啦嘿嘿，免费的旅行万岁！！",
+      "created_at": "Dec 3, 2026 · 4:09 PM UTC",
+      "url": "https://x.com/cc235169/status/2128522072091492856"
+    },
+    {
+      "id": "2128520157912059991",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "SOXL在47.6加仓",
+      "created_at": "Dec 3, 2026 · 4:02 PM UTC",
+      "url": "https://x.com/cc235169/status/2128520157912059991"
+    },
+    {
+      "id": "2128516802460168555",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "大家有再看老黄的听证会吗？\n\n哥几个我真想说实话了",
+      "created_at": "Dec 3, 2026 · 3:48 PM UTC",
+      "url": "https://x.com/cc235169/status/2128516802460168555"
+    },
+    {
+      "id": "2128515955852554270",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "因为一些特殊的原因呀，ANT的空小弟要离开大家一段时间了\n\n“那他妈是爆仓了”",
+      "created_at": "Dec 3, 2026 · 3:45 PM UTC",
+      "url": "https://x.com/cc235169/status/2128515955852554270"
+    },
+    {
+      "id": "2128515641242206514",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "统计一下【仅针对ANT】的持仓情况",
+      "created_at": "Dec 3, 2026 · 3:44 PM UTC",
+      "url": "https://x.com/cc235169/status/2128515641242206514"
+    },
+    {
+      "id": "2128515342343479749",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "$ANT 永别了，空小弟",
+      "created_at": "Dec 3, 2026 · 3:42 PM UTC",
+      "url": "https://x.com/cc235169/status/2128515342343479749"
+    },
+    {
+      "id": "2128514471077498970",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "$SOXL 打进头仓 成本44.9",
+      "created_at": "Dec 3, 2026 · 3:39 PM UTC",
+      "url": "https://x.com/cc235169/status/2128514471077498970"
+    },
+    {
+      "id": "2103515335877861498",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "简单自我介绍一下，我是 NEO。\n\n先说一下，之前的大号目前暂时被封，正在申诉处理中，所以这段时间先在这里更新。老粉看到的话重新关注一下，交易记录和复盘不会停。\n\n我现在基本每天看盘 12 个小时以上。\n\n盘前、盘中、盘后，新闻、资金、技术面、板块轮动都会看。不是每天都要交易，有时候盯一天盘，一单都不会开。\n\n9 月到现在，简单交一下成绩单：\n\nBE 阶段累计最高约 +30% 反复波段做多\n盈利起步60%\n\nNBIS 阶段一度约 +20%\n\nAAOI 阶段累计约 +17%\n\nMRVL 阶段约 +12%\n\nAVGO 空单约 +7%\n\nMETA 前面约 +4% 开始部分止盈\n\nMSFT 吃到约 3%–4%\n\n白银约 +3%\n\nSndk 做多盈利\n\nTSLA 顺利吃到利润，380 止盈\n\nMU 是整个 9 月一直重点跟踪的方向之一\n\n石油从 101 附近开始看空，一路跟踪到 93 一带\n\n…….\n\n当然，这个月也不是没有做错的。\n\nRKLB 这笔我输了。\n\nGoogle 这笔方向和前面的利润都做出来了，但到了 360 附近我没有走，后面利润出现明显回撤。这笔对我来说也是一个很好的复盘案例——看对不等于做对，到了计划中的关键位置，该减仓的时候没有减，一样是执行上的问题。\n\n该赚的钱说，该亏的钱也说。\n\n我不会只把赚钱的截图拿出来，把亏损和回撤全部藏起来。\n\n做交易这么久，我越来越确定一件事：\n\n赚多少，市场给。\n亏多少，自己定。\n\n我控制不了一只股票最终涨到哪里，但我能控制仓位、止损和回撤。\n\n每天看盘 12 个小时，不是为了抓住市场里的每一次波动。\n\n而是为了等真正值得我出手的机会。\n\n9 月的交易会继续公开记录。\n\n赚了就说赚了，输了就认，利润回撤了就复盘。\n\n大号暂时被封不影响交易，也不影响继续更新。\n\n老朋友慢慢回来，新朋友慢慢认识。\n\n我是 NEO。\n\n比起证明自己每次都对，我更在乎长期留在这个市场里。",
+      "created_at": "Sep 25, 2026 · 4:01 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2103515335877861498"
+    },
+    {
+      "id": "2128695682798399593",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "这个市场 永远不缺机会\n重要的是 机会来临的时候\n你的牌是否还在手里 💗",
+      "created_at": "Dec 4, 2026 · 3:39 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128695682798399593"
+    },
+    {
+      "id": "2128683246997389511",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "aaoi 空单我不准备继续拿了\n你们胆子大的可以继续拿没事\n止损可以挂到45 就算回来也是赚\n今天我看情况买点存储 开盘说",
+      "created_at": "Dec 4, 2026 · 2:50 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128683246997389511"
+    },
+    {
+      "id": "2128680879996211426",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "好的 空军大胜",
+      "created_at": "Dec 4, 2026 · 2:40 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128680879996211426"
+    },
+    {
+      "id": "2128680482611380430",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "45 到达了再走一部分然后看 42 \n这里建议你留的仓位不超过1/3 \n然后止损最好是挂到你的第一次止盈\n今天准备多空双吃了",
+      "created_at": "Dec 4, 2026 · 2:39 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128680482611380430"
+    },
+    {
+      "id": "2128676762775109969",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "我手上的空单只剩3/1 \n直接跟你们说是什么票吧 aaoi\n过一会准备tp了\n今天看情况接货\n如果要接告诉你们",
+      "created_at": "Dec 4, 2026 · 2:24 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128676762775109969"
+    },
+    {
+      "id": "2128577528386240942",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "大家应该都吃上了吧 我止盈了一部分留着冲刺了 ..  \n开着单第一是想着今天踏空的朋友\n第二是想告诉大家 只要你的点是对的 \n多/空 都能赚钱\n谢谢☺️",
+      "created_at": "Dec 3, 2026 · 7:50 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128577528386240942"
+    },
+    {
+      "id": "2128560587470938353",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "46 这里走一小部分 然后看45 ..\n自己挂上你们的止损 \n说实话我是不做指数的 \n问的人太多我就告诉你们怎么做",
+      "created_at": "Dec 3, 2026 · 6:42 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128560587470938353"
+    },
+    {
+      "id": "2128552670982185222",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "空进去死了算了",
+      "created_at": "Dec 3, 2026 · 6:11 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128552670982185222"
+    },
+    {
+      "id": "2128453631221649646",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "符合剧本 多空双杀\n科技目前在一个阻力位形成了lower high\n但是不是真的空军入场 \n我们需要看看开盘",
+      "created_at": "Dec 3, 2026 · 11:37 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128453631221649646"
+    },
+    {
+      "id": "2128270331894812683",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "soxl44 止盈后 回撤了 \n目前 我的操作建议是\n管住手 观察 \n不加空/ 抄底",
+      "created_at": "Dec 2, 2026 · 11:29 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128270331894812683"
+    },
+    {
+      "id": "2128186926557782139",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "上午跟着做多没止盈完的 \n44 也可以考虑止盈一小部分然后继续看\n我本人不做指数 做了be和mrna\n这波如何评价一下.",
+      "created_at": "Dec 2, 2026 · 5:57 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128186926557782139"
+    },
+    {
+      "id": "2128163311984554388",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "交易的本质在价格\nwhat ever its cat bounce \n如果入场的时机不对 你也会被套\n下降趋势做多也是可以赚钱的\n重要的是入场和离场时机",
+      "created_at": "Dec 2, 2026 · 4:24 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2128163311984554388"
+    },
+    {
+      "id": "2127937461762592874",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "黄金这个3580 走一半了 剩了的继续观察观察",
+      "created_at": "Dec 2, 2026 · 1:26 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2127937461762592874"
+    },
+    {
+      "id": "2127914139259470276",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "更新下进度 黄金已经跌下去了\n半导体回撤的话42.-43站稳还可以\n后续可以观察下考虑买点",
+      "created_at": "Dec 1, 2026 · 11:54 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2127914139259470276"
+    }
+  ]
 }
