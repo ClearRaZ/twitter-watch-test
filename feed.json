@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T21:59:28.710395+00:00",
+  "generated_at": "2026-12-04T22:52:43.637172+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
-    "NeoLeebandaoti": "https://nitter.mie.foundation"
+    "NeoLeebandaoti": "none"
   },
-  "count": 55,
+  "count": 40,
   "tweets": [
     {
       "id": "2128917772612858167",
@@ -14,6 +14,14 @@
       "text": "Using volatility to determine exactly where to buy and sell.\n\nMost spend hours studying charts, analyzing fundamentals, interpreting economic data and trying to predict where the market is going.\n\nI don’t do any of that to calculate my daily orders.\n\nI use ATR (Average True Range), one of the foundational mathematical components of my strategy.\n\nATR measures the magnitude of an asset’s price movements, including overnight gaps, without attempting to predict direction.\n\nThink about everything that influences the price of an asset:\n\n• Earnings and fundamentals\n• Inflation and interest rates\n• Economic announcements\n• Geopolitical events\n• Institutional activity\n• Market sentiment\n• Technical trading activity\n• Leverage, compounding and decay\n\nThe realized effects of these factors are already reflected in the price behavior from which ATR is calculated.\n\nMy objective is to monetize the resulting volatility itself.\n\nI don’t need to know WHY $SOXL moves. I need a mathematical system capable of monetizing its movements.\n\nThis also addresses a common discussion surrounding leveraged ETFs, the volatility decay.\n\nI calculate ATR using the actual leveraged ETF, not its underlying index. The realized effects of leverage, compounding and decay are already embedded in its price history.\n\nDecay is therefore reflected in my volatility measurement rather than treated as a separate daily trading signal. That doesn’t eliminate decay, but it means my order calculations respond to the actual instrument I’m trading.\n\nHOW TO APPLY THIS YOURSELF\n\nLet’s start with a hypothetical portfolio:\n\n• Total capital: $20,000\n• Baseline investment: $10,000\n• Operating capital: $10,000\n• Share price: $50\n• Shares owned: 200\n• 14-day ATR: $4\n\nFirst, calculate your equilibrium price:\n\nEquilibrium = Baseline Investment ÷ Shares Owned\n\n$10,000 ÷ 200 = $50\n\nNext, establish your buy and sell prices using ATR multipliers.\n\nSELL = Equilibrium + (0.5 × ATR)\n\nBUY = Equilibrium − (2.0 × ATR)\n\nYour orders would be:\n\n🟢 SELL: $52\n🔴 BUY: $42\n\nThese are illustrative parameters, not my optimized settings, but they are usable.\n\nNow watch what happens when volatility changes:\n\nATR of $2:\n• Sell at $51\n• Buy at $46\n\nATR of $4:\n• Sell at $52\n• Buy at $42\n\nATR of $6:\n• Sell at $53\n• Buy at $38\n\nThe system automatically adapts.\n\nWhen volatility expands, my trading bands widen.\n\nWhen volatility contracts, my trading bands narrow.\n\nNotice that I also intentionally make it easier to sell than to buy. This asymmetry is critical to managing finite operating capital, something I’ll explain in greater detail in a later post.\n\nA simplistic daily rebalancing strategy typically restores a predetermined allocation at a predetermined time.\n\nIt doesn’t explicitly determine whether the price movement is meaningful relative to the asset’s volatility.\n\nEven worse, it can completely miss intraday opportunities.\n\nImagine $SOXL opens at $50, rises to $54, falls to $40 and subsequently recovers to $50 before the market closes.\n\nA conventional end-of-day 50/50 rebalancing system sees no allocation change and executes nothing.\n\nMy predetermined limit orders at $52 and $42 could both have executed.\n\nBefore the market even opens, my orders are already calculated and submitted.\n\nI don’t watch charts, interpret economic announcements, predict market direction.\nI don’t need to react to intraday price movements.\n\nThe intelligence is embedded in the mathematical architecture of the system.\n\nATR alone cannot protect against sustained declines. That’s why VOLT incorporates additional mathematical components that I’ll introduce throughout this series.\n\nYou now have the foundation of a volatility-adjusted order pricing system.\n\nThe market determines WHEN I trade.\n\nMathematics determines the TERMS.\n\nNext is how I use ATR to determine exactly how much to buy and sell, and why transaction sizing is just as important as order pricing.",
       "created_at": "Dec 4, 2026 · 6:22 PM UTC",
       "url": "https://x.com/EBvek1/status/2128917772612858167"
+    },
+    {
+      "id": "2128974961700372686",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Quick daily recap on $SOXL LS performance, predictor engine results and LS allocations:",
+      "created_at": "Dec 4, 2026 · 10:09 PM UTC",
+      "url": "https://x.com/EBvek1/status/2128974961700372686"
     },
     {
       "id": "2128916096845787526",
@@ -158,14 +166,6 @@
       "text": "$SOXL premarket is still green!!\n\nMakes me happy my LS engine messed up and didn’t go into $SOXS for today!\n\nMy Core position strategy is focused on cash production. It makes its money via buying low and selling high. \n\nThis strategy has 2 parts. Both are necessary but feel different in execution. Selling high always feels better than buying low. This is what I mean by round trips. Just opening a position and hoping it goes up is not a strategy.\n\nEqually not a strategy is opening a position and not selling to take money off the table. Fear and greed will kill your returns. \n\nBecause I am focused on cash production, my buys and sells are set up as asymmetric bands. I tilt favorably towards sells and further out for buys.\n\nA clear math simple example, let’s use $5000 in $SOXL and $5000 in cash. If the stock position goes up in value 10% and is worth $5500, I would take $500 cash sale. If it goes to $4500, I would do nothing. But if it falls closer to $3750, I would add $500 from my cash position to bring it to $4250. However, I would not sell until it crosses back above $5000, this way I am mechanically ensuring that I buy low and sell high. This is not quick, it takes patience and time.",
       "created_at": "Nov 30, 2026 · 11:27 AM UTC",
       "url": "https://x.com/EBvek1/status/2127363848722149441"
-    },
-    {
-      "id": "2127207623502041144",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "$SOXL looking good with futures!! Let’s see if it holds!\n\nI’d love the opportunity to share more actionable advice on my strategy with you. My strategy works pretty much with any ticker, $SOXL just happens to be my favorite.\n\nThere are so many intelligent people working very hard on $SOXL strategies and I think that as a community we could build a better mouse trap. It would be an incredible opportunity for us to put our collective heads together to make everyone more profitable!\n\nMy strategy is not an edge. It is volatility harvesting, more people doing this does not take away from anyone, in fact, I think, it would increase the opportunities. \n\nIf you would be willing to help me, by picking a post you enjoyed and found useful, and think others might enjoy and find useful, and can repost it and share it to help get it out there I would greatly appreciate it. I want to put it out there as much as possible because I am sure other, larger, x accounts will likely try and take my work and claim it as their own.\n\nI’ll be making more detailed and actionable posts throughout the week. \n\nAs always, I’ll do my absolute best to answer all of your comments.\n\nThank you!",
-      "created_at": "Nov 30, 2026 · 1:06 AM UTC",
-      "url": "https://x.com/EBvek1/status/2127207623502041144"
     },
     {
       "id": "2126836739968753801",
@@ -326,126 +326,6 @@
       "text": "SOXL在47.6加仓",
       "created_at": "Dec 3, 2026 · 4:02 PM UTC",
       "url": "https://x.com/cc235169/status/2128520157912059991"
-    },
-    {
-      "id": "2103515335877861498",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "简单自我介绍一下，我是 NEO。\n\n先说一下，之前的大号目前暂时被封，正在申诉处理中，所以这段时间先在这里更新。老粉看到的话重新关注一下，交易记录和复盘不会停。\n\n我现在基本每天看盘 12 个小时以上。\n\n盘前、盘中、盘后，新闻、资金、技术面、板块轮动都会看。不是每天都要交易，有时候盯一天盘，一单都不会开。\n\n9 月到现在，简单交一下成绩单：\n\nBE 阶段累计最高约 +30% 反复波段做多\n盈利起步60%\n\nNBIS 阶段一度约 +20%\n\nAAOI 阶段累计约 +17%\n\nMRVL 阶段约 +12%\n\nAVGO 空单约 +7%\n\nMETA 前面约 +4% 开始部分止盈\n\nMSFT 吃到约 3%–4%\n\n白银约 +3%\n\nSndk 做多盈利\n\nTSLA 顺利吃到利润，380 止盈\n\nMU 是整个 9 月一直重点跟踪的方向之一\n\n石油从 101 附近开始看空，一路跟踪到 93 一带\n\n…….\n\n当然，这个月也不是没有做错的。\n\nRKLB 这笔我输了。\n\nGoogle 这笔方向和前面的利润都做出来了，但到了 360 附近我没有走，后面利润出现明显回撤。这笔对我来说也是一个很好的复盘案例——看对不等于做对，到了计划中的关键位置，该减仓的时候没有减，一样是执行上的问题。\n\n该赚的钱说，该亏的钱也说。\n\n我不会只把赚钱的截图拿出来，把亏损和回撤全部藏起来。\n\n做交易这么久，我越来越确定一件事：\n\n赚多少，市场给。\n亏多少，自己定。\n\n我控制不了一只股票最终涨到哪里，但我能控制仓位、止损和回撤。\n\n每天看盘 12 个小时，不是为了抓住市场里的每一次波动。\n\n而是为了等真正值得我出手的机会。\n\n9 月的交易会继续公开记录。\n\n赚了就说赚了，输了就认，利润回撤了就复盘。\n\n大号暂时被封不影响交易，也不影响继续更新。\n\n老朋友慢慢回来，新朋友慢慢认识。\n\n我是 NEO。\n\n比起证明自己每次都对，我更在乎长期留在这个市场里。",
-      "created_at": "Sep 25, 2026 · 4:01 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2103515335877861498"
-    },
-    {
-      "id": "2128953386699821063",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "空单盈利了.. \n晚点给大家做周内总结\n以及回答一下下周趋势 \n不懂的尽管问 说实话\n我觉得周线收的并不是很好看",
-      "created_at": "Dec 4, 2026 · 8:43 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128953386699821063"
-    },
-    {
-      "id": "2128868825143656932",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "多军撤退 XXXX",
-      "created_at": "Dec 4, 2026 · 3:07 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128868825143656932"
-    },
-    {
-      "id": "2128836091969257611",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "目前看半导体都回踩到支撑\n而且都站稳了\n我今天是偏多的\n你们可以尝试做多一些强势票\n或者等非农出来看看情绪再入场",
-      "created_at": "Dec 4, 2026 · 12:57 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128836091969257611"
-    },
-    {
-      "id": "2128680879996211426",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "好的 空军大胜",
-      "created_at": "Dec 4, 2026 · 2:40 AM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128680879996211426"
-    },
-    {
-      "id": "2128680482611380430",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "45 到达了再走一部分然后看 42 \n这里建议你留的仓位不超过1/3 \n然后止损最好是挂到你的第一次止盈\n今天准备多空双吃了",
-      "created_at": "Dec 4, 2026 · 2:39 AM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128680482611380430"
-    },
-    {
-      "id": "2128676762775109969",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "我手上的空单只剩3/1 \n直接跟你们说是什么票吧 aaoi\n过一会准备tp了\n今天看情况接货\n如果要接告诉你们",
-      "created_at": "Dec 4, 2026 · 2:24 AM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128676762775109969"
-    },
-    {
-      "id": "2128577528386240942",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "大家应该都吃上了吧 我止盈了一部分留着冲刺了 ..  \n开着单第一是想着今天踏空的朋友\n第二是想告诉大家 只要你的点是对的 \n多/空 都能赚钱\n谢谢☺️",
-      "created_at": "Dec 3, 2026 · 7:50 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128577528386240942"
-    },
-    {
-      "id": "2128560587470938353",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "46 这里走一小部分 然后看45 ..\n自己挂上你们的止损 \n说实话我是不做指数的 \n问的人太多我就告诉你们怎么做",
-      "created_at": "Dec 3, 2026 · 6:42 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128560587470938353"
-    },
-    {
-      "id": "2128552670982185222",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "空进去死了算了",
-      "created_at": "Dec 3, 2026 · 6:11 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128552670982185222"
-    },
-    {
-      "id": "2128453631221649646",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "符合剧本 多空双杀\n科技目前在一个阻力位形成了lower high\n但是不是真的空军入场 \n我们需要看看开盘",
-      "created_at": "Dec 3, 2026 · 11:37 AM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128453631221649646"
-    },
-    {
-      "id": "2128270331894812683",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "soxl44 止盈后 回撤了 \n目前 我的操作建议是\n管住手 观察 \n不加空/ 抄底",
-      "created_at": "Dec 2, 2026 · 11:29 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128270331894812683"
-    },
-    {
-      "id": "2128186926557782139",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "上午跟着做多没止盈完的 \n44 也可以考虑止盈一小部分然后继续看\n我本人不做指数 做了be和mrna\n这波如何评价一下.",
-      "created_at": "Dec 2, 2026 · 5:57 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128186926557782139"
-    },
-    {
-      "id": "2128163311984554388",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "交易的本质在价格\nwhat ever its cat bounce \n如果入场的时机不对 你也会被套\n下降趋势做多也是可以赚钱的\n重要的是入场和离场时机",
-      "created_at": "Dec 2, 2026 · 4:24 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2128163311984554388"
-    },
-    {
-      "id": "2127937461762592874",
-      "author": "NeoLeebandaoti",
-      "display_name": "Neo Lee 专注半导体",
-      "text": "黄金这个3580 走一半了 剩了的继续观察观察",
-      "created_at": "Dec 2, 2026 · 1:26 AM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2127937461762592874"
     }
   ]
 }
