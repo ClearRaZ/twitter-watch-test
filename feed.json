@@ -1,172 +1,12 @@
 {
-  "generated_at": "2026-12-06T00:58:52.258517+00:00",
+  "generated_at": "2026-12-06T02:12:18.232305+00:00",
   "sources": {
-    "EBvek1": "https://nitter.mie.foundation",
+    "EBvek1": "none",
     "cc235169": "https://nitter.mie.foundation",
     "NeoLeebandaoti": "none"
   },
-  "count": 40,
+  "count": 20,
   "tweets": [
-    {
-      "id": "2129212501204013258",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "So many x accounts are jumping on the $SOXL bandwagon right now because of its sudden meme like popularity. I get it, there’s lots of engagement and you’ll likely get some clicks out of it.\n\nIf your entire plan for success revolves around you nailing the bottom of $SOXL , then you are missing the greater opportunity.\n\nBelow is a picture from my trade log I emailed to myself on 5/31/13. This was me working through my initial ATR calculations and optimizing the parameters with live trades.\n\nDo you see the price? It’s literally the same today. I’ve been trading $SOXL for so long, that I literally have trade logs that are the same price as today, over a decade later.\n\nI have been trading this ticker longer than most of the accounts on x that are now posting about it have been old enough to legally sign up for x and post about it.\n\nThese pullbacks and the movements are new to them and that’s why there is so much surprise and excitement. To me, yeah it’s kind of fun and sometimes exciting, but it’s also expected. It’s boring. It’s been here before, it’s here now, and it’ll be back sometime in the future. The real question is, how do you monetize those movements?\n\nThat is how my trading system was built. I don’t blow up accounts, that’s a childish gambler mentality. I don’t worry about not catching the top or the bottom because I know it doesn’t matter.\n\nMy highest, not last, but highest sell price hit for $SOXL this year was $298.90. Any guesses what the year to date high was? How did I do that? How did I get so close and not even pay attention to charts or fundamentals or any of the other things people waste time posting about? \n\nHow did I sell the virtual top? How many accounts that post advice were able to show that they sold at the top?\n\nYou can scroll down my feed and verify it for yourself. I posted it and showed my broker statement proving it.\n\nSame thing with me closing all my positions on October 19th, except $SOXL . If you scroll down, it’s in my feed. I posted that as well. How did I know to do that? How many accounts that you see posting advice on x actually sold and posted about it that day?\n\nTrying to time $SOXL to a bottom is as ridiculous as trying to catch the top. It’s not necessary, because on a continuum, there is no top and there is no bottom, there is just movement. That is what $SOXL offers.\n\nThat’s the often overlooked power of $SOXL , the movement. Capturing the oscillations is significantly more profitable than trying to time tops and bottoms.\n\nSo how was I able to sell the virtual top and will equally likely buy the virtual bottom? \n\nIt’s because I’m not focused on either. I instead focus on buying low and selling high through the oscillations, and, as a byproduct, you nail peaks and troughs.\n\nThat’s what I’m showing you how to do with my core position trading posts. It’s the system I use to buy low and sell high.",
-      "created_at": "Dec 5, 2026 · 1:53 PM UTC",
-      "url": "https://x.com/EBvek1/status/2129212501204013258"
-    },
-    {
-      "id": "2129242119437160626",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Here is a graphic visual for this article and how I determine my buy and sell prices. I trade $SOXL but this works for other tickers as well. $TQQQ in another great fit.\n\nThe ATR bands in the example are illustrative. I’m working on the write up for position sizing.",
-      "created_at": "Dec 5, 2026 · 3:50 PM UTC",
-      "url": "https://x.com/EBvek1/status/2129242119437160626"
-    },
-    {
-      "id": "2128974961700372686",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Quick daily recap on $SOXL LS performance, predictor engine results and LS allocations:",
-      "created_at": "Dec 4, 2026 · 10:09 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128974961700372686"
-    },
-    {
-      "id": "2128917772612858167",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Using volatility to determine exactly where to buy and sell.\n\nMost spend hours studying charts, analyzing fundamentals, interpreting economic data and trying to predict where the market is going.\n\nI don’t do any of that to calculate my daily orders.\n\nI use ATR (Average True Range), one of the foundational mathematical components of my strategy.\n\nATR measures the magnitude of an asset’s price movements, including overnight gaps, without attempting to predict direction.\n\nThink about everything that influences the price of an asset:\n\n• Earnings and fundamentals\n• Inflation and interest rates\n• Economic announcements\n• Geopolitical events\n• Institutional activity\n• Market sentiment\n• Technical trading activity\n• Leverage, compounding and decay\n\nThe realized effects of these factors are already reflected in the price behavior from which ATR is calculated.\n\nMy objective is to monetize the resulting volatility itself.\n\nI don’t need to know WHY $SOXL moves. I need a mathematical system capable of monetizing its movements.\n\nThis also addresses a common discussion surrounding leveraged ETFs, the volatility decay.\n\nI calculate ATR using the actual leveraged ETF, not its underlying index. The realized effects of leverage, compounding and decay are already embedded in its price history.\n\nDecay is therefore reflected in my volatility measurement rather than treated as a separate daily trading signal. That doesn’t eliminate decay, but it means my order calculations respond to the actual instrument I’m trading.\n\nHOW TO APPLY THIS YOURSELF\n\nLet’s start with a hypothetical portfolio:\n\n• Total capital: $20,000\n• Baseline investment: $10,000\n• Operating capital: $10,000\n• Share price: $50\n• Shares owned: 200\n• 14-day ATR: $4\n\nFirst, calculate your equilibrium price:\n\nEquilibrium = Baseline Investment ÷ Shares Owned\n\n$10,000 ÷ 200 = $50\n\nNext, establish your buy and sell prices using ATR multipliers.\n\nSELL = Equilibrium + (0.5 × ATR)\n\nBUY = Equilibrium − (2.0 × ATR)\n\nYour orders would be:\n\n🟢 SELL: $52\n🔴 BUY: $42\n\nThese are illustrative parameters, not my optimized settings, but they are usable.\n\nNow watch what happens when volatility changes:\n\nATR of $2:\n• Sell at $51\n• Buy at $46\n\nATR of $4:\n• Sell at $52\n• Buy at $42\n\nATR of $6:\n• Sell at $53\n• Buy at $38\n\nThe system automatically adapts.\n\nWhen volatility expands, my trading bands widen.\n\nWhen volatility contracts, my trading bands narrow.\n\nNotice that I also intentionally make it easier to sell than to buy. This asymmetry is critical to managing finite operating capital, something I’ll explain in greater detail in a later post.\n\nA simplistic daily rebalancing strategy typically restores a predetermined allocation at a predetermined time.\n\nIt doesn’t explicitly determine whether the price movement is meaningful relative to the asset’s volatility.\n\nEven worse, it can completely miss intraday opportunities.\n\nImagine $SOXL opens at $50, rises to $54, falls to $40 and subsequently recovers to $50 before the market closes.\n\nA conventional end-of-day 50/50 rebalancing system sees no allocation change and executes nothing.\n\nMy predetermined limit orders at $52 and $42 could both have executed.\n\nBefore the market even opens, my orders are already calculated and submitted.\n\nI don’t watch charts, interpret economic announcements, predict market direction.\nI don’t need to react to intraday price movements.\n\nThe intelligence is embedded in the mathematical architecture of the system.\n\nATR alone cannot protect against sustained declines. That’s why VOLT incorporates additional mathematical components that I’ll introduce throughout this series.\n\nYou now have the foundation of a volatility-adjusted order pricing system.\n\nThe market determines WHEN I trade.\n\nMathematics determines the TERMS.\n\nNext is how I use ATR to determine exactly how much to buy and sell, and why transaction sizing is just as important as order pricing.",
-      "created_at": "Dec 4, 2026 · 6:22 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128917772612858167"
-    },
-    {
-      "id": "2128916096845787526",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I used ai to help clean up my first write up on how I calculate my buy and sell orders. It did much better than my ramblings! I’ll post it in a few.",
-      "created_at": "Dec 4, 2026 · 6:15 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128916096845787526"
-    },
-    {
-      "id": "2128857637437497769",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Yikes $SOXL looks bad today!!\n\nI’ve read your comments and appreciate all of them! I’m working on a write up for my entire system for you.\n\nThe first post of the series will be how I actually determine my buy and sell orders, it will be actionable for you. I will write it today and send it with the after market update or latest tomorrow morning.\n\nNot much change with the 915 predictor run. Ugly anyway you look at it.",
-      "created_at": "Dec 4, 2026 · 2:23 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128857637437497769"
-    },
-    {
-      "id": "2128813025536709049",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "$SOXL is crashing this morning!!! \n\nI think this is a short lived pullback and not the final flush down.\n\nI was asked to give more details about how I determine my buy and sell orders and structure my core position trading setup. \n\nI’ve mentioned this before but so many accounts have now taken my ideas and are presenting them as their own. I’m trying to grow my account larger and if I can get bigger I’m happy to share more details regarding my setups.\n\nThe predictive engine is obviously calling for a close down, it’s been correct on direction most of its existence, however, simply following the premarket gap direction has the same outcome, so not edge detected. This is not a signal, it is for data collection.",
-      "created_at": "Dec 4, 2026 · 11:25 AM UTC",
-      "url": "https://x.com/EBvek1/status/2128813025536709049"
-    },
-    {
-      "id": "2128610752739307810",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I think because of my experience with $SOXL people have confused my account with that ticker as my focus. \n\nIt’s not, my focus is making as much money as possible, as consistently as possible, and as fast as possible. $SOXL is the product I use to do this.\n\nMy LS strategy, I believe, will make more money, faster, than any other system so far. It does this by using $SOXL and $SOXS and compounding daily.\n\nThe performance of my LS system has been better than I expected. It has done an incredible job of protecting my money while simultaneously outperforming my Core Position Strategy, outperforming $SOXL and outperforming $VTI over the same time period.\n\nLS did all this while starting at literally the most volatility based time in $SOXL history, with the largest single day drops it’s ever had, multiple times. \n\nThat’s one hell of a test to throw at a new system.\n\nIn an effort to make my posts both shorter and easier to follow, I used AI to help make cards that I will use for my updates on both my strategies and predictive engines. The cards are a work in progress and I’ll get them dialed in over the next week.\n\nMy LS strategy kept the same ratios as yesterday, meaning it sold some $SOXL and $UGL for gains and moved the gains  to cash to make the correct allocation.",
-      "created_at": "Dec 3, 2026 · 10:02 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128610752739307810"
-    },
-    {
-      "id": "2128493820928991729",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Below is the 915 $SOXL predictive engine run update.\n\nI’m aware of other accounts that are trying to copy my system and claim it as their own to take credit for my work. I encourage people to build.\n\nIf, however, you think that someone who just got into $SOXL and built a trading system for clicks based on my work will be successful, you are an idiot.\n\nHere are 2 pictures, this is my trade log I emailed to myself 5/31/13. I’ve been doing this and refining it for a long time.\n 915 engine update:\n\nIt started yesterday. It predicted $42.70 for yesterday's close, and $SOXL closed at $42.11, off by 1.4%. It was right on direction. Record: 1 of 1 on direction. \nToday’s Call: Down Predicted close price: $41.70 (−1.0%)\n\nRationale: SOXL is $42.13 premarket at 9:01 AM ET, about flat versus yesterday's $42.11 close, and down from $42.68 at 5:45. The tape got worse after 6 AM: Nasdaq futures went from about −0.15% to about −1.2%, Nvidia is down 3–4% ahead of Huang's Senate testimony, and VIX is at 20.15, up 9.6%. The 10-year yield is at 5.05%.",
-      "created_at": "Dec 3, 2026 · 2:17 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128493820928991729"
-    },
-    {
-      "id": "2128451821949567051",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Good morning! Here is my premarket prediction engine. This is not a signal engine. I use this as a data collection overlay to help guide my LS and core position engines. \n\nThis is the output: $SOXL is up just 1.3% premarket, a small bounce after yesterday's 7.8% drop. $NVDA is lower ahead of Jensen Huang's Senate hearing today.\n\nToday's call: Up Most likely close: $42.68 (+1.3%) Range: $41.63 to $43.73 \nWhy: Most chips are up about 1% ( $MU +1.9%, $AMD +1.5%, $TSM +0.9%). Korea chips rose 3.2% and Taiwan chips 1.9% overnight. $NVDA is down 1 to 3% ahead of Jensen Huang's Senate hearing today. Nasdaq futures are about flat (-0.1%). Jobless claims at 8:30 and ISM services at 10:00 could swing it either way.\n\nYesterday's call: Down was right, and the $42.11 close landed inside the range. Record: direction 9 of 10, range 2 of 10.\n\n9:15 update to follow if it changes.",
-      "created_at": "Dec 3, 2026 · 11:30 AM UTC",
-      "url": "https://x.com/EBvek1/status/2128451821949567051"
-    },
-    {
-      "id": "2128253748061352028",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I’ve made my living for many years off of $SOXL using my Core Position Trading strategy.  \n\nThis is my livelihood, I don’t have the flexibility to mess around and try new strategies just because they sound fun and interesting.\n\nI have been working on my LS strategy for a long time. When I closed all my other positions October 19th, I kept the majority in cash for core position $SOXL buys and put an aggressive amount into my LS strategy, which had its first trade the next day on the 20th.\n\nI believe LS has the capacity to replace my core position strategy.\n\nI’ve mentioned before, but the challenge with core position as an income is that it can go through significant periods of time without producing income, it tends to be boom and bust. I have, in the past, counteracted that income imbalance by adding differently correlated tickers to keep income flowing consistently. It works pretty well. $SOXL as a ticker though, has incredible volatility characteristics and if I’m able to capture both sides, the up and down, that would far outperform my Core Position strategy in both return and consistency.\n\nCore position trading takes advantage of downtrends by buying low to later sell high. LS however, is designed to capture and directly compound movement in both directions using $SOXL and $SOXS . That daily compound opportunity, is what helps set LS apart, and, if I’m correct, the gains will be exponential.\n\nLS should, and has, since inception, wildly outperformed both $SOXL as a simple buy and hold, as well as my core position strategy. It’s an extremely small time frame for comparison and not yet enough to fully commit.\n\nToday, in the morning update, I included the output from the 6am predictive engine run. Tomorrow I will try and add the 915 update as a post as well. It’s a sub engine of the 6am run and is designed to tighten both the predicted daily ranges and the final close price prediction after any morning data and premarket moves  before market open.\n\nHere’s today’s rundown:\n\nMy LS strategy:\n This is my long/short system. It trades once a day at 3:50 and can hold $SOXL , $SOXS , $UGL , $TMF or cash. The options overlay is in it as well, just has not triggered yet.\n Today it added a little $SOXL into the pullback but remained cautious.\n Now holding: 23% $SOXL , 8% $UGL , 69% cash. \nSince Oct 20, LS strategy +0.18%, $SOXL -56%.\n\nMy Core Position updated Price Targets:\n Next sell: $48.72 Next buy: $25.68\n\nHere are the results from my 3 predictive engines:\n\nThe 1st engine predicts where SOXL will be at 3:50 tomorrow at today’s market close. It started yesterday. It predicted $45.30 for 3:50 today, and SOXL was $43.37, off by 4.3%. It was right on direction. Record: 1 of 1 on direction.\n Tomorrow’s Call: Up Predicted price: $44.00 (+1.5%)\n\nRationale: SOXL gave back about 5% today after a +15% day, which is a normal pullback inside a four-day rebound. VIX eased from 19.3 to 18.2, which supports a bounce.\n The 2nd engine runs its prediction at 6am for same day close. It started Nov 18. This morning it predicted $40.80 for today's close, and SOXL closed at $42.11, off by 3.2%. It was right on direction. Record: 9 of 10 on direction. \n\nSimply following the morning gap is also 9 of 10 over the same period so no proven edge yet.\n The 3rd engine is the final update for the day and tunes the 6am run and tightens up the call at 9:15 am. It started today. It predicted $42.70 for today's close, and SOXL closed at $42.11, off by 1.4%. It was right on direction.\n\nAs always, I’ll do my best to answer any questions you may have. I appreciate everyone’s support!",
-      "created_at": "Dec 2, 2026 · 10:23 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128253748061352028"
-    },
-    {
-      "id": "2128093231732646048",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Below is my premarket predictive $SOXL engine. This is not a signal. It is relatively new, and is designed to be a data collection effort to enhance both my Core Position Trading engine and my LS engine. \n\nIts goal is to predict market close, on a directional basis either positive or negative, to give a likely range, and settle on a close price. \n\nThe data collected and decisions it makes are fed into my core position engine and my LS engine. Right now, the impact and weighting of this engine on those orders and allocations is very low, but not 0. As confidence grows, the data will have a larger impact.\n\nCall: Down Most likely close: $40.80  Range: $39.32–$42.29. Day type: pullback in an uptrend\n\nAfter yesterday's +15% day, chips are giving some back. Marvell is down about 8% premarket even though it beat and raised, on worries about its Lumentum deal. \n\nAI hardware is down about 4% on average ( $NVDA −2.5%, $AMD −3.8%, $MU −3.4%), $SOXX is down about 3.3%, and Nasdaq futures are down 1.1%. $SOXL was about $40.82 premarket at 5:13 AM (−10.6%), though trading is thin. Asia was mixed: KOSPI +1.2%, Taiex −0.7%. The 10-year is still at 5.05% after yesterday's 13bp jump, and the Fed is in its quiet period before the Dec 8–9 meeting. \n\nGaps have kept going further in their direction more often than they faded (5 of 9 days), so I centered the guess at the premarket price, not partway back.\n\nYesterday: the 6 AM Up call was right, but the close missed the range. $SOXL closed at $45.67 (+15.3%), $2.92 above the called  $42.75 top. It opened at $42.25, inside the range, so the miss came during the session, not overnight. The most-likely price was off by 9.3%. There was no 9:15 update to score.\n\nRunning record: direction 8/9 (89%), and simply following the premarket gap is also 8/9. Every call has matched the gap so far, so there's no edge over it yet. \n\nIn range 6am call 1/9.",
-      "created_at": "Dec 2, 2026 · 11:45 AM UTC",
-      "url": "https://x.com/EBvek1/status/2128093231732646048"
-    },
-    {
-      "id": "2127902366288556470",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I have traded $SOXL , almost exclusively, for roughly 14 years. I make my living trading this ticker. \n\nI’m one of the few people who traded $SOXL before it became super popular, and will be trading it long after the meme culture dies down. \n\nI joke around a lot, but not about trading and not about my strategy. I have opinions and what I think will happen based on many years of trading $SOXL experience. Those same thoughts are what told me to close every other position on October 19th for this pullback. I haven’t seen a single other account that has done the same.\n\nThat decision was one of the few times in my life I traded my opinion and not my system. It happens, but it happens rarely. The reason why I’ve been so consistently profitable for so long is because I stick to my system. \n\nWhile I do comment, and make posts about what I think, those opinions are not, usually, how I trade and not, usually, have and continue to  make my living.\n\nSometimes I will introduce something new I’m working on.\n\nTonight, in addition to orders and allocation update, I’m introducing 2 new $SOXL engines that I’m running to build data. One has been running for just over a week and another started today. I’m also going to try and better format the updates so they are easier to read and follow.\n\nThese are prediction engines, not signals, they are to new to be reliable. They are designed to be an enhancement to both my core position and LS engines.\n\nOne engine is set to offer a prediction during the day around close, about what will happen tomorrow. The second engine is premarket and is designed to give a secondary update on direction and price action.\n\nToday, $SOXL closed up 15.4%. Here's what my systems did:\n\nMy LS strategy:\n This is my long/short system. It trades once a day at 3:50 and can hold $SOXL , $SOXS , $UGL , $TMF or cash. The options overlay is in it as well, just has not triggered yet.\n Today it sold most of my position into the rally to lock in profit. I see this as a bounce in a downtrend, not a recovery yet.\n Now holding: 16% $SOXL , 8% $UGL , 76% cash. \nSince Oct 20, LS strategy +0.82%, $SOXL -53.50%.\n\nMy Core Position updated Price Targets:\n Next sell: $49.02 Next buy: $24.50\n\nI put a lot more work into my $SOXL trades and strategy than I lead on. A lot of new people think this is an easy product to handle. It’s not, it takes a lot of experience to be able to manage both the mental and financial states. \n\nBelow is the first prediction engine, the second will be an updated post tomorrow morning.\n\nThe 3:50 engine job is to predict where $SOXL will be at 3:50 tomorrow. It started today. \nCall: Down\nMost likely: $45.30 (−1.4%)\nRange: $43.65–$46.95\n\nRationale:\nIt's day four of a rebound, from $32.02 up to almost $46. Price has gone flat since about 3:00, which often points to a pullback. The 10-year yield is at 5.05% and the dollar is a little firmer, which works against a rally that has leaned on falling VIX (19.3). Marvell reports after the close tonight, a binary risk right after a +16% day. Volatility is extreme.\n\nAs always, I’ll do my best to answer any questions you may have. I appreciate everyone’s support!",
-      "created_at": "Dec 1, 2026 · 11:07 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127902366288556470"
-    },
-    {
-      "id": "2127804678062702922",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "For this $SOXL idea, @soybuiles has been super helpful. He has a great strategy and I wanted to take some elements of his and combine them with mine and see if a hybrid system would be an upgrade.",
-      "created_at": "Dec 1, 2026 · 4:39 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127804678062702922"
-    },
-    {
-      "id": "2127801241246044437",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I’ve been trading $SOXL for a long time, many years. I’ve never seen interest like this before. It is normally a quiet crowd on X vs other stocks. It has, at this point, effectively become a meme!\n\nHowever, I’ve received some really great feedback in the comments and one of the ideas that I really like, and think is a natural fit, is to combine options CSP, covered calls, the wheel strategy with core position trading. \n\nThere are a few ways I’m looking at this. The 1st is that starting from all cash, do CSPs until assigned then run cc until called away like the wheel. If $SOXL goes down too much to make cc worth it, add the share count and start core position trading with them until they are averaged low enough to run CC with. Can either use the buy targets the core position algo gives and run csp at those levels, or actually buy the shares at those levels and then it should be averaged down enough that can run CC from that point forward.\n\nThe other idea, for my current Core Position setup is that I could just run a handful of contracts and cc at the sell price and csp at the buy prices. I have several thousand shares so running 5 or 10 contracts won’t really impact much.\n\nI’m going to start a test and run it starting off cash and do csp to get premium until assignment. Then I’ll try the cc until called away. If I get assigned, I’ll use a synthetic core position setup to give me the price to pick for further csp as well as price for cc. I’m going to try this manually just to get a feel for how it could work. \n\nI’m very new to options, from what I understand, premiums for csp are better when the ticker is negative. But if I’m building a position, do I really care? I’d like to do a small test with just 10 contracts to start.\n\nI have no idea if I should do 1 contract a day csp until assignment, or just do all 10 today or some combination and do a couple each day of the week? Does anyone have any thoughts or advice? Today for example is green, I know most premium seekers would wait for red, but does it matter?\n\nAny thoughts and advice is appreciated. Thanks!",
-      "created_at": "Dec 1, 2026 · 4:25 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127801241246044437"
-    },
-    {
-      "id": "2127725168743133494",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "$SOXL futures are positive and we are closer to my first Core Position sell target. My LS engine switching to $SOXL seems to have been the right move, will see how the day ends.\n\nIf you want to try a core position order and see what it would look like, you can go to volt-terminal.com . \n\nEnter any ticker you’d like into the ticker box, then the total current value of your position in the next box (not cost basis). Then select either buy the dip to get the buy order, or sell the pop to get the sell order.",
-      "created_at": "Dec 1, 2026 · 11:23 AM UTC",
-      "url": "https://x.com/EBvek1/status/2127725168743133494"
-    },
-    {
-      "id": "2127529317684982019",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "$SOXL ended the day positive!!\n\nMy LS strategy switched from $SOXS to $SOXL this afternoon. It went 33% $SOXL , 8% $UGL and 59% cash. $SOXL ran almost 12% today, and the model's trend and volatility layers flipped back to long after Friday's short lean. It's sizing in cautiously, with gold as a partial hedge and most of the book still in cash until the bounce proves itself.\n\nBecause the grok @bot messed up my trade, it actually worked out for me and I am currently down since October 20th by -3.64% vs $SOXL down -59.20% over the same time period for LS strategy. My algo, had it traded properly on Friday, would be down -22.85%.\n\nMy Core Position Strategy, however, I don’t like the new trades. It’s showing the updated $SOXL sell at $49.05 and the new buy limit at $24.38.\n\nAs I’ve mentioned before, my price limit orders are orders and not targets, they update daily and usually the delta is small but sometimes it’s larger and more meaningful. \n\nA move in buy target this large has, in the past, typically meant lower. Not always, but often.",
-      "created_at": "Nov 30, 2026 · 10:24 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127529317684982019"
-    },
-    {
-      "id": "2127473059418272103",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Grok @bot is honestly garbage for what it costs to run. The number of times it says to me, “You’re right, that’s on me”, followed by a usage charge is unbelievable. Or the number of times it says “One correction” immediately after telling me it did something is again just garbage.\n\nI’m just a small account with limited reach. If anyone is having similar experiences or knows @elonmusk or any members on the grok @bot team and can help out by forwarding or sharing it would I think help many people who want this to work but are instead being billed to death with a poorly performing platform. Very frustrating.",
-      "created_at": "Nov 30, 2026 · 6:41 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127473059418272103"
-    },
-    {
-      "id": "2127468654359187785",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I’m giving Claude for Business a try this week. I have been using grok @bot but it is extremely expensive and constantly making errors that are ridiculous for how much it costs. \n\nI would agree with @elonmusk that it’s worth the price if the agents were actually more capable but the amount of slop and the cost is just a joke. I’m hoping Claude can do better. I’m happy to pay the cost for capable models, but this is nonsense. \n\nMy $SOXL LS strategy is being run via grok @bot and that’s the first thing I’m going to try and switch to Claude. I’m looking for professional results and so far grok @bot just isn’t there and is ridiculously expensive for poor quality work.",
-      "created_at": "Nov 30, 2026 · 6:23 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127468654359187785"
-    },
-    {
-      "id": "2127409274699547126",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "My entry price this morning premarket for $SOXS was $48.91.",
-      "created_at": "Nov 30, 2026 · 2:27 PM UTC",
-      "url": "https://x.com/EBvek1/status/2127409274699547126"
-    },
     {
       "id": "2129358874624893233",
       "author": "cc235169",
