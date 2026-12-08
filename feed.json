@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T15:51:05.562161+00:00",
+  "generated_at": "2026-12-08T16:54:10.521875+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
     "NeoLeebandaoti": "https://nitter.mie.foundation"
   },
-  "count": 55,
+  "count": 56,
   "tweets": [
     {
       "id": "2130327592276578760",
@@ -14,6 +14,14 @@
       "text": "Did you know, it costs more money per year to house these violent offenders than my kids’ private school tuition? \n\nI didn’t, but I’m learning more every day.",
       "created_at": "Dec 8, 2026 · 3:44 PM UTC",
       "url": "https://x.com/EBvek1/status/2130327592276578760"
+    },
+    {
+      "id": "2130331415279448305",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m working on a single visual card to post for my entire Core Position Trading System.  This will include ATR price targets, position sizing, equilibrium/baseline, how I grow it and compound, and how I determine how much I take out of each sell for income.\n\nIt’s a lot to put on a single card, but I think is a better route than the current piecemeal approach. I can then answer questions based on the whole, instead of the parts and I’ll make additional supporting cards to help answer more specific questions along the way.\n\nI know you’re not supposed to ask, but, if you find the card useful and please share it, I’d be very grateful.\n\nI’ll keep my anger and frustration about the violence towards Asians and Americans off of the card and reserved for separate posts.\n\nThank you",
+      "created_at": "Dec 8, 2026 · 3:59 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130331415279448305"
     },
     {
       "id": "2130323038381985986",
@@ -158,14 +166,6 @@
       "text": "Using volatility to determine exactly where to buy and sell.\n\nMost spend hours studying charts, analyzing fundamentals, interpreting economic data and trying to predict where the market is going.\n\nI don’t do any of that to calculate my daily orders.\n\nI use ATR (Average True Range), one of the foundational mathematical components of my strategy.\n\nATR measures the magnitude of an asset’s price movements, including overnight gaps, without attempting to predict direction.\n\nThink about everything that influences the price of an asset:\n\n• Earnings and fundamentals\n• Inflation and interest rates\n• Economic announcements\n• Geopolitical events\n• Institutional activity\n• Market sentiment\n• Technical trading activity\n• Leverage, compounding and decay\n\nThe realized effects of these factors are already reflected in the price behavior from which ATR is calculated.\n\nMy objective is to monetize the resulting volatility itself.\n\nI don’t need to know WHY $SOXL moves. I need a mathematical system capable of monetizing its movements.\n\nThis also addresses a common discussion surrounding leveraged ETFs, the volatility decay.\n\nI calculate ATR using the actual leveraged ETF, not its underlying index. The realized effects of leverage, compounding and decay are already embedded in its price history.\n\nDecay is therefore reflected in my volatility measurement rather than treated as a separate daily trading signal. That doesn’t eliminate decay, but it means my order calculations respond to the actual instrument I’m trading.\n\nHOW TO APPLY THIS YOURSELF\n\nLet’s start with a hypothetical portfolio:\n\n• Total capital: $20,000\n• Baseline investment: $10,000\n• Operating capital: $10,000\n• Share price: $50\n• Shares owned: 200\n• 14-day ATR: $4\n\nFirst, calculate your equilibrium price:\n\nEquilibrium = Baseline Investment ÷ Shares Owned\n\n$10,000 ÷ 200 = $50\n\nNext, establish your buy and sell prices using ATR multipliers.\n\nSELL = Equilibrium + (0.5 × ATR)\n\nBUY = Equilibrium − (2.0 × ATR)\n\nYour orders would be:\n\n🟢 SELL: $52\n🔴 BUY: $42\n\nThese are illustrative parameters, not my optimized settings, but they are usable.\n\nNow watch what happens when volatility changes:\n\nATR of $2:\n• Sell at $51\n• Buy at $46\n\nATR of $4:\n• Sell at $52\n• Buy at $42\n\nATR of $6:\n• Sell at $53\n• Buy at $38\n\nThe system automatically adapts.\n\nWhen volatility expands, my trading bands widen.\n\nWhen volatility contracts, my trading bands narrow.\n\nNotice that I also intentionally make it easier to sell than to buy. This asymmetry is critical to managing finite operating capital, something I’ll explain in greater detail in a later post.\n\nA simplistic daily rebalancing strategy typically restores a predetermined allocation at a predetermined time.\n\nIt doesn’t explicitly determine whether the price movement is meaningful relative to the asset’s volatility.\n\nEven worse, it can completely miss intraday opportunities.\n\nImagine $SOXL opens at $50, rises to $54, falls to $40 and subsequently recovers to $50 before the market closes.\n\nA conventional end-of-day 50/50 rebalancing system sees no allocation change and executes nothing.\n\nMy predetermined limit orders at $52 and $42 could both have executed.\n\nBefore the market even opens, my orders are already calculated and submitted.\n\nI don’t watch charts, interpret economic announcements, predict market direction.\nI don’t need to react to intraday price movements.\n\nThe intelligence is embedded in the mathematical architecture of the system.\n\nATR alone cannot protect against sustained declines. That’s why VOLT incorporates additional mathematical components that I’ll introduce throughout this series.\n\nYou now have the foundation of a volatility-adjusted order pricing system.\n\nThe market determines WHEN I trade.\n\nMathematics determines the TERMS.\n\nNext is how I use ATR to determine exactly how much to buy and sell, and why transaction sizing is just as important as order pricing.",
       "created_at": "Dec 4, 2026 · 6:22 PM UTC",
       "url": "https://x.com/EBvek1/status/2128917772612858167"
-    },
-    {
-      "id": "2128916096845787526",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "I used ai to help clean up my first write up on how I calculate my buy and sell orders. It did much better than my ramblings! I’ll post it in a few.",
-      "created_at": "Dec 4, 2026 · 6:15 PM UTC",
-      "url": "https://x.com/EBvek1/status/2128916096845787526"
     },
     {
       "id": "2129358874624893233",
@@ -336,12 +336,20 @@
       "url": "https://x.com/NeoLeebandaoti/status/2103515335877861498"
     },
     {
-      "id": "2130316984084484414",
+      "id": "2130343241778434477",
       "author": "NeoLeebandaoti",
       "display_name": "Neo Lee 专注半导体",
-      "text": "3/1 仓位冲刺中…",
-      "created_at": "Dec 8, 2026 · 3:02 PM UTC",
-      "url": "https://x.com/NeoLeebandaoti/status/2130316984084484414"
+      "text": "discord.com/invite/zfrYvAUen 来群里交流 每天免费分享策略\n最近群里一直没错噢\n骗子都被我筛查出去了",
+      "created_at": "Dec 8, 2026 · 4:46 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2130343241778434477"
+    },
+    {
+      "id": "2130344303239299314",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "准备群满5000人就停了",
+      "created_at": "Dec 8, 2026 · 4:50 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2130344303239299314"
     },
     {
       "id": "2130313368825159815",
