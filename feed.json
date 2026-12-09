@@ -1,10 +1,171 @@
 {
-  "generated_at": "2026-12-09T20:03:18.709974+00:00",
+  "generated_at": "2026-12-09T21:12:18.414812+00:00",
   "sources": {
-    "EBvek1": "none",
+    "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "none",
     "NeoLeebandaoti": "none"
   },
-  "count": 0,
-  "tweets": []
+  "count": 20,
+  "tweets": [
+    {
+      "id": "2130654012441583636",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is a visual breakdown of a stress test and what happens when prices keep falling. I trade $SOXL exclusively with this process, however, it can also work with many other tickers. $TQQQ is another great fit.",
+      "created_at": "Dec 9, 2026 · 1:21 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130654012441583636"
+    },
+    {
+      "id": "2130771919511470546",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Does anyone think $SOXL has high odds of being negative tomorrow? I don’t, but my LS seems to think so. It closed out all my $SOXL and went relatively heavy into $SOXS .",
+      "created_at": "Dec 9, 2026 · 9:09 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130771919511470546"
+    },
+    {
+      "id": "2130748286025764939",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is my last long article for the day. It’s either this or rage posting about violence, so this is me trying to be more productive and positive.\n\nMy L/S strategy is the first genuinely new trading strategy I’ve developed in many years, but it’s built upon everything I’ve learned through core position trading and my experience with $SOXL .\n\nI spent several weeks working with AI, going through years of trade logs, market behavior, personal experiences and the reasoning behind my trading decisions. The objective was to translate nearly 14 years of my experience trading $SOXL into a systematic decision-making process.\n\nThe strategy currently incorporates 86 separate decision-making parameters it uses to determine its allocations across various tickers each day.\n\nWhat makes me comfortable pursuing this strategy is that, although the system itself is new, much of the underlying logic is not. It is largely an attempt to formalize what I’ve learned, observed and practiced over the years.\n\nThe idea has been in my head for a long time. Until recently, I simply didn’t have the technical capacity or resources to bring it to life. AI has finally made it possible to get everything down on paper, so to speak.\n\nSo while my L/S strategy technically began on October 20th, its foundation is nearly 14 years of trading experience, historical trade records and an enormous amount of supporting market data that took multiple AI agents days of continuous work to collect and process.\n\nThat doesn’t guarantee it will succeed. Only time will tell, and I’ll continue sharing the results each day, good or bad.\n\nWhat excites me most about sharing all of this is that we now have an opportunity to combine years of practical trading experience with new technology and the collective intelligence of people approaching the same problem from entirely different perspectives.\n\nI don’t pretend to have all the answers.\n\nI’ve found something that works for me, and I’m happy to share what I’ve learned. If some of you can take that knowledge and build something even better, then sharing it will have been well worth it.",
+      "created_at": "Dec 9, 2026 · 7:35 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130748286025764939"
+    },
+    {
+      "id": "2130729471900549127",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I know I’m pumping out a lot of posts today, but they are important and help address the mental framework around success with this strategy. I had AI help me make these as clean and concise as possible to not waste your time.\n\n2022 was the most brutal period in recent memory, not necessarily because of the magnitude of the decline, but because of how long it lasted. It was an absolute grind and psychologically the most difficult period I can recall. The recovery eventually came, and it was well worth enduring the pain, but it was incredibly uncomfortable.\n\nThe biggest lesson I learned was to budget more effectively. In the first four months of this year alone, I earned and withdrew enough to cover my living expenses for the next two years.\n\nMy drawdown in 2022 was approximately 60%, although I don’t necessarily measure drawdowns the same way others do because I’m also regularly withdrawing money to live on.\n\nA lot of people backtesting this strategy right now are looking at numbers on a screen. What a spreadsheet cannot replicate is the emotional experience of actually living through those numbers.\n\nThis strategy is incredibly easy to execute mechanically and incredibly difficult to execute emotionally.\n\nPeople running backtests see a strategy that historically wins, but it certainly doesn’t feel like winning when you’re in the middle of a prolonged drawdown. The strategy needs to be given the time to work. This is not a short-term approach. It requires a long-term horizon, patience, and discipline.\n\nMike Tyson said it best: “Everyone has a plan until they get punched in the face.”\n\nI’m old enough and have been doing this long enough to have been punched several times. It no longer affects me the same way it once did.\n\nI think many newer traders have unrealistic expectations, overleverage themselves, and are constantly looking for their next dopamine hit. This strategy will not provide that. It’s slow, repetitive, and often incredibly boring. Sometimes there’s a lot of activity, and sometimes there are weeks of virtually nothing.\n\nIf you’re looking for something to do, you’ll likely become your own worst enemy.\n\nFor me, trading is almost like brushing my teeth. It’s a daily routine. I spend two minutes placing my orders and move on with my day.\n\nFor anyone interested in implementing this strategy, I would strongly encourage starting paper trading. There is no rush.\n\nThis strategy is not exploiting some temporary market inefficiency that you need to capitalize on before others discover it. I’m just harvesting volatility. Volatility in $SOXL existed long before AI, and it’s not going anywhere.",
+      "created_at": "Dec 9, 2026 · 6:21 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130729471900549127"
+    },
+    {
+      "id": "2130710023848239383",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "So many people are doing such incredible work on this it’s overwhelming!! I am so appreciative of the feedback and the efforts to make this even better!!\n\nThe answer to this question about baseline expansion is nuanced and I’ll need to think about it to try and quantify something that is partly a gut feeling. My gut feel was built off of the numbers so there is some overlap, but I’ll do my best to articulate it visually with a card. \n\nA short easy basic answer is that I increase it by 10% of buy amount after a handful of buys in a row, it’s both mechanical and not, meaning sometimes I do and sometimes I don’t. But I never do it after only 1 buy, I like a few to hit in a row and then I’ll bump it.\n\nThe bigger answer is that this is how I knew to close all my other positions on October 19th. This is one of those times I expand my baseline. For me because I’ve been doing it for so long it’s just natural and I don’t really think about it.\n\nI’ll do my best to quantity the feeling and build a card for you.\n\nAlso, since your backtest skill set sounds very competent, I’d imagine that backtesting over different periods and start dates yields different results. We are at a historical low. Not that it can’t go lower, but at these low levels, and with baseline expansion mixed in, I’d imagine your results would be higher?",
+      "created_at": "Dec 9, 2026 · 5:03 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130710023848239383"
+    },
+    {
+      "id": "2130699105429336496",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’ve received a tremendous amount of positive feedback and some fantastic questions regarding my core position strategy and how I trade $SOXL . I used AI to help me clean this up because it was to rambly even for me to follow.\n\nOne of the recurring questions, and one I’m genuinely excited for all of you to help answer, is: What could be done differently or better?\n\nThe process I’ve shared is exactly how I make my living. It’s how I support my family. Trading, for me, is a profession, not a sport.\n\nMany of you have asked why I haven’t experimented with certain variations or alternative approaches. The answer is relatively simple: what I do works for me. It has provided an incredible lifestyle for my family, and when something consistently accomplishes what you need it to, there is considerably less incentive to change it.\n\nI originally built my system using spreadsheets, long before we had access to the AI tools available today. At some point, I stopped developing it because I had found something that worked exceptionally well for my objectives.\n\nI’m also extremely risk-averse. When trading is your livelihood, your relationship with experimentation changes. I no longer have the same luxury of being wrong or trying new things that some of you may have.\n\nThat doesn’t mean there aren’t better ways of doing things. In fact, I’m absolutely convinced there are.\n\nMany of you bring different backgrounds, experiences, technical abilities and perspectives. I fully expect some of you to identify opportunities and improvements that I’ve never considered. I genuinely hope you feel comfortable sharing them.\n\nSome of you have already presented fascinating ideas. I’m following your progress with genuine interest, and nothing would make me happier than seeing you take what I’ve shared and make it even better.",
+      "created_at": "Dec 9, 2026 · 4:20 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130699105429336496"
+    },
+    {
+      "id": "2130668488951796031",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This will make more sense over time, but my earlier $SOXL sell order missed by $0.05. Had it triggered, my next buy order would have been about $27.78 instead of the current $21.99. $SOXL 9:15: Still Down, but barely. The 5.4% premarket drop is almost gone, $32.49 now, down 0.5%. \n\nUpdated call: Down, close $32.49.\n\nCore Position orders are unchanged: sell $48.27, buy $21.99.\n\nThe Fed at 2 PM could be interesting and offer potential movement.",
+      "created_at": "Dec 9, 2026 · 2:18 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130668488951796031"
+    },
+    {
+      "id": "2130623411814637673",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL : Last night's call was Up. The morning engine disagrees and says Down, close $30.49.\n\nCore Position: next sell $48.27, next buy $21.99. $SOXL is down 5.4% premarket at $30.89, after Friday's, Monday's and Tuesday's drops.\n\nLS yesterday added $SOXL and $UGL bringing the allocation to 35% $SOXL , 14% $UGL , 51% cash.\n\n9:15 will tell us if the Down call holds or flips.",
+      "created_at": "Dec 9, 2026 · 11:19 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130623411814637673"
+    },
+    {
+      "id": "2130471549367091357",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I did not make this clear on the original card, there is an initial buy deadzone. This prevents buying at absolute peaks and also demands at least a decent pullback before buying.",
+      "created_at": "Dec 9, 2026 · 1:16 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130471549367091357"
+    },
+    {
+      "id": "2130422398193107126",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL closed $32.65, down 2.1%. The 6 AM and 9:15 calls both said Up, and both missed. Last night's call said Up and missed too.\n\nThat breaks the 6 AM streak. The 6 AM call is 12 of 14. Last night's call is 3 of 5.\n\nLS was down 0.3% today but still beating benchmarks.\n\nSince Oct 20: LS -4.1%, $VTI -5.1%, $SOXL -66.9%.\n\nAfter two sharp down days in semis, today's slide was only about 2%, so LS added both $SOXL and $UGL , to 35% $SOXL , 14% $UGL and 51% cash.\n\nCore Position Price Targets: next sell $48.46, next buy $20.95.\n\nTonight's call for tomorrow: Up, close $32.64. 6 AM tomorrow the morning engine weighs in.",
+      "created_at": "Dec 8, 2026 · 10:00 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130422398193107126"
+    },
+    {
+      "id": "2130400731857666539",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m a proud father to 2 girls and 1 boy. I have a beautiful Chinese sister in law, and I’m a proud uncle to 2 Chinese girls and 1 Chinese boy.\n\nI’ve lost a lot of followers over the last few days after I started posting about violence. People being more offended by my, granted, sometimes inappropriate replies, than by the actual violence being committed, is exactly why we continue to have violence problems in America.",
+      "created_at": "Dec 8, 2026 · 8:34 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130400731857666539"
+    },
+    {
+      "id": "2130371526188990764",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is my Core Position Trading Strategy framework. This is how I trade. The numbers are illustrative only. My parameters differ. This is what I do. This is not financial advice.",
+      "created_at": "Dec 8, 2026 · 6:38 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130371526188990764"
+    },
+    {
+      "id": "2130331415279448305",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m working on a single visual card to post for my entire Core Position Trading System.  This will include ATR price targets, position sizing, equilibrium/baseline, how I grow it and compound, and how I determine how much I take out of each sell for income.\n\nIt’s a lot to put on a single card, but I think is a better route than the current piecemeal approach. I can then answer questions based on the whole, instead of the parts and I’ll make additional supporting cards to help answer more specific questions along the way.\n\nI know you’re not supposed to ask, but, if you find the card useful and please share it, I’d be very grateful.\n\nI’ll keep my anger and frustration about the violence towards Asians and Americans off of the card and reserved for separate posts.\n\nThank you",
+      "created_at": "Dec 8, 2026 · 3:59 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130331415279448305"
+    },
+    {
+      "id": "2130327592276578760",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Did you know, it costs more money per year to house these violent offenders than my kids’ private school tuition? \n\nI didn’t, but I’m learning more every day.",
+      "created_at": "Dec 8, 2026 · 3:44 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130327592276578760"
+    },
+    {
+      "id": "2130323038381985986",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Lots of confusion regarding my $SOXL trading. I’m going to try and clear it up.\n\nI core position trade, as well as daily trade $SOXL . 2 separate strategies. My core position trade always has 2 standing limit orders, a buy and a sell. They are set GTC and I update them each day. My daily trade strategy I call LS, it trades each day but not on price.\n\nMy $SOXL buy target, today, is $20.85 and my sell target, today, is $48.48. It’s not that I think it will hit today, it’s that today, this is where my orders rest. My core position strategy does not attempt to trade every day. It does not consider timing at all. It considers price and volatility only.\n\nI don’t think $SOXL will hit $20.85 today, that’s not how my orders are built. My orders, both buy and sell, are designed to monetize the volatility of the ticker. I don’t care how long it takes to hit, because when they hit, their return is excellent. If you scroll down far enough you can find my brokerage statement and my averages.\n\nMy core position strategy is designed to monetize volatility via price, my LS strategy is designed to monetize volatility via different metrics and is new and proving itself.",
+      "created_at": "Dec 8, 2026 · 3:26 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130323038381985986"
+    },
+    {
+      "id": "2130305683652550853",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Here is the 9:15 $SOXL engine update, not much change.\n\nNot much change from previous.\n\nMy buy target for today is $20.85",
+      "created_at": "Dec 8, 2026 · 2:17 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130305683652550853"
+    },
+    {
+      "id": "2130299065485148585",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This sums it up. This is a choice.",
+      "created_at": "Dec 8, 2026 · 1:50 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130299065485148585"
+    },
+    {
+      "id": "2130287296859537456",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "When will we as Americans decide we are tired of the violence against Asians and little girls and our police officers and all of our citizens and visitors?\n\nWhy not build a mega prison like Cecot. It works in El Salvador. Round up anyone with more than 1 violent offense and throw them in. Stats show that’ll reduce violent crime to virtually 0, overnight.\n\nImagine being in a US big city today and how it looks and feels to wonder around. Then imagine how it would look, feel and smell if anyone with a prior offense had been removed. \n\nWhy do we as Americans choose to allow animals the privilege of benefiting from and negatively impacting our society?",
+      "created_at": "Dec 8, 2026 · 1:04 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130287296859537456"
+    },
+    {
+      "id": "2130261962445517195",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL is up premarket!! Not nearly enough to change my position that we are going lower.\n\nI like to see the green, but without more strength, we are going lower.\n\nMy predictor is calling for a positive close at $34.96. Its directional call has been correct 12/13 days, but so has following the morning gaps.\n\nI’m more interested in the delta between the call and the close price. The data collection is being used to help determine if it’s possible to lower the delta.",
+      "created_at": "Dec 8, 2026 · 11:23 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130261962445517195"
+    },
+    {
+      "id": "2130106630117401082",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "In addition to using ATR to determine price targets, I also use ATR to determine the size of my $SOXL buys and sells. Here’s the visual breakdown:",
+      "created_at": "Dec 8, 2026 · 1:06 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130106630117401082"
+    }
+  ]
 }
