@@ -1,10 +1,435 @@
 {
-  "generated_at": "2026-12-14T10:47:50.725099+00:00",
+  "generated_at": "2026-12-14T12:24:34.576239+00:00",
   "sources": {
-    "EBvek1": "none",
-    "cc235169": "none",
-    "NeoLeebandaoti": "none"
+    "EBvek1": "https://nitter.mie.foundation",
+    "cc235169": "https://nitter.mie.foundation",
+    "NeoLeebandaoti": "https://nitter.mie.foundation"
   },
-  "count": 0,
-  "tweets": []
+  "count": 53,
+  "tweets": [
+    {
+      "id": "2132434723745988910",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Here’s a quick $SOXL morning update with my price levels. \n\nCore Position Levels: next buy $25.19, next sell $47.67.\n\nLS strategy allocations: 25% $SOXL , 5% $UGL , 71% cash. Dropped the inverse bet Friday but kept most in cash.\n\nI’m finishing an updated visual card with my entire trading process framework. I’ll try and post it either today or tomorrow. It’s a lot to fit on a single card!",
+      "created_at": "Dec 14, 2026 · 11:17 AM UTC",
+      "url": "https://x.com/EBvek1/status/2132434723745988910"
+    },
+    {
+      "id": "2132103748717629527",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is true!! Anyone who has followed me before knows I tend to ramble and talk in circles. In an effort to make my posts more coherent, I know talk, dictate to my ai and have it type it for me and clean up my syntax especially! If you prefer my circular speak I’m happy to go back in that direction!",
+      "created_at": "Dec 13, 2026 · 1:22 PM UTC",
+      "url": "https://x.com/EBvek1/status/2132103748717629527"
+    },
+    {
+      "id": "2132100236378087579",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "A stock that is already down 90% can still cut your account in half.\n\nThank you @vikeanhk for pointing this out in my replies yesterday and doing an incredible job of articulating! This is the math almost every dip buyer misses.\n\nSay something drops 90% from $300 to $30. You step in at $30 thinking the margin of safety is huge. After all, even if it falls further, going from down 90% to down 95% is only 5% more, right?\n\nDown 95% from $300 is $15.\n\nThat \"tiny\" 5% move off the high just wiped out 50% of your money. And if it slides to down 97.5% from the high, that is $7.50, another 50% cut on top of the first one.\n\nI see this trap catch people over and over in $SOXL , $TQQQ , and high-beta names like $NVDA and $TSLA . They anchor to the old all-time high instead of the price they are actually paying today. Because it looks cheap next to the peak, they go all in too early, burn through their cash, and end up puking near the real bottom.\n\nWhen you buy into a crash, the old high does not protect you. Your Ops Cash does.\n\nIn Core Position Trading, Ops Cash is the dedicated cash reserve built into a position to operate it through deep drawdowns. It is not idle money waiting on the sidelines. It is the other half of the trade.\n\nMeasure downside from your entry, not the peak. Size in tranches so your Ops Cash still covers prices that look ridiculous today. And take pieces off on bounces so volatility keeps refilling your Ops Cash instead of leaving you trapped and praying for a rally back to the old high.\n\nYou do not need to call the bottom to survive 3x leverage. You just need math and Ops Cash built for how far down \"already cheap\" can still go.\n\nMy Core Position $SOXL buy and sell levels go out every trading morning at 6 AM.\n\nHave you ever bought something just because it was already down 70% to 90%, only to watch it get cut in half again?",
+      "created_at": "Dec 13, 2026 · 1:08 PM UTC",
+      "url": "https://x.com/EBvek1/status/2132100236378087579"
+    },
+    {
+      "id": "2131745357377777753",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL ripped almost 11% on Friday and closed at $33.73. Two days earlier it dropped 15% in one session.\n\nBig bounce days are where underwater traders get a second chance and waste it.\n\nI have made my living trading $SOXL for 14 years. The mistake trapping traders on green days is simple.\n\nThey refuse to sell a single share until it gets back to their entry.\n\nThat is how a bounce turns right back into a bag.\n\nRun the math. Say you are stuck at $60 and $SOXL bounces from $30 to $36. You do not need it to double back to $60 to recover. Selling a piece into that 20% bounce puts cash back on the sidelines for the next drop. Do that a few times and your breakeven drops to meet the stock instead of praying the stock comes back to you.\n\nThis applies to $SOXL , $NVDA , $TSLA , or any volatile name you are underwater on.\n\nThree rules for bounce days:\n\n1. Sell into strength, not at breakeven. You do not need your old price back. You need cash back. Volatility is the income, and holding for all-time highs is how you give it back.\n\n2. Never chase a green candle. One big up day feels like proof the bottom is in. It is not. If your buy was not already set before the rip, do not touch it.\n\n3. Keep preset orders on both sides. Earlier this week my sell missed by $0.05 and I did nothing. That is the exact same discipline as not FOMO buying a bounce. Make the plan before the emotion shows up. $SOXL does not have to return to your entry for you to make money. It just has to move, and you have to be willing to sell the move.\n\nI post my Core Position buy and sell levels every trading day before the open. Next orders update Monday at 6 AM.\n\nBe honest, after Friday's bounce, are you holding for breakeven, or do you already have a sell order set?",
+      "created_at": "Dec 12, 2026 · 1:37 PM UTC",
+      "url": "https://x.com/EBvek1/status/2131745357377777753"
+    },
+    {
+      "id": "2131497023677358168",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL closed $34.11 (+11.6%) and LS took a -6.7% hit today holding 93% $SOXS .\n\nI am testing LS in public because a real system proves itself over months, not one session.\n\nFor Monday, LS exited $SOXS and $TMF into 25% $SOXL , 5% $UGL , and 71% cash.\n\nCore Position $SOXL levels update Monday at 6 AM.\n\nAre you buying this +11.6% bounce or staying mostly in cash into Monday?",
+      "created_at": "Dec 11, 2026 · 9:11 PM UTC",
+      "url": "https://x.com/EBvek1/status/2131497023677358168"
+    },
+    {
+      "id": "2131349245588283801",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL is up 2.7% premarket at $31.39 after yesterday's 15.2% wipeout, and everyone is already calling the bottom.\n\nI'm not buying it yet.\n\nCore Position orders are already set: next buy $23.05, next sell $48.07.\n\nLS is 93% $SOXS and 7% $TMF with zero cash. Semis slid into the close yesterday, confirming the downtrend instead of a bounce.\n\nReal bounce today or just a trap before we go lower?",
+      "created_at": "Dec 11, 2026 · 11:23 AM UTC",
+      "url": "https://x.com/EBvek1/status/2131349245588283801"
+    },
+    {
+      "id": "2131135159806337187",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Yesterday at close I had a bad feeling about $SOXL for today’s session. My LS model is a mathematical representation of my gut. My gut wants some dramamine.\n\nI’ll post my core position buy order in the morning.\n\nLS is heavy $SOXS and $TMF and increased both.",
+      "created_at": "Dec 10, 2026 · 9:13 PM UTC",
+      "url": "https://x.com/EBvek1/status/2131135159806337187"
+    },
+    {
+      "id": "2131065866196304132",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is the framework for equilibrium. I want to stress that this is just a framework, I do this a bit differently. It’s a long nuanced explanation and I think most just want the summary:",
+      "created_at": "Dec 10, 2026 · 4:37 PM UTC",
+      "url": "https://x.com/EBvek1/status/2131065866196304132"
+    },
+    {
+      "id": "2130791955911049556",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m going to phrase this as appropriately as I can. I was surprised, genuinely caught off guard, that my LS strategy went from increasing its $SOXL position to suddenly closing it and switched into relatively heavy $SOXS allocation. It has not been in $SOXS for a while and most of the time, since inception it’s been the wrong directional call anyway.\n\nWhat’s strange is that my core position also lowered its buy target to $21.12.\n\nI said earlier this morning that I had missed my sell by $0.05 cents when we were in the $48 range. By itself that’s not a big deal, I’ve been doing this long enough that it happens that way. Same with missing buys. However, it also typically hits target within a few days. It’s been over a week, that, statistically is not often a good sign.  If we do in fact go down, I’ll share the stats with you.\n\nYou could see from watching my posts that LS was slowly adding $SOXL and increasing its allocation over the past several days, but to go so hard so fast into $SOXS was jarring.\n\nIt’s likely nothing, but these 3 factors combined make me feel uncomfortable. My sell should’ve hit by now and it didn’t and now my core position buy has lowered and LS is in $SOXS .\n\nI’m changing the cards a bit because the predictor engines are worthless because the cards don’t display what it’s actually collecting or learning. The card tonight is a more full LS report and I’ll work on a better card for the predictor data for later.",
+      "created_at": "Dec 9, 2026 · 10:29 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130791955911049556"
+    },
+    {
+      "id": "2130668488951796031",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This will make more sense over time, but my earlier $SOXL sell order missed by $0.05. Had it triggered, my next buy order would have been about $27.78 instead of the current $21.99. $SOXL 9:15: Still Down, but barely. The 5.4% premarket drop is almost gone, $32.49 now, down 0.5%. \n\nUpdated call: Down, close $32.49.\n\nCore Position orders are unchanged: sell $48.27, buy $21.99.\n\nThe Fed at 2 PM could be interesting and offer potential movement.",
+      "created_at": "Dec 9, 2026 · 2:18 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130668488951796031"
+    },
+    {
+      "id": "2130654012441583636",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is a visual breakdown of a stress test and what happens when prices keep falling. I trade $SOXL exclusively with this process, however, it can also work with many other tickers. $TQQQ is another great fit.",
+      "created_at": "Dec 9, 2026 · 1:21 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130654012441583636"
+    },
+    {
+      "id": "2130623411814637673",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL : Last night's call was Up. The morning engine disagrees and says Down, close $30.49.\n\nCore Position: next sell $48.27, next buy $21.99. $SOXL is down 5.4% premarket at $30.89, after Friday's, Monday's and Tuesday's drops.\n\nLS yesterday added $SOXL and $UGL bringing the allocation to 35% $SOXL , 14% $UGL , 51% cash.\n\n9:15 will tell us if the Down call holds or flips.",
+      "created_at": "Dec 9, 2026 · 11:19 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130623411814637673"
+    },
+    {
+      "id": "2130471549367091357",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I did not make this clear on the original card, there is an initial buy deadzone. This prevents buying at absolute peaks and also demands at least a decent pullback before buying.",
+      "created_at": "Dec 9, 2026 · 1:16 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130471549367091357"
+    },
+    {
+      "id": "2130422398193107126",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL closed $32.65, down 2.1%. The 6 AM and 9:15 calls both said Up, and both missed. Last night's call said Up and missed too.\n\nThat breaks the 6 AM streak. The 6 AM call is 12 of 14. Last night's call is 3 of 5.\n\nLS was down 0.3% today but still beating benchmarks.\n\nSince Oct 20: LS -4.1%, $VTI -5.1%, $SOXL -66.9%.\n\nAfter two sharp down days in semis, today's slide was only about 2%, so LS added both $SOXL and $UGL , to 35% $SOXL , 14% $UGL and 51% cash.\n\nCore Position Price Targets: next sell $48.46, next buy $20.95.\n\nTonight's call for tomorrow: Up, close $32.64. 6 AM tomorrow the morning engine weighs in.",
+      "created_at": "Dec 8, 2026 · 10:00 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130422398193107126"
+    },
+    {
+      "id": "2130371526188990764",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "This is my Core Position Trading Strategy framework. This is how I trade. The numbers are illustrative only. My parameters differ. This is what I do. This is not financial advice.",
+      "created_at": "Dec 8, 2026 · 6:38 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130371526188990764"
+    },
+    {
+      "id": "2130305683652550853",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Here is the 9:15 $SOXL engine update, not much change.\n\nNot much change from previous.\n\nMy buy target for today is $20.85",
+      "created_at": "Dec 8, 2026 · 2:17 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130305683652550853"
+    },
+    {
+      "id": "2130261962445517195",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL is up premarket!! Not nearly enough to change my position that we are going lower.\n\nI like to see the green, but without more strength, we are going lower.\n\nMy predictor is calling for a positive close at $34.96. Its directional call has been correct 12/13 days, but so has following the morning gaps.\n\nI’m more interested in the delta between the call and the close price. The data collection is being used to help determine if it’s possible to lower the delta.",
+      "created_at": "Dec 8, 2026 · 11:23 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130261962445517195"
+    },
+    {
+      "id": "2130106630117401082",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "In addition to using ATR to determine price targets, I also use ATR to determine the size of my $SOXL buys and sells. Here’s the visual breakdown:",
+      "created_at": "Dec 8, 2026 · 1:06 AM UTC",
+      "url": "https://x.com/EBvek1/status/2130106630117401082"
+    },
+    {
+      "id": "2130061050695569697",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I think $SOXL is going down. We should have been higher by now. I think the odds have shifted. \n\nOdds are just odds though, they are not always right, just more likely than not. Without some outstanding rallies soon, I don’t see how we don’t get to $17.10.",
+      "created_at": "Dec 7, 2026 · 10:05 PM UTC",
+      "url": "https://x.com/EBvek1/status/2130061050695569697"
+    },
+    {
+      "id": "2129902963170668598",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL is down this morning and the 6am predictor engine is calling for down today as well. \n\nIt’s predicted close is -6.8% and a price of $35.59. It’s so far determined that following the morning gap has the highest odds of correct directional call.\n\nI’m going share some memories of my trips to Japan, South Korea and Taiwan over the week. \n\nThis is the Taipei Public Library in Beitou, Taiwan. The library was beautiful and serene. It was drizzling outside and so we went through the library thumbing through several books. We obviously didn’t understand the language and that was part of the charm.\n\nFor lunch we had mountain hot spring eggs in chili sauce. I had 6. They were amazing.",
+      "created_at": "Dec 7, 2026 · 11:36 AM UTC",
+      "url": "https://x.com/EBvek1/status/2129902963170668598"
+    },
+    {
+      "id": "2132331305211666638",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "更新一下~\n\n网站新加入了主动/被动资金买入/剔除信号，因为上周ANT纳入IWM的买盘拉动不小，mikasa打算做一个这样的监控给大家用，提醒可能出现的上行/下行风险；tradingview自用指标个股周期更新了一下，因为好久没研究个股了这周狠狠复盘了一下更新了相关买入卖出点和周期。\n\n本周资金复盘就是账户上涨了6%，因为mikasa这周有好多朋友要招待周末又出去度假所以先小鸽一下过些天发hh。本周思路和操作刚才已经更新到substack禁言群，大家记得去看一下呀",
+      "created_at": "Dec 14, 2026 · 4:26 AM UTC",
+      "url": "https://x.com/cc235169/status/2132331305211666638"
+    },
+    {
+      "id": "2131958328146137572",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "10.06 到 12.11 这两个月， bitcoin:native 跌了 44%， $NVDA 跌了 49%。\n\nmikasa一直认为，小资金（100万美元以下）来到市场都是投机，不存在所谓【价值投资】，因为你的钱很着急真的很着急，你没那么多十年二十年去等一个股票涨起来（当然更可能不涨），要做的是快速积累资金不管是在哪个圈子都好，你要做的是资本原始积累而不是相信某某一定会涨一定是龙头十年一定回本。你要做的就是找到市场你最擅长的标的波动大的标的，去做他去赚到钱就好，不管他是万人追捧的NVDA还是被人“看不起”的比特币。\n\n还有一个比较反直觉的观点：真正的上涨周期时候，热门股和板块是不会回调的，散户总是在想“再跌跌吧再跌一点我就买”、“现在是不是太贵了呀进去是不是追高”，就这样慢慢错过牛市，就像年初的INTC，你觉得连拉两天15%的涨幅太夸张了，其实他能拉两个周。真正的牛是不会回头的。\n\n反之，当它跌落下来时候，机构没有义务更没有意愿去拉一个积重难返散户前仆后继的庞然大物。150的NVDA就是6.2w的比特币。在这个时候对比240的NVDA，180的NVDA却不再便宜了，因为神是不会流血的。\n\n粉丝们，并不是mikasa觉得NVDA这个公司出问题了，英伟达仍然是AI的基石世界上最先进的显卡制造商，老黄的个人能力和魅力都极其出众，未来英伟达也一定会再创新高。只是对于小资金对于散户，它就像10.19的GOOG，不震荡出一个极大的箱体是不会突破的，mikasa不想你们被几根k线折磨，不想你看着大盘都在涨手里的NVDA纹丝不动。这里插个题外话，最近拉盘已经不那么需要NVDA了，华尔街永远不缺工具，砸盘的时候它倒是一把快刀。",
+      "created_at": "Dec 13, 2026 · 3:44 AM UTC",
+      "url": "https://x.com/cc235169/status/2131958328146137572"
+    },
+    {
+      "id": "2131862084518334585",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "纳指这一轮从高点下来一个多月跌了 20%，比以往几次加息周期里的下跌都快，到现在为止空间已经够了时间还没到位。美联储12/9 如期加息，两天后又宣布每月买 100 亿美元短期国债开启关闭了四个月的RMP。\n\n很多人把后一件叫\"开始放水\"但规模其实很小，只占银行准备金的 0.3% 左右。我们去找先例2023 年 3 月救银行那次两周就放了将近 4000 亿。这次更像年底资金有点紧，给银行之间的管道补点水。点阵图写得也很清楚，明年还要再加两次。并且很重要的一点是，RMP具有滞后性这么多钱不会一次性打进去也不会去预防根本不存在的金融危机，等到真正的大放水，历史上都在出事以后。\n\n每个市场都有自己的特点，大A波峰明显，币圈振幅大，美股的主旋律就是长期上行。所以美股的下跌一定不会是流畅的从来都是边反抽边下砸。以往几次加息周期里的下跌见底之前都走过同一个顺序：先反抽一段，再回去试一次前低，最后的低点往往比之前还低一点，然后才有一大段上涨。那几次从高点到见底短的四个月左右，长的一年多。\n\n这一轮一个多月就跌到了位。11 月下旬出了低点，12 月初反抽了一成左右，现在正好走到\"反抽之后\"这个位置。BTC 也有类似的节奏。以往每次补流动性之后，它都在一两个月里又弱了一段。\n\n具体的反抽区间、前低在哪、点位和操作手册，还有 BTC 的节奏，写在 Substack 订阅里。 getmikasa.com",
+      "created_at": "Dec 12, 2026 · 9:21 PM UTC",
+      "url": "https://x.com/cc235169/status/2131862084518334585"
+    },
+    {
+      "id": "2131824694441509268",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "RMP是个很重要的事情 效果可能不会马上显现 但一定要重视",
+      "created_at": "Dec 12, 2026 · 6:53 PM UTC",
+      "url": "https://x.com/cc235169/status/2131824694441509268"
+    },
+    {
+      "id": "2131046454001320398",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "市场就是这么残酷\n\n晚跑一秒直接埋住",
+      "created_at": "Dec 10, 2026 · 3:20 PM UTC",
+      "url": "https://x.com/cc235169/status/2131046454001320398"
+    },
+    {
+      "id": "2131042172996571470",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "太多啦 晒不过来啦 看到粉丝们赚钱真是太开心了OwO\n\n只是一些分享啦，mikasa还是要说机会经常有大家也不需要太焦虑和报复性进群，X上以后也会分享思路和标的。但如果大家愿意进群支持mikasa就更好啦，群里会分享点位和加仓思路。\n\nmikasa还是要说一下呀，订阅substack和小群真的真的真的没有必要直接充值（大家留着米给自己买些好吃的哦），可以做交易所的免费拉新任务，和mikasa一起薅交易所的羊毛哦",
+      "created_at": "Dec 10, 2026 · 3:03 PM UTC",
+      "url": "https://x.com/cc235169/status/2131042172996571470"
+    },
+    {
+      "id": "2131030530279797049",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "简单更新了一下思路哦，用AI总结了一下\n\n1. 美联储加息 25 个基点，点阵图把明年从\"不动\"改成\"再加两次\"。纳指半小时跌了将近 1%；沃什的发布会开始以后又收回了大半。\n\n2. 收盘前一小时，沃什：看金融条件，第一眼不看股市；房市的问题，要靠收紧金融条件。纳指 13 分钟一路往下，跌到这几天的低点附近。随后尾盘一路拉回，收在全天的高位，还高过前一天的最高。\n\n3. 盘后最好笑：英伟达 22 秒跌了 7.4%。\n\n起因是一条标题，\"英伟达 CEO 黄仁勋因违反行为准则辞职\"。这是一个月前的旧事，他早就复任了；当晚新文件里真正新的，只有\"年薪降到 1 美元\"。补充信息一出、季报一交，两分钟全部收回，还冲高了 3%。纳指跟着插了一针，比白天最低还低，也是两分钟收回。\n\n盘后人少，一条把旧事写成新闻的标题，就能打出白天都没到的价。看到\"重大\"标题，先看日期。\n\n后面怎么走：\n- 议息日先砸后拉、收在高位，以前第二天多数会回吐一部分；\n- 但盘后博通财报很强，英伟达季报按时交了、不用重述，这两条利好以前的同类日子里没有；\n- 12/10 早上 8:30（美东）公布 CPI，之后黄仁勋去国会闭门作证。",
+      "created_at": "Dec 10, 2026 · 2:17 PM UTC",
+      "url": "https://x.com/cc235169/status/2131030530279797049"
+    },
+    {
+      "id": "2130869370134118829",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "网站更新了mikasa平时盯盘使用的指标和watchlist，大家可以去领取啦~",
+      "created_at": "Dec 10, 2026 · 3:37 AM UTC",
+      "url": "https://x.com/cc235169/status/2130869370134118829"
+    },
+    {
+      "id": "2130784402510905811",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "事实证明不管是量化还是机构，多的是草台班子。一个这样的假消息就能把他们骗的丢盔卸甲。\n\n但这也侧面说明了一个有趣的事情：英伟达还能跌，雷还没爆完，机构并不像散户完全信任英伟达。",
+      "created_at": "Dec 9, 2026 · 9:59 PM UTC",
+      "url": "https://x.com/cc235169/status/2130784402510905811"
+    },
+    {
+      "id": "2130674394209099794",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "mikasa觉得这个比例很有意思 他可以很简单的帮你理解市场正在交易什么 板块哪天哪里更强 谁拖累了谁\n但没什么科学依据啦 只是mikasa的“盘感”",
+      "created_at": "Dec 9, 2026 · 2:42 PM UTC",
+      "url": "https://x.com/cc235169/status/2130674394209099794"
+    },
+    {
+      "id": "2130666059728396344",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "什么量子新闻什么破解密码学，纯吓唬你们的\n\n究其本质就是比特币在提前开始升浪之后引来了太多多头仓位，失去了波动性。只有狠狠砸下去清算掉最坚定的多头，btc才能拿回自己的流动性和波动率。这没什么令人愤怒的令人不解的，如果这个市场不是这样、不存在超过60%的波动，你当初也不会进来。",
+      "created_at": "Dec 9, 2026 · 2:09 PM UTC",
+      "url": "https://x.com/cc235169/status/2130666059728396344"
+    },
+    {
+      "id": "2130511130292535591",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "政治作秀，市场甚至不给一点波动\n\n因为大家都知道这背后的推手是谁\n\n川普自己正在期待一场盛大的烟花",
+      "created_at": "Dec 9, 2026 · 3:53 AM UTC",
+      "url": "https://x.com/cc235169/status/2130511130292535591"
+    },
+    {
+      "id": "2130469635564937552",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "量子骗局里最虚弱的一环 $CRWD",
+      "created_at": "Dec 9, 2026 · 1:08 AM UTC",
+      "url": "https://x.com/cc235169/status/2130469635564937552"
+    },
+    {
+      "id": "2130455005509406859",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "2025是区分AI时代“原始人”和“现代人”的一年\n\nmikasa回国和高中同学聊天时候经常发现他们中的很多人对AI不屑一顾，并且认为这是一场儿戏和骗局。他们不会在日常生活中使用AI（豆包除外）更不会为tokens付费mikasa这里并不是觉得高人一等或有远见卓识，而是真的真的把他们当做自己的朋友为这件事情感到着急。\n\n不管股价怎么样，AI已经在事实意义上改变了mikasa的生活：购物前用ai逐项对比相关参数选出自己需要的物品，比如mikasa在最近购买扫地机器人时候会让ai去对比不同品牌的不同价格不同型号的，他们的吸力、续航、是否支持直接进排水.....把这些你需要的参数让ai列出来后做对比的思路可以延伸到各种消费品：显示器、手机、电视。mikasa觉得这种不稀里糊涂生活的感觉，懂自己买的每一件产品好不好、好在哪的感觉特别好。\n\n工作上，mikasa在2024-2025过了自己认为小有成就的一年：第一次自己在闲鱼开店卖货（具体卖什么mikasa好好想想怎么说啊哈哈因为圈子特别小 我一说商家肯定认出我来了）当时大家的发货方式还特别低效：mikasa买了40张5元月租的手机卡，申请了很多账号用于共享。等买家来问时候，我就去Excel里面找还没租出去的号给买家排上档期，记下买家的id和租期。后来mikasa想了想这不行呀，每天光是和客户对接都累死了，于是mikasa在xx大学的校园墙找到了一个计算机系的同学，我报价他给我写程序：我在闲鱼发一次性的cdk和兑换网站（就像 getmikasa.com 一样）而后买家就可以直接自助购物了。mikasa在那个时候实现了“躺着赚钱”，也第一次赚到了过万的月薪。后来就想呀，我能不能自己写一个网站呢（因为这个家伙的水平实在不太行，用户使用量高峰时候服务器总会崩溃），但mikasa不是计算机科班出身，就算用了当时还只有4o的ChatGPT也是一窍不通遂放弃。后来mikasa又发现了一个大生意（一个月大概到手2w），也需要一个这样的网站但这时候的服务本体需要逆向和实时转发，原本的小同学在看了需求之后表示完全接不了，mikasa只能另请高明，在付出了2w和无数运维小红包之后mikasa终于拿到了成品，生意很顺利mikasa赚了一些钱。\n\n直到2025年gemini3时代，mikasa第一次接触到了编程智能体cursor和antigravity，第一次脱离了web端的ai对话并且迅速接管了原本网站的运维，开始使用自然语言编程。在那之后一些生意黄掉了一些生意又复出，mikasa已经完全不需要一个程序员来写网站了，每一个项目不仅仅省下了几万的开发费用，最重要的是节省了月余的开发时间，mikasa也在这段时间爱上了许愿式编程，像getmikasa站就是一早上搓出来的。\n\n我想说的是，一定不要排斥AI、一定不要“节省”tokens，特别是身在海外的粉丝要多用善用，不管多蠢的问题不管多简单的重复性工作，全部交给AI，帮你节省时间的同时也锻炼你用这门工具的能力：同一个模型同一个harness不同的人用起来效果天差地别，善用者会自己设计全局skills和md文档做约束、用1password等等工具存自己的凭证、设计工作流和脚本配置agentBrower让平常工作更轻松。。。全盘接受就好，这将会是一个无比灿烂的时代。",
+      "created_at": "Dec 9, 2026 · 12:10 AM UTC",
+      "url": "https://x.com/cc235169/status/2130455005509406859"
+    },
+    {
+      "id": "2130106845247476120",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "提现交房租啦，大家赚到钱要及时出金一部分哦，记得多爱自己、改善自己和家人的生活😊",
+      "created_at": "Dec 8, 2026 · 1:07 AM UTC",
+      "url": "https://x.com/cc235169/status/2130106845247476120"
+    },
+    {
+      "id": "2129966603760509427",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "这条帖子价值一杯奶茶~",
+      "created_at": "Dec 7, 2026 · 3:49 PM UTC",
+      "url": "https://x.com/cc235169/status/2129966603760509427"
+    },
+    {
+      "id": "2129744085564989715",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "$QQQ 指数夜盘在外围市场影响下已经率先走坏脱离vagas2，关注大级别后续反应",
+      "created_at": "Dec 7, 2026 · 1:05 AM UTC",
+      "url": "https://x.com/cc235169/status/2129744085564989715"
+    },
+    {
+      "id": "2129743456507707485",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "mikasa觉得很黑色幽默的一件事：市场现在认为BTC和ANT是配对交易，一生一死。\n\n于是二者在周末这段时间走出了截然相反的曲线，好像在说：只要anthropic这家公司活着甚至欣欣向荣，加密市场就不会有好下场。",
+      "created_at": "Dec 7, 2026 · 1:03 AM UTC",
+      "url": "https://x.com/cc235169/status/2129743456507707485"
+    },
+    {
+      "id": "2129580530047893835",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "一些小小的周末的机会 这条是所有人都可以看到的\nbitcoin:native",
+      "created_at": "Dec 6, 2026 · 2:15 PM UTC",
+      "url": "https://x.com/cc235169/status/2129580530047893835"
+    },
+    {
+      "id": "2129358874624893233",
+      "author": "cc235169",
+      "display_name": "Mikasa",
+      "text": "来来来 本周总结来啦\n\n应粉丝推荐第一次在币圈交易所开户带单，初始资金为2600USDT目前6740USDT（实值7200+，出金了一部分去消费啦）\n\n11.30mikasa观察到了复苏速度异常快的ANT以及社媒和散户对于做空ANT的狂热情绪，似乎做空这个标的已经是一个稳赚不亏的生意、进场慢一秒就少赚一分的交易：这本质是一种强烈的路径依赖、报复情绪和从众心理（对不起mikasa有时候会把话说的重一些，因为mikasa不狠狠教训粉丝的话教育我们的就会是市场）。路径依赖：“83以上狠狠空ANT只配破发”、“100狠狠空这票不值得三位数”、“114狠狠空大不了损了这可是发行日的高点”。当散户情绪如此极端和脆弱的时候，市场是一定狠狠突破爆掉所有空头才会开始讲鬼故事。大家来这个市场都是为了赚钱而不是充值信仰，任何标的都不值得你真的信仰他。发行日mikasa就做空了ANT那是一段十分流畅的行情，90时候也介入了做多目前都平掉了，但本周绝不是做空的时候，于是mikasa从周一就开始不断转贴重复在这个时候做空ANT，希望帮到了一些粉丝。\n\n再分析大盘，606反弹到615时候mikasa的技术指标互相印证这里会走反弹了，606-657这将会是一段非常流畅的行情，mikasa和粉丝美美吃到了这一段。市场在657走出了分化：一是震荡掉头二是继续上行。于是当晚mikasa清仓等待市场在这里的价格行为：如果这里跌破第二通道中线甚至下沿就意味着上行动力不足，反之可以继续做多。次日观察到动力和情绪不错之后二次做多进去，从事后马后炮的角度来看，空仓二次进入的交易者和一直做多的交易者收益是一样的，我们有必要在这里空仓吗？有必要。空仓的交易者在这个地方是游刃有余的，不必像做多者一样烧香拜佛求求市场赶紧涨点吧，我们不做这样的交易者只做流畅行情。二次做多后市场来到第二次选择也就是673的位置，mikasa在这里清掉了大部分仓位保留了10%的QQQ多头+90%cash，这里因为mikasa是小账户波动对于我来说根本不所谓，后面仔细想想其实这样做是不负责任的，应该明确告诉粉丝这里如果是主账户应该保留100%cash，对不起粉丝们mikasa也是复盘时候才有这一点的新感悟。周四的尾盘在清仓之后mikasa发文表示本周会有一次回调，周五也如期来了。\n\n展望后续行情，这里已经到了做多的鱼尾部分和做空的左侧，下周不会顺顺当当地往下走。做多的情绪刚起来，一定会有拉锯，假突破、假跌破都会有。当遇到看不懂的行情的时候不要乱操作，mikasa甚至可以休息半个月不开单，我们只需要做流畅行情做简单的行情就完全够了。\n\n具体点位和持仓操作发到substack啦。然后大家！有些交易所的任务非常好做的大概一天多些就可以做完了，真的真的真的没有必要直接支付，大家留着钱钱多买些好吃的，和mikasa一起薅交易所拉新羊毛就好了！",
+      "created_at": "Dec 5, 2026 · 11:34 PM UTC",
+      "url": "https://x.com/cc235169/status/2129358874624893233"
+    },
+    {
+      "id": "2131440161883926530",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "从一万到一个亿只需要九十七次涨停而一年却有三百六十五天但是这时候就有人要说了亏钱了怎么办那我只能说你投一万最多只能亏一万哪怕买一只全部跌停你也最多每天只亏一千元。\n但一旦转起来那可是没有上限的如果你害怕自己追高被挂在山顶吹风那说明你的格局还是太小了因为如果一趟旅程的终点是月球那么你在珠穆朗玛峰上车和在马里亚纳海沟上车是没有区别的。\n所以不要害怕追高你切记",
+      "created_at": "Dec 11, 2026 · 5:25 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2131440161883926530"
+    },
+    {
+      "id": "2131402303445889311",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "ok 今天不做二次了\n你们空头多头自己发挥吧\n周末愉快兄弟们\n❤️",
+      "created_at": "Dec 11, 2026 · 2:54 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2131402303445889311"
+    },
+    {
+      "id": "2131399459787432337",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "周五\n夜盘最低点预判反弹\n盘前高点喊空（✅）\n好了自己知道怎么分批止盈吧\n拉起来也不怕亏",
+      "created_at": "Dec 11, 2026 · 2:43 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2131399459787432337"
+    },
+    {
+      "id": "2131396547745378529",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "好了 .. 止盈部分本损冲刺吧\n我真乱猜的\n速战速决",
+      "created_at": "Dec 11, 2026 · 2:31 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2131396547745378529"
+    },
+    {
+      "id": "2122144072794325376",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "那啥 做空的 给你个位置参考下..\n周五的空单\n算我讲义气吧..",
+      "created_at": "Nov 16, 2026 · 1:45 AM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2122144072794325376"
+    },
+    {
+      "id": "2118342336061304838",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "yo bro\n你为什么要屏蔽我\n我就说了一下你做多水平一般\n不至于这样气急败坏吧",
+      "created_at": "Nov 5, 2026 · 1:59 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2118342336061304838"
+    },
+    {
+      "id": "2113301814762238397",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "又亏麻了咋办\n做空aaoi lite sndk 今日\n做多nb 还没有止损",
+      "created_at": "Oct 22, 2026 · 4:09 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2113301814762238397"
+    },
+    {
+      "id": "2112940236401476022",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "开盘最低点喊的",
+      "created_at": "Oct 21, 2026 · 4:13 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2112940236401476022"
+    },
+    {
+      "id": "2112665541383192738",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "你们知道怎么买股票吗\nnbis 我170 进\nintc 90 多一点进 \nbe 218 进\nmrna 205 进\ndell 460 进了一次 440 又加仓了\nmrvl 230 进的 \n不是股票好 基础面好\n就能随便买的\n交易 是趋势 是价格\n下面给一个会员群的截图告诉你们怎么做交易",
+      "created_at": "Oct 20, 2026 · 10:01 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2112665541383192738"
+    },
+    {
+      "id": "2107504668662247760",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "$VST",
+      "created_at": "Oct 6, 2026 · 4:14 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2107504668662247760"
+    },
+    {
+      "id": "2105012197277454662",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "301做空be 再次获利3% \n今天谁敢做空be的",
+      "created_at": "Sep 29, 2026 · 7:09 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2105012197277454662"
+    },
+    {
+      "id": "2104963725115490466",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "有啥好说的呢",
+      "created_at": "Sep 29, 2026 · 3:57 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2104963725115490466"
+    },
+    {
+      "id": "2104703692750368862",
+      "author": "NeoLeebandaoti",
+      "display_name": "Neo Lee 专注半导体",
+      "text": "今天开了一个 oil 得short 和4%\n大家这种情况不要慌\n留足筹码小仓位去做回调过度的票",
+      "created_at": "Sep 28, 2026 · 10:43 PM UTC",
+      "url": "https://x.com/NeoLeebandaoti/status/2104703692750368862"
+    }
+  ]
 }
