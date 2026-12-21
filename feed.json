@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:00:09.478316+00:00",
+  "generated_at": "2026-12-21T18:44:30.222831+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
@@ -14,6 +14,14 @@
       "text": "Start with $1,500, grow it to $2,000, then hit a 60% system drawdown.\n\nWithout withdrawing profits:\n$2,000 × 40% = $800.\nFinancial loss: 46.7%.\n\nWithdraw $500 before the drawdown:\n$1,500 × 40% + $500 = $1,100.\nFinancial loss: 26.7%.\n\nSame system. Same 60% drawdown. Completely different financial reality.\n\nA system drawdown measures the percentage decline from a strategy’s peak, adjusted for cash flows. What I call a financial drawdown measures your net loss on original capital, including profits already withdrawn.\n\nEven after 14 years of trading $SOXL , every major drawdown makes me wonder if this is the one. Systematically withdrawing profits is one way I manage that uncertainty.\n\nWithdrawing profits doesn’t make your system less volatile. It makes that volatility less financially damaging.\n\nWhen you backtest a strategy, are you accounting for the profits you would have withdrawn along the way?",
       "created_at": "Dec 21, 2026 · 3:23 PM UTC",
       "url": "https://x.com/EBvek1/status/2135033527217369247"
+    },
+    {
+      "id": "2135081177325187386",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "I’m still not entirely comfortable running my LS $SOXL strategy. I’ve been a long-only core position trader for years. What AI is rapidly becoming capable of scares the hell out of me. I’m running as fast as I can, trying to make as much as I can before the lights go out.",
+      "created_at": "Dec 21, 2026 · 6:33 PM UTC",
+      "url": "https://x.com/EBvek1/status/2135081177325187386"
     },
     {
       "id": "2134973817646641342",
@@ -158,14 +166,6 @@
       "text": "$SOXL is green and up 6.5% premarket!!\n\nAfter two red days are we finally getting some relief!!\n\nMy LS strategy thinks we’re getting a Santa Rally early this year and bought more calls yesterday!\n\nLS: \n61% $SOXL 17% $UGL 22% cash.\n\nCalls:\nDec 24 $38/$39\nDec 31 $40 \n\nCore Position: \nbuy $28.66\nsell $47.01\n\nAre we going to hold this bounce up and end the day green!?",
       "created_at": "Dec 16, 2026 · 11:28 AM UTC",
       "url": "https://x.com/EBvek1/status/2133162327809679799"
-    },
-    {
-      "id": "2133005964051726773",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "The biggest mistake you can make buying the dip in $SOXL is assuming it's the last one. $SOXL closed at $30.14 today, still 90% below its June 22 high of $300.77. Since June it's had eight separate drops of 20% or more, with a bounce between each one.\n\nImagine thinking you bought the bottom eight times.\n\nEvery dollar you spend on one dip is a dollar you don't have for the next one. So I trade with one simple assumption: there's always another dip coming.\n\nThat's why my Operational Cash Reserve (OCR) is such a big part of Core Position Trading. I hold cash on purpose, buy at preset levels on the way down, and sell at preset levels on the way back up. Every sell refills the reserve so I'm ready for the next drop.\n\nI don't have to call the bottom, I just have to still have cash when it gets here.\n\nThe whole process is in the four cards below.\n\nIf $SOXL dropped another 20% tomorrow, would you still have cash to buy?",
-      "created_at": "Dec 16, 2026 · 1:07 AM UTC",
-      "url": "https://x.com/EBvek1/status/2133005964051726773"
     },
     {
       "id": "2129358874624893233",
