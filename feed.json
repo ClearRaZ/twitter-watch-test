@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:11:41.049141+00:00",
+  "generated_at": "2026-12-21T15:57:06.389275+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
@@ -8,12 +8,12 @@
   "count": 60,
   "tweets": [
     {
-      "id": "2134701631375601930",
+      "id": "2135033527217369247",
       "author": "EBvek1",
       "display_name": "EB",
-      "text": "The $SOXL / $WMT post I made gained a lot of attention and is now being copied by a ton of accounts looking for clicks. These accounts have missed the point of the post which was meant to be an opening to discussion and discovery.\n\nSo, here’s another one. I wonder what would happen if you back test a portfolio mix of $SOXL / $COST / $GLD . A simple daily equal weight rebalance. Back test it to include the dot com crash. AI is capable of making a synthetic to give you an idea of results.\n\nYou know what’s kept me safe and profitable all these years? Common sense.\n\nIn the first 4 months of this year I made enough money to last me 2 years, comfortably. I took it out. I reduced my baseline and pulled out money. \n\nMy new LS strategy has performed incredibly well since it started on October 20th, making 18.1%. My Switch 12, has made 239.5% over the same period. I can now see how their back test results are so astronomically high.\n\nYou know what I did on Friday? I took all the profit out of both and reset them both to their original baselines. \n\nA back test won’t show you how to apply common sense. It will show you how to apply a system. AI is an incredible tool, but that is all it is, a tool.\n\nMy original intent was to let LS and Switch 12 run for a full 3 months and reassess to make sure everything was in range and working properly.\n\nSo, why did I pull money and reset the allocation on Friday? What indicator did I use to make that decision? \n\nCommon sense. My account is up massively, and Aspen is expensive. \n\nSo, now that AI as a tool can help you build a custom tailored strategy, what common sense decisions are you going to apply to the system?",
-      "created_at": "Dec 20, 2026 · 5:25 PM UTC",
-      "url": "https://x.com/EBvek1/status/2134701631375601930"
+      "text": "Start with $1,500, grow it to $2,000, then hit a 60% system drawdown.\n\nWithout withdrawing profits:\n$2,000 × 40% = $800.\nFinancial loss: 46.7%.\n\nWithdraw $500 before the drawdown:\n$1,500 × 40% + $500 = $1,100.\nFinancial loss: 26.7%.\n\nSame system. Same 60% drawdown. Completely different financial reality.\n\nA system drawdown measures the percentage decline from a strategy’s peak, adjusted for cash flows. What I call a financial drawdown measures your net loss on original capital, including profits already withdrawn.\n\nEven after 14 years of trading $SOXL , every major drawdown makes me wonder if this is the one. Systematically withdrawing profits is one way I manage that uncertainty.\n\nWithdrawing profits doesn’t make your system less volatile. It makes that volatility less financially damaging.\n\nWhen you backtest a strategy, are you accounting for the profits you would have withdrawn along the way?",
+      "created_at": "Dec 21, 2026 · 3:23 PM UTC",
+      "url": "https://x.com/EBvek1/status/2135033527217369247"
     },
     {
       "id": "2134973817646641342",
@@ -30,6 +30,14 @@
       "text": "LS and Switch 12 are the product of my 14 years of $SOXL trading experience turned into systematic execution.\n\nCore Position Trading is mechanical, but occasionally I override it based on experience. Closing all my other positions on October 19th or skipping a buy in anticipation of further downside are two examples.\n\nI analyzed years of my trade history, identified why those decisions worked or failed, and built a systematic framework around them.\n\nI didn’t run 10,000 backtests looking for the prettiest equity curve. I built a system around decisions I had already made, with real money. There’s a fundamental difference between systematizing experience and curve-fitting historical data.\n\nBoth LS and Switch 12 have been running live since October 20th through a historic $SOXL drawdown:\n\nLS: +18.1%\nSwitch 12: +239.5%\n\nLS is a less aggressive version of Switch 12. Same underlying logic, lower risk exposure, and intended to eventually be phased out.\n\nThe backtested returns seemed almost unbelievable. The live results are beginning to show why they may be achievable.\n\nCore Position Trading has been my livelihood for years, and I’m in no rush to replace it. If Switch 12 continues to validate its backtested performance, its returns will naturally drive that transition.",
       "created_at": "Dec 20, 2026 · 9:36 PM UTC",
       "url": "https://x.com/EBvek1/status/2134764957745164732"
+    },
+    {
+      "id": "2134701631375601930",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "The $SOXL / $WMT post I made gained a lot of attention and is now being copied by a ton of accounts looking for clicks. These accounts have missed the point of the post which was meant to be an opening to discussion and discovery.\n\nSo, here’s another one. I wonder what would happen if you back test a portfolio mix of $SOXL / $COST / $GLD . A simple daily equal weight rebalance. Back test it to include the dot com crash. AI is capable of making a synthetic to give you an idea of results.\n\nYou know what’s kept me safe and profitable all these years? Common sense.\n\nIn the first 4 months of this year I made enough money to last me 2 years, comfortably. I took it out. I reduced my baseline and pulled out money. \n\nMy new LS strategy has performed incredibly well since it started on October 20th, making 18.1%. My Switch 12, has made 239.5% over the same period. I can now see how their back test results are so astronomically high.\n\nYou know what I did on Friday? I took all the profit out of both and reset them both to their original baselines. \n\nA back test won’t show you how to apply common sense. It will show you how to apply a system. AI is an incredible tool, but that is all it is, a tool.\n\nMy original intent was to let LS and Switch 12 run for a full 3 months and reassess to make sure everything was in range and working properly.\n\nSo, why did I pull money and reset the allocation on Friday? What indicator did I use to make that decision? \n\nCommon sense. My account is up massively, and Aspen is expensive. \n\nSo, now that AI as a tool can help you build a custom tailored strategy, what common sense decisions are you going to apply to the system?",
+      "created_at": "Dec 20, 2026 · 5:25 PM UTC",
+      "url": "https://x.com/EBvek1/status/2134701631375601930"
     },
     {
       "id": "2134368464106053920",
@@ -158,14 +166,6 @@
       "text": "The biggest mistake you can make buying the dip in $SOXL is assuming it's the last one. $SOXL closed at $30.14 today, still 90% below its June 22 high of $300.77. Since June it's had eight separate drops of 20% or more, with a bounce between each one.\n\nImagine thinking you bought the bottom eight times.\n\nEvery dollar you spend on one dip is a dollar you don't have for the next one. So I trade with one simple assumption: there's always another dip coming.\n\nThat's why my Operational Cash Reserve (OCR) is such a big part of Core Position Trading. I hold cash on purpose, buy at preset levels on the way down, and sell at preset levels on the way back up. Every sell refills the reserve so I'm ready for the next drop.\n\nI don't have to call the bottom, I just have to still have cash when it gets here.\n\nThe whole process is in the four cards below.\n\nIf $SOXL dropped another 20% tomorrow, would you still have cash to buy?",
       "created_at": "Dec 16, 2026 · 1:07 AM UTC",
       "url": "https://x.com/EBvek1/status/2133005964051726773"
-    },
-    {
-      "id": "2132948590310183284",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "What an ugly close for $SOXL !!\n\nLS held at 61% $SOXL / 17% $UGL / 22% cash.\n\nSwitch, my options overlay, added Dec 24 $38 and Dec 31 $40 $SOXL calls on the bounce bet and kept its Dec 24 $39 calls. \n\nLS is down 1.0% today, 10.1% since Oct 20th.\n\nI’m making a new post with my Core Position Trading Strategy and OCR explanations for tonight. The cards should be much more clear when zooming in.",
-      "created_at": "Dec 15, 2026 · 9:19 PM UTC",
-      "url": "https://x.com/EBvek1/status/2132948590310183284"
     },
     {
       "id": "2129358874624893233",
