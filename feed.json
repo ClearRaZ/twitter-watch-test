@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:56:22.233013+00:00",
+  "generated_at": "2026-12-22T11:33:49.865058+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
@@ -7,14 +7,6 @@
   },
   "count": 58,
   "tweets": [
-    {
-      "id": "2135033527217369247",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Start with $1,500, grow it to $2,000, then hit a 60% system drawdown.\n\nWithout withdrawing profits:\n$2,000 × 40% = $800.\nFinancial loss: 46.7%.\n\nWithdraw $500 before the drawdown:\n$1,500 × 40% + $500 = $1,100.\nFinancial loss: 26.7%.\n\nSame system. Same 60% drawdown. Completely different financial reality.\n\nA system drawdown measures the percentage decline from a strategy’s peak, adjusted for cash flows. What I call a financial drawdown measures your net loss on original capital, including profits already withdrawn.\n\nEven after 14 years of trading $SOXL , every major drawdown makes me wonder if this is the one. Systematically withdrawing profits is one way I manage that uncertainty.\n\nWithdrawing profits doesn’t make your system less volatile. It makes that volatility less financially damaging.\n\nWhen you backtest a strategy, are you accounting for the profits you would have withdrawn along the way?",
-      "created_at": "Dec 21, 2026 · 3:23 PM UTC",
-      "url": "https://x.com/EBvek1/status/2135033527217369247"
-    },
     {
       "id": "2135328338042392980",
       "author": "EBvek1",
@@ -54,6 +46,14 @@
       "text": "I’m still not entirely comfortable running my LS $SOXL strategy. I’ve been a long-only core position trader for years. What AI is rapidly becoming capable of scares the hell out of me. I’m running as fast as I can, trying to make as much as I can before the lights go out.",
       "created_at": "Dec 21, 2026 · 6:33 PM UTC",
       "url": "https://x.com/EBvek1/status/2135081177325187386"
+    },
+    {
+      "id": "2135033527217369247",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Start with $1,500, grow it to $2,000, then hit a 60% system drawdown.\n\nWithout withdrawing profits:\n$2,000 × 40% = $800.\nFinancial loss: 46.7%.\n\nWithdraw $500 before the drawdown:\n$1,500 × 40% + $500 = $1,100.\nFinancial loss: 26.7%.\n\nSame system. Same 60% drawdown. Completely different financial reality.\n\nA system drawdown measures the percentage decline from a strategy’s peak, adjusted for cash flows. What I call a financial drawdown measures your net loss on original capital, including profits already withdrawn.\n\nEven after 14 years of trading $SOXL , every major drawdown makes me wonder if this is the one. Systematically withdrawing profits is one way I manage that uncertainty.\n\nWithdrawing profits doesn’t make your system less volatile. It makes that volatility less financially damaging.\n\nWhen you backtest a strategy, are you accounting for the profits you would have withdrawn along the way?",
+      "created_at": "Dec 21, 2026 · 3:23 PM UTC",
+      "url": "https://x.com/EBvek1/status/2135033527217369247"
     },
     {
       "id": "2134973817646641342",
