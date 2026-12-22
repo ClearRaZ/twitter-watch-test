@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:12:38.042271+00:00",
+  "generated_at": "2026-12-22T10:56:22.233013+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
@@ -14,6 +14,22 @@
       "text": "Start with $1,500, grow it to $2,000, then hit a 60% system drawdown.\n\nWithout withdrawing profits:\n$2,000 × 40% = $800.\nFinancial loss: 46.7%.\n\nWithdraw $500 before the drawdown:\n$1,500 × 40% + $500 = $1,100.\nFinancial loss: 26.7%.\n\nSame system. Same 60% drawdown. Completely different financial reality.\n\nA system drawdown measures the percentage decline from a strategy’s peak, adjusted for cash flows. What I call a financial drawdown measures your net loss on original capital, including profits already withdrawn.\n\nEven after 14 years of trading $SOXL , every major drawdown makes me wonder if this is the one. Systematically withdrawing profits is one way I manage that uncertainty.\n\nWithdrawing profits doesn’t make your system less volatile. It makes that volatility less financially damaging.\n\nWhen you backtest a strategy, are you accounting for the profits you would have withdrawn along the way?",
       "created_at": "Dec 21, 2026 · 3:23 PM UTC",
       "url": "https://x.com/EBvek1/status/2135033527217369247"
+    },
+    {
+      "id": "2135328338042392980",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Grok @bot made that morning post and it seems to work. I have some time and looking at premarket I thought this was important to share.\n\nI made a post couple days ago about the difference between a system drawdown and a financial drawdown.\n\nToday’s futures are a great example of the difference. I posted that my LS and Switch strategies were both up very much since inception and on Friday I withdrew all profits and reset my baseline back to starting level. \n\nMy initial plan was to wait 3 months, Friday was 2 months. \n\nThere are no indicators that can tell you what to do and when to pull money and reset baselines. \n\nPart of it comes from experience and part of it comes from discipline. It’s very difficult to withdraw profits arbitrarily when your system is systemic and you’ve removed most of the decision making process. \n\nThis one process of withdrawal I’ve never been able to automate. I have set up over the years various methods to make cash extraction elegant and part of the system with varying degrees of success.\n\nI misspoke earlier when I said profit withdrawl is common sense, because it’s not. It’s never easy to take a cut when in profit because you’re fighting the fomo urge. \n\nI trade for a living and paper profits do not offer any level of security or livelihood. I never fully exit my positions, just sometimes alter and reduce or reset the baselines. I have never regretted pulling profits, I have, over the years, several times, regretted not doing it sooner.",
+      "created_at": "Dec 22, 2026 · 10:55 AM UTC",
+      "url": "https://x.com/EBvek1/status/2135328338042392980"
+    },
+    {
+      "id": "2135322939289371005",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "$SOXL is down 12.5% premarket at $38.69. Rough overnight if you're sitting in semis.\n\nCore Position: next buy $32.34, next sell $47.06.\n\nLS is light $SOXL with cash on, after Monday's pullback.",
+      "created_at": "Dec 22, 2026 · 10:33 AM UTC",
+      "url": "https://x.com/EBvek1/status/2135322939289371005"
     },
     {
       "id": "2135206007227719827",
@@ -150,22 +166,6 @@
       "text": "BREAKING: $SOXL is up huge premarket!!!\n\nIf this gap up holds my calls are going to absolutely crush and LS will be way ahead of benchmarks!!\n\nLS :\n27% $SOXL 7% $UGL 66% cash\nDec 24 $39 calls\n\nCore Position: \nbuy $28.87\nsell $46.98\n\nDoes anyone think this is the start of an early Santa Rally?!?",
       "created_at": "Dec 17, 2026 · 11:38 AM UTC",
       "url": "https://x.com/EBvek1/status/2133527273877668097"
-    },
-    {
-      "id": "2133397765128388777",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "Anyone ever back test a simple $SOXL $WMT 50/50 daily rebalance strategy?\n\nBeating the S&P consistently is very easy.\n\nGo ahead, test it. Tell me what you think.",
-      "created_at": "Dec 17, 2026 · 3:03 AM UTC",
-      "url": "https://x.com/EBvek1/status/2133397765128388777"
-    },
-    {
-      "id": "2133310673572728994",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "$SOXL and LS crushing today!!!\n\nIt looks like my LS strategy is gaining some traction! Still beating all benchmarks!\n\nLS took profits and went to 27% $SOXL , 7% $UGL and 66% cash. \n\nSince Oct 20: LS 2.6%, $VTI -8.4%, $SOXL -63.6%.\n\nOn the options side, sold the Dec 24 $38 calls and Dec 31 $40 call +136% still holding Dec 24 $39 calls. \n\nOptions are up 22.7% since Nov 16.",
-      "created_at": "Dec 16, 2026 · 9:17 PM UTC",
-      "url": "https://x.com/EBvek1/status/2133310673572728994"
     },
     {
       "id": "2129358874624893233",
