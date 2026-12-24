@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:20:37.990542+00:00",
+  "generated_at": "2026-12-24T19:13:04.793748+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
@@ -8,12 +8,12 @@
   "count": 60,
   "tweets": [
     {
-      "id": "2135906592206053815",
+      "id": "2136170193164599729",
       "author": "EBvek1",
       "display_name": "EB",
-      "text": "What a wild day!! $SOXL finished positive and the historical odds of my sell hitting before my buy moved from 47% yesterday to 57% today.\n\nWe are now 33 days without a trade execution. My record is 36 days back in 2011.\n\nI normally don’t like to give this level of historical data because averages over 14 years are, in practice, completely useless. A data set of 1 is even more useless. This is just interesting to me from a historical perspective.\n\nMaybe we do get a Christmas rally this year!!",
-      "created_at": "Dec 24, 2026 · 1:13 AM UTC",
-      "url": "https://x.com/EBvek1/status/2135906592206053815"
+      "text": "$SOXL closed at $38.77, down 3.2%, in the Christmas Eve early close.\n\nLS Strategy and Switch 12 both finished slightly red.\n\nSince Oct 20: LS Strategy +3.5%, Switch 12 +147.5%, $VTI -3.0%, $SOXL -60.7%.\n\nThe Dec 24 $50 $SOXL calls expired worthless today, a 100% loss.",
+      "created_at": "Dec 24, 2026 · 6:40 PM UTC",
+      "url": "https://x.com/EBvek1/status/2136170193164599729"
     },
     {
       "id": "2136046832593612811",
@@ -22,6 +22,14 @@
       "text": "Quiet Christmas Eve so far. $SOXL is $39.92 premarket, down 0.3% from Wednesday's close.\n\nCore Position: next buy $32.21, next sell $47.09.\n\nLS is light $SOXL with cash on. Semis bounced Wednesday, but it stayed put.",
       "created_at": "Dec 24, 2026 · 10:30 AM UTC",
       "url": "https://x.com/EBvek1/status/2136046832593612811"
+    },
+    {
+      "id": "2135906592206053815",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "What a wild day!! $SOXL finished positive and the historical odds of my sell hitting before my buy moved from 47% yesterday to 57% today.\n\nWe are now 33 days without a trade execution. My record is 36 days back in 2011.\n\nI normally don’t like to give this level of historical data because averages over 14 years are, in practice, completely useless. A data set of 1 is even more useless. This is just interesting to me from a historical perspective.\n\nMaybe we do get a Christmas rally this year!!",
+      "created_at": "Dec 24, 2026 · 1:13 AM UTC",
+      "url": "https://x.com/EBvek1/status/2135906592206053815"
     },
     {
       "id": "2135684534750294132",
@@ -158,14 +166,6 @@
       "text": "The goal of my $SOXL / $WMT 50/50 rebalance post wasn’t to hand you a finished strategy. It was to show you how simple the starting point can be.\n\nTake that basic framework, plug it into your AI, and start experimenting. \n\nIf you don’t like the size of the drawdowns, ask your AI to reduce them by 10% without reducing returns. Test different market conditions, push back on it and make it defend the strategy, stress test the hell out of it and refine the strategy around your own goals.\n\nThe barrier to building your own trading system no longer exists.\n\nI use both Grok @bot and Muse to automatically trade both of my systems through a regular Schwab brokerage account. AI walked me through the connection process and did most of the work for me.\n\nI’ve now shared two frameworks with everyone:\n\n• Core Position Trading with OCR is designed to generate recurring income.\n• Rebalancing is designed to grow your account via compounding.\n\nThese are starting points, not finished products. Each of you brings your own experience, insights, risk tolerance and goals. Use those to build something that works for you.\n\nYou could start today and have your own system built and ready for paper trading by Monday.\n\nI’m happy to share my experience, answer questions and help anyone who wants to build something of their own.\n\nBut the greatest value I can offer isn’t giving you another strategy to follow. It’s encouraging you to stop depending on other people’s.\n\nIf you were building your own automated trading system today, what lessons from your trading experience would you build into your strategy?",
       "created_at": "Dec 18, 2026 · 6:43 PM UTC",
       "url": "https://x.com/EBvek1/status/2133996696862695812"
-    },
-    {
-      "id": "2133889764721897748",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "$SOXL is down 5.9% premarket at $42.42. After Thursday's 25.4% rally, anyone who chased it is feeling this dip.\n\nThis includes me. I’m frustrated my LS increased its $SOXL sizing. I would imagine there would be at least a slight pullback after 2 massive days in a row. LS closed calls yesterday for a 350% gain so it did book profits. It’s performance has been very strong and my confidence is growing.\n\nCore Position: \nbuy $31.99\nsell $47.15\n\nLS:\n62% $SOXL 16% $UGL 22% cash\n\nOptions:\nDec 24 $50 and Dec 31 $53 calls\n\nMy LS system frustratingly added $SOXL yesterday even though I would’ve preferred it to get a small $SOXS position for today.\n\nDo you think it’s possible we turn green again today?",
-      "created_at": "Dec 18, 2026 · 11:39 AM UTC",
-      "url": "https://x.com/EBvek1/status/2133889764721897748"
     },
     {
       "id": "2129358874624893233",
