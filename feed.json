@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:27:08.903007+00:00",
+  "generated_at": "2026-12-26T05:11:49.346002+00:00",
   "sources": {
     "EBvek1": "https://nitter.mie.foundation",
     "cc235169": "https://nitter.mie.foundation",
@@ -7,6 +7,14 @@
   },
   "count": 60,
   "tweets": [
+    {
+      "id": "2136689838976020702",
+      "author": "EBvek1",
+      "display_name": "EB",
+      "text": "Every dollar you spend has an opportunity cost. So does every memory you never make.\n\nSnowboarding with my family this week put things into perspective. I’m turning on a 20% profit skim on my LS and Switch 12 strategies.\n\nSacrificing real experiences for hypothetical future returns is a risk no backtest measures.\n\nYou can compound money. You can’t compound time.",
+      "created_at": "Dec 26, 2026 · 5:05 AM UTC",
+      "url": "https://x.com/EBvek1/status/2136689838976020702"
+    },
     {
       "id": "2136170193164599729",
       "author": "EBvek1",
@@ -158,14 +166,6 @@
       "text": "$SOXL finished green!!\n\nLS Strategy finished down 2.4% today and is up 15.3% since Oct 20, while $VTI is down 4.2% and $SOXL is down 54.1%.\n\nSwitch 12 finished down 8.2% today and is up 211.7% since Oct 20.\n\nThey have now both been running for 2 months, live, since October 20th. During these 2 months they’ve had the opportunity to be battle tested, during massive and historical volatility and drawdowns.\n\nWhat have the last two months of market volatility taught you about your own trading strategy?",
       "created_at": "Dec 18, 2026 · 9:17 PM UTC",
       "url": "https://x.com/EBvek1/status/2134035463098753063"
-    },
-    {
-      "id": "2133996696862695812",
-      "author": "EBvek1",
-      "display_name": "EB",
-      "text": "The goal of my $SOXL / $WMT 50/50 rebalance post wasn’t to hand you a finished strategy. It was to show you how simple the starting point can be.\n\nTake that basic framework, plug it into your AI, and start experimenting. \n\nIf you don’t like the size of the drawdowns, ask your AI to reduce them by 10% without reducing returns. Test different market conditions, push back on it and make it defend the strategy, stress test the hell out of it and refine the strategy around your own goals.\n\nThe barrier to building your own trading system no longer exists.\n\nI use both Grok @bot and Muse to automatically trade both of my systems through a regular Schwab brokerage account. AI walked me through the connection process and did most of the work for me.\n\nI’ve now shared two frameworks with everyone:\n\n• Core Position Trading with OCR is designed to generate recurring income.\n• Rebalancing is designed to grow your account via compounding.\n\nThese are starting points, not finished products. Each of you brings your own experience, insights, risk tolerance and goals. Use those to build something that works for you.\n\nYou could start today and have your own system built and ready for paper trading by Monday.\n\nI’m happy to share my experience, answer questions and help anyone who wants to build something of their own.\n\nBut the greatest value I can offer isn’t giving you another strategy to follow. It’s encouraging you to stop depending on other people’s.\n\nIf you were building your own automated trading system today, what lessons from your trading experience would you build into your strategy?",
-      "created_at": "Dec 18, 2026 · 6:43 PM UTC",
-      "url": "https://x.com/EBvek1/status/2133996696862695812"
     },
     {
       "id": "2129358874624893233",
